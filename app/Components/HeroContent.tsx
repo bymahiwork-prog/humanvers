@@ -5,11 +5,11 @@ export default function HeroContent() {
     <div className="max-w-2xl">
 
       {/* Badge */}
-      <div className="inline-flex items-center rounded-full border border-violet-200 bg-violet-50 px-4 py-2">
-        <span className="text-xs font-semibold uppercase tracking-[0.25em] text-violet-700">
-          AI Powered • Human Led • Results Driven
-        </span>
-      </div>
+     <div className="inline-flex items-center rounded-full bg-violet-50 px-5 py-2">
+  <span className="text-xs font-semibold uppercase tracking-[0.25em] text-violet-700">
+    AI Powered • Human Led • Results Driven
+  </span>
+</div>
 
       {/* Heading */}
       <h1 className="mt-8 font-serif text-5xl font-medium leading-[1.05] tracking-tight text-zinc-900 md:text-7xl">
@@ -21,7 +21,7 @@ export default function HeroContent() {
       </h1>
 
       {/* Description */}
-      <p className="mt-8 max-w-xl text-lg leading-8 text-zinc-600">
+      <p className="mt-8 max-w-xl text-base leading-8 max-w-lg text-zinc-600">
         Humanverse combines AI strategy, creativity, automation, and
         performance marketing to build growth systems that don't just
         generate attention—they create measurable business impact.
