@@ -19,13 +19,13 @@ export default function Navbar() {
         {/* Logo */}
         <Link href="/" className="flex items-center">
           <Image
-            src="/humanverse-logo.png"
-            alt="Humanverse"
-            width={280}
-height={65}
-Priority
-className="h-14 w-auto"
-          />
+  src="/humanverse-logo.png"
+  alt="Humanverse"
+  width={280}
+  height={65}
+  priority
+  className="h-14 w-auto"
+/>
         </Link>
 
         {/* Navigation */}
