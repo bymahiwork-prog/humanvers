@@ -5,13 +5,13 @@ import Services from "@/components/Home/Services";
 export default function Home() {
   return (
     <main className="overflow-x-hidden bg-white">
-      {/* Hero Section */}
+      {/* Hero */}
       <Hero />
 
-      {/* Section 2 */}
+      {/* Technology We Leverage */}
       <Technology />
 
-      {/* Section 3 */}
+      {/* What We Do */}
       <Services />
     </main>
   );
