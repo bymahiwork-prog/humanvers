@@ -3,20 +3,19 @@ import Image from "next/image";
 export default function AboutHero() {
   return (
     <section className="relative overflow-hidden bg-[#050505] text-white">
-
       {/* Background Glow */}
+      <div className="absolute right-[-250px] top-[-150px] h-[900px] w-[900px] rounded-full bg-violet-500/20 blur-[180px]" />
 
-      <div className="absolute right-0 top-0 h-[900px] w-[900px] rounded-full bg-violet-600/15 blur-[180px]" />
+      {/* Hero Container */}
+      <div className="relative mx-auto flex min-h-screen max-w-[1600px] items-center px-8 pt-28 pb-20 lg:px-16">
 
-      <div className="mx-auto flex min-h-screen max-w-[1550px] items-center px-8 lg:px-16">
-
-        {/* LEFT */}
-
+        {/* Left Content */}
         <div className="relative z-10 w-full lg:w-1/2">
 
-          <div className="mb-10 flex items-center gap-4">
+          {/* Section Label */}
+          <div className="mb-12 flex items-center gap-4">
 
-            <span className="text-sm text-violet-500">
+            <span className="text-sm font-medium text-violet-500">
               01
             </span>
 
@@ -28,7 +27,8 @@ export default function AboutHero() {
 
           </div>
 
-          <h1 className="font-serif text-[84px] leading-[0.92] tracking-[-0.04em]">
+          {/* Heading */}
+          <h1 className="font-serif text-[72px] leading-[0.9] tracking-[-0.04em] lg:text-[92px]">
 
             We don't follow
 
@@ -46,33 +46,46 @@ export default function AboutHero() {
 
           </h1>
 
-          <p className="mt-12 text-sm uppercase tracking-[0.28em] text-zinc-400">
+          {/* Tagline */}
+          <div className="mt-14 flex items-center gap-4">
 
-            AI-Powered. Human-Led. Results-Driven.
+            <p className="text-xs font-medium uppercase tracking-[0.28em] text-zinc-400">
 
-          </p>
+              AI-Powered. Human-Led. Results-Driven.
 
-          <div className="mt-6 h-2 w-2 rounded-full bg-violet-500" />
+            </p>
+
+            <div className="h-2 w-2 rounded-full bg-violet-500" />
+
+          </div>
 
         </div>
 
-        {/* RIGHT */}
+        {/* Right Side */}
+        <div className="relative hidden w-1/2 items-center justify-center lg:flex">
 
-        <div className="relative hidden w-1/2 justify-center lg:flex">
+          {/* Main Glow */}
+          <div className="absolute h-[650px] w-[650px] rounded-full bg-violet-500/20 blur-[140px]" />
 
+          {/* Orbital Ring */}
+          <div className="absolute h-[600px] w-[600px] rounded-full border border-violet-400/10" />
+
+          {/* Portal Image */}
           <Image
             src="/about-portal.png"
-            alt="About Humanverse"
+            alt="Humanverse Portal"
             width={650}
             height={850}
             priority
-            className="relative z-10 object-contain"
+            className="relative z-10 object-contain drop-shadow-[0_0_70px_rgba(139,92,246,0.45)]"
           />
 
         </div>
 
       </div>
 
+      {/* Bottom Gradient */}
+      <div className="absolute bottom-0 left-0 h-40 w-full bg-gradient-to-t from-black to-transparent" />
     </section>
   );
 }
