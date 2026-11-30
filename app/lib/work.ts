@@ -66,6 +66,9 @@ export type ShowcaseRow = {
   items: { src?: string; label: string }[];
 };
 
+export const mshot = (url: string) =>
+  `https://s.wordpress.com/mshots/v1/${encodeURIComponent(url)}?w=1200&h=750&vpw=1280&vph=800`;
+
 const placeholders = (labels: string[]) => labels.map((label) => ({ label }));
 
 export const SHOWCASE: ShowcaseRow[] = [
@@ -103,6 +106,9 @@ export const SHOWCASE: ShowcaseRow[] = [
       { src: "/portfolio/seezen.jpg", label: "Seezen Coffee House" },
       { src: "/portfolio/zammaya.jpg", label: "Zammaya" },
       { src: "/portfolio/effortless-events.jpg", label: "Effortless Events" },
+      { src: "/portfolio/amaare.jpg", label: "Amaare Breeze Bar" },
+      { src: mshot("https://rezora.uk"), label: "REZORA" },
+      { src: mshot("https://kinderartimex.com"), label: "Kinder Artimex" },
     ],
   },
   {
