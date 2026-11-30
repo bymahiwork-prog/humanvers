@@ -3,6 +3,7 @@ import Header from "@/app/Components/site/Header";
 import Footer from "@/app/Components/site/Footer";
 import { FinalCta } from "@/app/Components/homepage/QuotesFaqCta";
 import WorkGrid from "@/app/Components/work/WorkGrid";
+import Showcase from "@/app/Components/work/Showcase";
 import { CLIENTS } from "@/app/lib/site";
 
 export const metadata: Metadata = {
@@ -35,8 +36,13 @@ export default function WorkPage() {
           </div>
         </section>
 
-        <section aria-label="Projects" className="px-[5%] pb-28">
+        <Showcase />
+
+        <section aria-label="Projects" className="px-[5%] pb-28 pt-24 border-t border-line">
           <div className="mx-auto max-w-[1320px]">
+            <h2 className="mb-10 font-serif text-[clamp(30px,3.2vw,46px)] font-medium leading-none">
+              Client <em className="text-wine">projects</em>
+            </h2>
             <WorkGrid />
           </div>
         </section>

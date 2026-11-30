@@ -54,3 +54,63 @@ export const WORK: WorkItem[] = [
 ];
 
 export const INDUSTRY_FILTERS = ["All", "F&B", "Product & Fashion", "Events"] as const;
+
+// Moving showcase rows on /work. Drop images into /public/work/<folder>/
+// and list them here; rows with no images show placeholder tiles.
+export type ShowcaseRow = {
+  id: string;
+  title: string;
+  accent: string;
+  aspect: string; // tailwind aspect class
+  width: string; // tile width
+  items: { src?: string; label: string }[];
+};
+
+const placeholders = (labels: string[]) => labels.map((label) => ({ label }));
+
+export const SHOWCASE: ShowcaseRow[] = [
+  {
+    id: "creatives",
+    title: "Social",
+    accent: "creatives",
+    aspect: "aspect-[4/5]",
+    width: "w-[240px] md:w-[280px]",
+    items: placeholders(["Seezen", "Og’s", "Flair", "Zammaya", "AOT", "Paz Goa"]),
+  },
+  {
+    id: "grids",
+    title: "Instagram",
+    accent: "grids",
+    aspect: "aspect-[4/5]",
+    width: "w-[240px] md:w-[280px]",
+    items: placeholders(["Zivah Greens", "Seezen", "AOT", "Humanverse", "Og’s", "Paz Goa"]),
+  },
+  {
+    id: "photoshoots",
+    title: "Brand",
+    accent: "photoshoots",
+    aspect: "aspect-[4/5]",
+    width: "w-[240px] md:w-[280px]",
+    items: placeholders(["Food", "Interiors", "Drinks", "Product", "People", "Events"]),
+  },
+  {
+    id: "websites",
+    title: "Websites",
+    accent: "we’ve built",
+    aspect: "aspect-[16/10]",
+    width: "w-[340px] md:w-[440px]",
+    items: [
+      { src: "/portfolio/seezen.jpg", label: "Seezen Coffee House" },
+      { src: "/portfolio/zammaya.jpg", label: "Zammaya" },
+      { src: "/portfolio/effortless-events.jpg", label: "Effortless Events" },
+    ],
+  },
+  {
+    id: "artist-creatives",
+    title: "Artist",
+    accent: "creatives",
+    aspect: "aspect-[4/5]",
+    width: "w-[240px] md:w-[280px]",
+    items: placeholders(["DJ night", "Live gig", "Guest artist", "Ladies night", "Season launch", "Festival"]),
+  },
+];

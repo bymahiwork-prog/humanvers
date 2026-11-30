@@ -60,12 +60,26 @@ body {
   animation: marquee 28s linear infinite;
 }
 
+.animate-marquee-slow {
+  animation: marquee 60s linear infinite;
+}
+
+.animate-marquee-slow-reverse {
+  animation: marquee 60s linear infinite reverse;
+}
+
+.pause-on-hover:hover > * {
+  animation-play-state: paused;
+}
+
 .animate-spin-slow {
   animation: spin-slow 22s linear infinite;
 }
 
 @media (prefers-reduced-motion: reduce) {
   .animate-marquee,
+  .animate-marquee-slow,
+  .animate-marquee-slow-reverse,
   .animate-spin-slow {
     animation: none;
   }

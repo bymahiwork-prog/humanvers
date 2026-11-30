@@ -67,7 +67,7 @@ export default function WorkGrid() {
               <Visual item={item} />
               <div className="flex items-start justify-between gap-4">
                 <div className="flex flex-col gap-2">
-                  <h2 className="font-serif text-[28px] font-medium leading-tight">{item.client}</h2>
+                  <h3 className="font-serif text-[28px] font-medium leading-tight">{item.client}</h3>
                   <p className="text-sm text-subtle">
                     {item.industry}
                     {item.place ? ` · ${item.place}` : ""}
