@@ -10,12 +10,12 @@ export default function Hero() {
         </div>
 
         <div>
-          <p className="font-display text-[clamp(48px,7.5vw,120px)] font-extrabold leading-[0.9] tracking-[-0.035em]">
+          <p className="font-serif text-[clamp(56px,8.5vw,136px)] font-medium leading-[0.9] tracking-[-0.01em]">
             Marketing
           </p>
           <p className="accent pl-[12%] text-[clamp(52px,8vw,128px)] leading-[0.9] text-wine">that feels</p>
           <div className="flex flex-wrap items-end gap-x-10 gap-y-6">
-            <p className="font-display text-[clamp(48px,7.5vw,120px)] font-extrabold leading-[0.95] tracking-[-0.035em]">
+            <p className="font-serif text-[clamp(56px,8.5vw,136px)] font-medium leading-[0.9] tracking-[-0.01em]">
               human.
             </p>
             <h1 className="max-w-[300px] border-b-2 border-wine pb-5 font-sans text-lg font-semibold leading-snug">
