@@ -4,9 +4,9 @@
 // for now; drop full-page PNGs into /public/portfolio/ and set `image` to use
 // your own captures instead.
 const SITES = [
-  { name: "Seezen Coffee House", url: "https://seezen.in", type: "Website · F&B", image: "" },
+  { name: "Seezen Coffee House", url: "https://www.seezen.in", type: "Website · F&B", image: "/portfolio/seezen.jpg" },
   { name: "REZORA", url: "https://rezora.uk", type: "Shopify store · UK", image: "" },
-  { name: "Effortless Events", url: "https://effortlessevents.in", type: "Website · Events", image: "" },
+  { name: "Effortless Events", url: "https://effortlessevents.in", type: "Website · Events", image: "/portfolio/effortless-events.jpg" },
   { name: "Zammaya", url: "https://zammay.vercel.app", type: "Website · Lounge & bar", image: "/portfolio/zammaya.jpg" },
 ];
 
