@@ -35,12 +35,11 @@ function Row({ row, reverse }: { row: ShowcaseRow; reverse: boolean }) {
               ) : (
                 // TODO: replace with real work from /public/work/<row.id>/
                 <div
-                  className={`flex h-full w-full flex-col justify-between p-6 ${TILE_TONES[i % TILE_TONES.length]}`}
+                  className={`flex h-full w-full flex-col p-6 ${TILE_TONES[i % TILE_TONES.length]}`}
                 >
                   <span className="text-[10px] font-semibold tracking-[0.3em] opacity-70">
                     {row.accent.toUpperCase()}
                   </span>
-                  <span className="font-serif text-3xl italic leading-tight">{it.label}</span>
                 </div>
               )}
             </li>
