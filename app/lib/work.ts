@@ -85,8 +85,15 @@ export const SHOWCASE: ShowcaseRow[] = [
     title: "Instagram",
     accent: "grids",
     aspect: "aspect-[4/5]",
-    width: "w-[240px] md:w-[280px]",
-    items: placeholders(["Zivah Greens", "Seezen", "AOT", "Humanverse", "Og’s", "Paz Goa"]),
+    width: "w-[280px] md:w-[360px]",
+    items: [
+      { src: "/work/grids/mayfair.jpg", label: "Mayfair Instagram grid" },
+      { src: "/work/grids/monet.jpg", label: "Monet Instagram grid" },
+      { src: "/work/grids/cloud.jpg", label: "Cloud stay Instagram grid" },
+      { src: "/work/grids/omora.jpg", label: "Omora Instagram grid" },
+      { src: "/work/grids/surya.jpg", label: "Hotel Surya International Instagram grid" },
+      { src: "/work/grids/velvet-bar.jpg", label: "Restaurant and bar Instagram grid" },
+    ],
   },
   {
     id: "photoshoots",
