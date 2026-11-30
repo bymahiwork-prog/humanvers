@@ -82,20 +82,16 @@ export default function Header() {
             {servicesOpen && (
               <div
                 id="services-menu"
-                className="absolute -left-6 top-10 w-[380px] rounded-[20px] border border-[#e0d3c2] bg-cream p-2.5 shadow-[0_24px_50px_rgba(25,23,21,.18)]"
+                className="absolute -left-6 top-10 w-[300px] rounded-[18px] border border-[#e0d3c2] bg-cream p-2.5 shadow-[0_24px_50px_rgba(25,23,21,.18)]"
               >
                 {SERVICES.map((s) => (
                   <Link
                     key={s.slug}
                     href={serviceHref(s.slug)}
                     onClick={() => setServicesOpen(false)}
-                    className="flex items-baseline gap-4 rounded-[14px] px-4 py-3.5 hover:bg-cream-deep"
+                    className="block rounded-xl px-4 py-3 font-display text-[16px] font-semibold text-ink hover:bg-cream-deep hover:text-wine"
                   >
-                    <span className="w-7 font-serif text-xl italic text-wine">{s.n}</span>
-                    <span className="flex flex-col gap-0.5">
-                      <span className="font-display text-[17px] font-bold text-ink">{s.title}</span>
-                      <span className="text-[13px] text-subtle">{s.menu}</span>
-                    </span>
+                    {s.title}
                   </Link>
                 ))}
               </div>
