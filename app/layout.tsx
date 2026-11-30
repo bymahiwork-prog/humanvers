@@ -19,11 +19,11 @@ const cormorant = Cormorant_Garamond({
 export const metadata: Metadata = {
   metadataBase: new URL(SITE.url),
   title: {
-    default: "Humanverse | AI Digital Marketing Agency in Delhi",
+    default: "Humanverse | AI-Powered Digital Marketing Agency",
     template: "%s | Humanverse",
   },
   description:
-    "AI-powered digital marketing agency in Delhi for restaurants, real estate and D2C brands. Social media, SEO, GEO, ads and AI video. Free audit.",
+    "AI-powered digital marketing agency for restaurants, real estate and D2C brands worldwide. Social media, SEO, GEO, ads and AI video. Free audit.",
   openGraph: {
     type: "website",
     siteName: "Humanverse",
@@ -37,19 +37,13 @@ const orgJsonLd = {
   "@type": "MarketingAgency",
   name: "Humanverse",
   description:
-    "AI-native digital marketing agency in Delhi for restaurants, real estate and product brands.",
+    "AI-native digital marketing agency for restaurants, real estate and product brands worldwide.",
   url: SITE.url,
   logo: `${SITE.url}/humanverse-logo-maroon.png`,
   telephone: SITE.phone,
   email: SITE.email,
-  address: {
-    "@type": "PostalAddress",
-    // TODO: add streetAddress and postalCode
-    addressLocality: `${SITE.locality}, ${SITE.city}`,
-    addressRegion: "Delhi",
-    addressCountry: "IN",
-  },
-  areaServed: ["Delhi NCR", "India"],
+  address: { "@type": "PostalAddress", addressCountry: "IN" },
+  areaServed: "Worldwide",
   founder: { "@type": "Person", name: "Mahika Aswani" },
   sameAs: [SITE.instagramHref],
 };

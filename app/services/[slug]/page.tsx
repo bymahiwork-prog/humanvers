@@ -44,7 +44,7 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
     name: page.h1,
     description: page.metaDescription,
     url: `${SITE.url}${serviceHref(slug)}`,
-    areaServed: ["Delhi NCR", "India"],
+    areaServed: "Worldwide",
     provider: { "@type": "MarketingAgency", name: "Humanverse", url: SITE.url },
   };
   const faqLd = {

@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 import { SERVICES, SITE, serviceHref } from "@/app/lib/site";
 
@@ -27,18 +28,23 @@ export default function Footer() {
           <Link href="/contact" className="hover:text-cream">Contact</Link>
         </div>
       </div>
-      <div aria-hidden="true" className="mt-12 overflow-hidden border-y border-[#3a3430] py-4">
-        <div className="animate-marquee flex w-max gap-10 whitespace-nowrap font-display text-[clamp(28px,3.5vw,48px)] font-extrabold tracking-[-0.02em] text-wine">
-          {Array.from({ length: 8 }).map((_, i) => (
-            <span key={i} className="flex items-center gap-10">
-              HUMANVERSE <span className="accent font-medium text-sand">✦</span>
-            </span>
-          ))}
-        </div>
+      <div className="mx-auto mt-12 flex max-w-[1320px] flex-wrap items-center justify-between gap-4 border-t border-[#3a3430] py-6">
+        <Link href="/" className="flex items-center gap-3" aria-label="Humanverse home">
+          <Image
+            src="/humanverse-mark-sand.png"
+            alt=""
+            width={28}
+            height={29}
+            className="animate-spin-slow"
+          />
+          <span className="font-display text-sm font-medium tracking-[0.25em] text-cream">
+            HUMAN<span className="text-sand">V</span>ERSE
+          </span>
+        </Link>
+        <p className="text-[13px] text-[#a8988c]">
+          © {new Date().getFullYear()} Humanverse. All rights reserved.
+        </p>
       </div>
-      <p className="py-6 text-center text-[13px] text-[#a8988c]">
-        © {new Date().getFullYear()} Humanverse. All rights reserved.
-      </p>
     </footer>
   );
 }

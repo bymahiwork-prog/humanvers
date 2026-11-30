@@ -20,18 +20,18 @@ export const SERVICE_PAGES: ServicePage[] = [
   {
     slug: "social-media-marketing",
     n: "01",
-    metaTitle: "Social Media Marketing Agency in Delhi | Humanverse",
+    metaTitle: "Social Media Marketing Agency | Humanverse",
     metaDescription:
-      "Instagram and social media management in Delhi for restaurants, real estate and D2C brands. Reels, grid design, content calendars and community care.",
+      "Instagram and social media management for restaurants, real estate and D2C brands. Reels, grid design, content calendars and community care.",
     display: ["Feeds people", "stop for."],
-    h1: "Social Media Marketing Agency in Delhi",
+    h1: "Social Media Marketing Agency",
     intro:
       "Reels, grids and stories that make people follow, save and walk in. Planned monthly, posted on time, built around what your audience actually watches.",
     visual: {
       k1: "MONTHLY GRID",
       v1: "9-post feed preview",
       k2: "REEL HOOK",
-      v2: "“POV: you found Delhi’s best brunch”",
+      v2: "“POV: you found the city’s best brunch”",
     },
     pillarsHeading: ["Content that", "works the algorithm."],
     pillars: [
@@ -56,7 +56,7 @@ export const SERVICE_PAGES: ServicePage[] = [
       },
       {
         q: "Do you shoot content or do we send it?",
-        a: "Both work. We shoot in Delhi NCR and Goa, or turn your phone clips into polished reels.",
+        a: "Both work. We shoot on location, or turn your phone clips into polished reels.",
       },
       {
         q: "How fast will my followers grow?",
@@ -67,18 +67,18 @@ export const SERVICE_PAGES: ServicePage[] = [
   {
     slug: "seo-geo-aeo",
     n: "02",
-    metaTitle: "SEO, GEO & AEO Services in Delhi | Humanverse",
+    metaTitle: "SEO, GEO & AEO Services | Humanverse",
     metaDescription:
-      "Rank on Google, win Google Maps and get recommended by ChatGPT and Gemini. SEO, GEO and AEO services in Delhi for local and D2C brands.",
+      "Rank on Google, win Google Maps and get recommended by ChatGPT and Gemini. SEO, GEO and AEO services for local and D2C brands.",
     display: ["Get found on Google.", "And on ChatGPT."],
-    h1: "SEO, GEO & AEO Services in Delhi",
+    h1: "SEO, GEO & AEO Services",
     intro:
       "Your customers search on Google, ask Maps, and now ask AI. We make sure your brand is the answer every time.",
     visual: {
       k1: "GOOGLE",
       v1: "best café near me → Your Café ★ 4.8",
       k2: "AI ANSWER",
-      v2: "“For brunch in Delhi, many locals recommend Your Café…”",
+      v2: "“For brunch nearby, many locals recommend Your Café…”",
     },
     pillarsHeading: ["Three kinds of search.", "One plan."],
     pillars: [
@@ -114,16 +114,16 @@ export const SERVICE_PAGES: ServicePage[] = [
   {
     slug: "meta-google-ads",
     n: "03",
-    metaTitle: "Meta & Google Ads Agency in Delhi | Humanverse",
+    metaTitle: "Meta & Google Ads Agency | Humanverse",
     metaDescription:
-      "Instagram, Facebook and Google Ads that bring leads, bookings and sales. Performance marketing in Delhi with creatives, tracking and weekly optimisation.",
+      "Instagram, Facebook and Google Ads that bring leads, bookings and sales. Performance marketing with creatives, tracking and weekly optimisation.",
     display: ["Ads that bring", "customers."],
-    h1: "Meta & Google Ads Agency in Delhi",
+    h1: "Meta & Google Ads Agency",
     intro:
       "Performance campaigns built for bookings, leads and sales — with creatives, targeting and landing pages that work together.",
     visual: {
       k1: "CAMPAIGN",
-      v1: "Leads · Delhi NCR · 25 km",
+      v1: "Leads · your city · 25 km",
       k2: "AD SET",
       v2: "Weekend brunch — WhatsApp leads",
     },
@@ -158,11 +158,11 @@ export const SERVICE_PAGES: ServicePage[] = [
   {
     slug: "website-design",
     n: "04",
-    metaTitle: "Website Design Company in Delhi | Shopify & SEO | Humanverse",
+    metaTitle: "Website Design Company | Shopify & SEO | Humanverse",
     metaDescription:
-      "Custom, fast, SEO-ready websites and Shopify stores designed in Delhi. Built to rank on Google and turn visitors into enquiries and orders.",
+      "Custom, fast, SEO-ready websites and Shopify stores. Built to rank on Google and turn visitors into enquiries and orders.",
     display: ["Websites that", "sell."],
-    h1: "Website Design & Development Company in Delhi",
+    h1: "Website Design & Development Company",
     intro:
       "Fast, beautiful, search-ready websites and Shopify stores that turn visitors into enquiries and orders.",
     visual: {
@@ -202,11 +202,11 @@ export const SERVICE_PAGES: ServicePage[] = [
   {
     slug: "ai-video-content",
     n: "05",
-    metaTitle: "AI Video & Content Production Agency India | Humanverse",
+    metaTitle: "AI Video & Content Production Agency | Humanverse",
     metaDescription:
-      "AI product videos, brand films and reels for ads and Instagram. Real shoots plus AI video production for restaurants and D2C brands across India.",
+      "AI product videos, brand films and reels for ads and Instagram. Real shoots plus AI video production for restaurants and D2C brands worldwide.",
     display: ["Content that", "moves."],
-    h1: "Content Creation & AI Video Agency in India",
+    h1: "Content Creation & AI Video Agency",
     intro:
       "Shoots, AI-generated video and scripts that make your product look its best — faster, and at a fraction of a full production.",
     visual: {
@@ -218,7 +218,7 @@ export const SERVICE_PAGES: ServicePage[] = [
     pillarsHeading: ["Real shoots.", "AI magic."],
     pillars: [
       { n: "01", title: "Script", body: "Hooks and storyboards planned around what your audience wants to watch." },
-      { n: "02", title: "Shoot", body: "On-site shoots in Delhi NCR, Goa and beyond." },
+      { n: "02", title: "Shoot", body: "On-location shoots wherever your brand is." },
       { n: "03", title: "Generate", body: "AI product and brand videos for ads and reels, made in days." },
     ],
     included: [
@@ -243,11 +243,11 @@ export const SERVICE_PAGES: ServicePage[] = [
   {
     slug: "brand-growth-strategy",
     n: "06",
-    metaTitle: "Brand & Marketing Strategy Consultant in Delhi | Humanverse",
+    metaTitle: "Brand & Marketing Strategy Consultant | Humanverse",
     metaDescription:
-      "Brand positioning, competitor research, pitch decks and monthly performance reports for growing brands in Delhi and across India.",
+      "Brand positioning, competitor research, pitch decks and monthly performance reports for growing brands worldwide.",
     display: ["A plan that", "pays off."],
-    h1: "Brand & Growth Strategy Consulting in Delhi",
+    h1: "Brand & Growth Strategy Consulting",
     intro:
       "Positioning, research, pitch decks and monthly reports — so you always know what's working and what to do next.",
     visual: {

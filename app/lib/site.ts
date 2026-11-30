@@ -11,8 +11,6 @@ export const SITE = {
   email: "humanverse.info@gmail.com",
   instagram: "@humanverse_official",
   instagramHref: "https://instagram.com/humanverse_official",
-  locality: "Shalimar Bagh",
-  city: "Delhi",
 };
 
 export type Service = {
@@ -127,7 +125,7 @@ export const STEPS = [
 
 export const FAQS = [
   {
-    q: "How much does social media management cost in Delhi?",
+    q: "How much does social media management cost?",
     a: "Most brands spend [₹X–₹Y] a month depending on posts, reels and shoots. We share a fixed quote after a free audit.",
   },
   {
@@ -139,8 +137,8 @@ export const FAQS = [
     a: "Most campaigns bring first leads within [X weeks]; we optimise weekly after that.",
   },
   {
-    q: "Do you work outside Delhi?",
-    a: "Yes. We're based in Shalimar Bagh, Delhi, shoot across India including Goa, and run campaigns for brands in the UK and beyond.",
+    q: "Do you work with brands outside India?",
+    a: "Yes. We work with brands around the world — from India to the UK and beyond — and travel for shoots when a project needs it.",
   },
   {
     q: "Do you use AI or real shoots?",

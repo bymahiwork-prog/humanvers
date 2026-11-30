@@ -6,7 +6,7 @@ export default function Hero() {
       <div className="relative mx-auto max-w-[1320px]">
         <div className="mb-7 flex flex-wrap justify-between gap-4 text-[13px] font-semibold tracking-[0.15em] text-subtle">
           <span>( AI-NATIVE MARKETING STUDIO )</span>
-          <span>SHALIMAR BAGH, DELHI</span>
+          <span>WORKING WITH BRANDS WORLDWIDE</span>
         </div>
 
         <div>
@@ -19,7 +19,7 @@ export default function Hero() {
               human.
             </p>
             <h1 className="max-w-[300px] border-b-2 border-wine pb-5 font-sans text-lg font-semibold leading-snug">
-              AI-Powered Digital Marketing Agency in Delhi
+              AI-Powered Digital Marketing Agency
             </h1>
           </div>
         </div>
