@@ -7,7 +7,7 @@ const SITES = [
   { name: "Seezen Coffee House", url: "https://seezen.in", type: "Website · F&B", image: "" },
   { name: "REZORA", url: "https://rezora.uk", type: "Shopify store · UK", image: "" },
   { name: "Effortless Events", url: "https://effortlessevents.in", type: "Website · Events", image: "" },
-  { name: "Vitrea", url: "https://vitreaonline.in", type: "Website · Media", image: "" },
+  { name: "Zammaya", url: "https://zammay.vercel.app", type: "Website · Lounge & bar", image: "/portfolio/zammaya.jpg" },
 ];
 
 const shot = (url: string) =>
