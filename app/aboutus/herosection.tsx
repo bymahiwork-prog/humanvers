@@ -1,5 +1,5 @@
 import Navbar from "../Components/Navbar";
-import AboutHero from "../Components/about/AboutHero";
+import AboutHero from "../Component/aboutus/abouthero";
 
 export default function AboutPage() {
   return (
