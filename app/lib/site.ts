@@ -106,13 +106,48 @@ export const INDUSTRIES = [
   },
 ];
 
-export const CLIENTS = ["Bershka", "Evara", "Pronk", "Seezen", "REZORA"];
+export const CLIENTS = [
+  "Seezen",
+  "Effortless Events",
+  "REZORA",
+  "Zammaya",
+  "Amaare",
+  "Kinder Art Impex",
+  "Art of Taste",
+  "IBCA",
+];
 
-// Results are placeholders until real numbers are confirmed.
-export const CASES = [
-  { client: "Seezen Coffee House", cat: "F&B · KANPUR", result: "[RESULT]", rot: "-rotate-3" },
-  { client: "REZORA", cat: "PRODUCT · UK", result: "[RESULT]", rot: "rotate-2" },
-  { client: "[Fashion client]", cat: "FASHION", result: "[RESULT]", rot: "-rotate-1" },
+export type CaseStudy = {
+  client: string;
+  cat: string;
+  metric?: string; // headline number, only when confirmed
+  metricLabel: string;
+  image?: string;
+  rot: string;
+};
+
+export const CASES: CaseStudy[] = [
+  {
+    client: "Effortless Events",
+    cat: "GOOGLE ADS · EVENTS",
+    metric: "200",
+    metricLabel: "conversations in 30 days",
+    image: "/portfolio/effortless-events.jpg",
+    rot: "-rotate-3",
+  },
+  {
+    client: "Seezen Coffee House",
+    cat: "META ADS · F&B",
+    metricLabel: "Meta Ads, social media & website",
+    image: "/portfolio/seezen.jpg",
+    rot: "rotate-2",
+  },
+  {
+    client: "IBCA",
+    cat: "SOCIAL MEDIA",
+    metricLabel: "Social media management",
+    rot: "-rotate-1",
+  },
 ];
 
 export const STEPS = [
@@ -125,8 +160,8 @@ export const STEPS = [
 
 export const FAQS = [
   {
-    q: "How much does social media management cost?",
-    a: "Most brands spend [₹X–₹Y] a month depending on posts, reels and shoots. We share a fixed quote after a free audit.",
+    q: "How much do your services cost?",
+    a: "Every brand needs something different, so we don't sell one-size packages. Book a free call — we'll audit your brand and send you a clear plan and quote.",
   },
   {
     q: "What are GEO and AEO?",
@@ -134,7 +169,7 @@ export const FAQS = [
   },
   {
     q: "How soon will I see results from ads?",
-    a: "Most campaigns bring first leads within [X weeks]; we optimise weekly after that.",
+    a: "Usually within the first few weeks. Effortless Events got 200 conversations in 30 days from Google Ads, and we keep optimising every week after launch.",
   },
   {
     q: "Do you work with brands outside India?",

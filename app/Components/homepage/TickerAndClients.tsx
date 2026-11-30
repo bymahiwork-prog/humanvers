@@ -22,15 +22,8 @@ export default function TickerAndClients() {
       <section aria-label="Clients" className="px-[5%] pb-10 pt-18">
         <div className="mx-auto flex max-w-[1320px] flex-wrap items-center justify-between gap-x-14 gap-y-6">
           <p className="accent text-[30px] text-wine">Brands we’ve grown —</p>
-          {CLIENTS.map((c, i) => (
-            <span
-              key={c}
-              className={
-                i % 2
-                  ? "font-serif text-[32px] font-semibold text-[#3a302c]"
-                  : "font-display text-[26px] font-extrabold uppercase tracking-[0.12em] text-[#3a302c]"
-              }
-            >
+          {CLIENTS.map((c) => (
+            <span key={c} className="font-serif text-[28px] text-[#3a302c]">
               {c}
             </span>
           ))}

@@ -6,8 +6,8 @@ import TickerAndClients from "@/app/Components/homepage/TickerAndClients";
 import ServicesIndex from "@/app/Components/homepage/ServicesIndex";
 import Industries from "@/app/Components/homepage/Industries";
 import WorkProof from "@/app/Components/homepage/WorkProof";
-import { Founder, Process } from "@/app/Components/homepage/ProcessFounder";
-import { Faq, FinalCta, Testimonials } from "@/app/Components/homepage/QuotesFaqCta";
+import { Process } from "@/app/Components/homepage/ProcessFounder";
+import { Faq, FinalCta } from "@/app/Components/homepage/QuotesFaqCta";
 
 export const metadata: Metadata = {
   title: { absolute: "Humanverse | AI-Powered Digital Marketing Agency" },
@@ -27,8 +27,6 @@ export default function Home() {
         <Industries />
         <WorkProof />
         <Process />
-        <Founder />
-        <Testimonials />
         <Faq />
         <FinalCta />
       </main>
