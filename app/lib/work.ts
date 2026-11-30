@@ -63,7 +63,7 @@ export type ShowcaseRow = {
   accent: string;
   aspect: string; // tailwind aspect class
   width: string; // tile width
-  items: { src?: string; label: string }[];
+  items: { src?: string; label: string; url?: string }[];
 };
 
 export const mshot = (url: string) =>
@@ -74,11 +74,11 @@ const placeholders = (labels: string[]) => labels.map((label) => ({ label }));
 export const SHOWCASE: ShowcaseRow[] = [
   {
     id: "creatives",
-    title: "Social",
+    title: "Social & artist",
     accent: "creatives",
     aspect: "aspect-[4/5]",
     width: "w-[240px] md:w-[280px]",
-    items: placeholders(["Seezen", "Og’s", "Flair", "Zammaya", "AOT", "Paz Goa"]),
+    items: placeholders(["Seezen", "Og’s", "Flair", "DJ night", "Live gig", "Guest artist"]),
   },
   {
     id: "grids",
@@ -110,20 +110,12 @@ export const SHOWCASE: ShowcaseRow[] = [
     aspect: "aspect-[16/10]",
     width: "w-[340px] md:w-[440px]",
     items: [
-      { src: "/portfolio/seezen.jpg", label: "Seezen Coffee House" },
-      { src: "/portfolio/zammaya.jpg", label: "Zammaya" },
-      { src: "/portfolio/effortless-events.jpg", label: "Effortless Events" },
-      { src: "/portfolio/amaare.jpg", label: "Amaare Breeze Bar" },
-      { src: mshot("https://rezora.uk"), label: "REZORA" },
-      { src: mshot("https://kinderartimex.com"), label: "Kinder Artimex" },
+      { src: "/portfolio/seezen.jpg", label: "Seezen Coffee House", url: "https://www.seezen.in" },
+      { src: "/portfolio/zammaya.jpg", label: "Zammaya", url: "https://zammay.vercel.app" },
+      { src: "/portfolio/effortless-events.jpg", label: "Effortless Events", url: "https://effortlessevents.in" },
+      { src: mshot("https://www.amaarebreezebar.com/"), label: "Amaare Breeze Bar", url: "https://www.amaarebreezebar.com/" },
+      { src: mshot("https://rezora.uk"), label: "REZORA", url: "https://rezora.uk" },
+      { src: mshot("https://www.kinderartimpex.com/"), label: "Kinder Art Impex", url: "https://www.kinderartimpex.com/" },
     ],
-  },
-  {
-    id: "artist-creatives",
-    title: "Artist",
-    accent: "creatives",
-    aspect: "aspect-[4/5]",
-    width: "w-[240px] md:w-[280px]",
-    items: placeholders(["DJ night", "Live gig", "Guest artist", "Ladies night", "Season launch", "Festival"]),
   },
 ];

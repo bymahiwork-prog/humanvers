@@ -25,7 +25,16 @@ function Row({ row, reverse }: { row: ShowcaseRow; reverse: boolean }) {
               aria-hidden={i >= base.length}
               className={`${row.width} ${row.aspect} shrink-0 overflow-hidden rounded-2xl`}
             >
-              {it.src ? (
+              {it.src && it.url ? (
+                <a href={it.url} target="_blank" rel="noopener noreferrer" className="block h-full" tabIndex={i >= base.length ? -1 : undefined}>
+                  <img
+                    src={it.src}
+                    alt={`${it.label} — visit site`}
+                    loading="lazy"
+                    className="h-full w-full border border-line object-cover object-top"
+                  />
+                </a>
+              ) : it.src ? (
                 <img
                   src={it.src}
                   alt={it.label}
