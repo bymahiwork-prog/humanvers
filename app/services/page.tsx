@@ -1,18 +1,7 @@
-import Navbar from "../Components/Navbar";
-import ServicesHero from "../Components/service/ServicesHero";
-import ServicesSection from "../Components/service/ServicesSection";
-import ServiceCTA from "../Components/service/ServiceCTA";
+import { redirect } from "next/navigation";
 
-export default function ServicesPage() {
-  return (
-    <main className="min-h-screen bg-[#FAFAFA]">
-      <Navbar />
-
-      <ServicesHero />
-
-      <ServicesSection />
-
-      <ServiceCTA />
-    </main>
-  );
+// Services live in the header dropdown and on individual pages;
+// there is no combined overview page.
+export default function ServicesIndexPage() {
+  redirect("/#services");
 }

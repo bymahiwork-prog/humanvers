@@ -7,7 +7,7 @@ export function Testimonials() {
   return (
     <section className="px-[5%] py-28">
       <div className="mx-auto max-w-[1320px]">
-        <h2 className="accent mb-12 text-[clamp(44px,5vw,72px)] text-wine">In their words</h2>
+        <h2 className="accent mb-12 text-[clamp(34px,4vw,56px)] text-wine">In their words</h2>
         <div className="flex flex-wrap gap-6">
           {QUOTE_STYLES.map((cls, i) => (
             <figure
@@ -43,7 +43,7 @@ export function Faq() {
       />
       <div className="mx-auto flex max-w-[1320px] flex-wrap gap-14">
         <div className="flex flex-[1_1_340px] flex-col gap-5">
-          <h2 className="font-display text-[clamp(44px,5vw,76px)] font-extrabold leading-[0.95] tracking-[-0.025em]">
+          <h2 className="font-display text-[clamp(34px,4vw,56px)] font-extrabold leading-[0.95] tracking-[-0.025em]">
             Good <span className="accent text-wine">questions</span>
           </h2>
           <p className="max-w-[320px] text-base leading-relaxed text-subtle">
@@ -72,7 +72,7 @@ export function FinalCta() {
   return (
     <section id="contact" className="bg-ink px-[5%] pb-10 pt-30 text-cream">
       <div className="mx-auto max-w-[1320px]">
-        <h2 className="font-display text-[clamp(72px,13vw,210px)] font-extrabold leading-[0.85] tracking-[-0.04em]">
+        <h2 className="font-display text-[clamp(56px,8vw,128px)] font-extrabold leading-[0.85] tracking-[-0.04em]">
           Let’s <span className="accent text-sand">talk.</span>
         </h2>
         <div className="mt-16 flex flex-wrap items-end justify-between gap-10">

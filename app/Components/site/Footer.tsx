@@ -36,7 +36,7 @@ export default function Footer() {
       </div>
       <p
         aria-hidden="true"
-        className="mt-14 whitespace-nowrap text-center font-display text-[clamp(52px,13.5vw,210px)] font-extrabold leading-[0.8] tracking-[-0.03em] text-wine"
+        className="mt-14 whitespace-nowrap text-center font-display text-[clamp(48px,12vw,190px)] font-extrabold leading-[0.8] tracking-[-0.03em] text-wine"
       >
         HUMANVERSE
       </p>

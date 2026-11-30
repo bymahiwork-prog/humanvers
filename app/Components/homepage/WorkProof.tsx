@@ -6,7 +6,7 @@ export default function WorkProof() {
     <section id="work" className="bg-ink px-[5%] pb-32 pt-28 text-cream">
       <div className="mx-auto max-w-[1320px]">
         <div className="mb-18 flex flex-wrap items-end justify-between gap-6">
-          <h2 className="font-display text-[clamp(44px,6vw,88px)] font-extrabold leading-[0.95] tracking-[-0.03em]">
+          <h2 className="font-display text-[clamp(34px,4.2vw,60px)] font-extrabold leading-[0.95] tracking-[-0.03em]">
             Proof, <span className="accent text-sand">not promises.</span>
           </h2>
           <Link href="/work" className="border-b-[1.5px] border-sand pb-1 font-semibold text-sand">

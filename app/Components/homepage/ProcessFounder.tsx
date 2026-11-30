@@ -6,7 +6,7 @@ export function Process() {
   return (
     <section className="px-[5%] py-30">
       <div className="mx-auto max-w-[1320px]">
-        <h2 className="mb-16 font-display text-[clamp(44px,6vw,88px)] font-extrabold leading-[0.95] tracking-[-0.03em]">
+        <h2 className="mb-16 font-display text-[clamp(34px,4.2vw,60px)] font-extrabold leading-[0.95] tracking-[-0.03em]">
           How we <span className="accent text-wine">grow you</span>
         </h2>
         <ol className="flex flex-wrap">
@@ -15,7 +15,7 @@ export function Process() {
               key={s.title}
               className={`flex flex-[1_1_220px] flex-col gap-3.5 border-l border-line px-6 pb-6 ${stepOffsets[i]}`}
             >
-              <span className="font-serif text-[96px] font-medium leading-[0.8] text-wine" aria-hidden="true">
+              <span className="font-serif text-[72px] font-medium leading-[0.8] text-wine" aria-hidden="true">
                 {s.n}
               </span>
               <h3 className="font-display text-[26px] font-bold">{s.title}</h3>
@@ -47,7 +47,7 @@ export function Founder() {
             <span className="h-14 font-serif text-[160px] leading-[0.5] text-wine" aria-hidden="true">
               “
             </span>
-            <p className="accent text-[clamp(28px,3vw,42px)] leading-[1.2] text-ink">
+            <p className="accent text-[clamp(24px,2.4vw,34px)] leading-[1.2] text-ink">
               I started Humanverse because I kept seeing great restaurants and brands lose to louder
               competitors online. AI lets us move faster and test more than a traditional agency — but
               it’s the human part, the taste and the story, that makes people choose you.

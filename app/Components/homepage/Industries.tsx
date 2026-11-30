@@ -8,7 +8,7 @@ export default function Industries() {
     <section id="industries" className="bg-wine px-[5%] pb-32 pt-28 text-cream">
       <div className="mx-auto max-w-[1320px]">
         <div className="mb-16 flex flex-wrap items-end justify-between gap-6">
-          <h2 className="accent text-[clamp(48px,6.5vw,96px)] leading-[0.95]">
+          <h2 className="accent text-[clamp(36px,4.5vw,64px)] leading-[0.95]">
             Three worlds.
             <br />
             <span className="font-display font-extrabold not-italic tracking-[-0.03em]">One obsession.</span>
@@ -24,12 +24,12 @@ export default function Industries() {
               href={ind.href}
               className={`flex min-h-[420px] flex-[1_1_320px] flex-col justify-between gap-6 rounded-t-[200px] rounded-b-3xl bg-cream px-9 pb-9 pt-16 text-ink transition-transform hover:-translate-y-1 ${offsets[i]}`}
             >
-              <span className="outline-num text-center font-display text-[110px] font-extrabold leading-[0.8] text-wine">
+              <span className="outline-num text-center font-display text-[84px] font-extrabold leading-[0.8] text-wine">
                 {ind.num}
               </span>
               <div className="flex flex-col gap-3">
                 <span className="text-xs font-bold tracking-[0.2em] text-wine">{ind.tag}</span>
-                <h3 className="font-serif text-[40px] font-semibold leading-none">{ind.title}</h3>
+                <h3 className="font-serif text-[34px] font-semibold leading-none">{ind.title}</h3>
                 <p className="text-[15px] leading-relaxed text-muted">{ind.blurb}</p>
                 <span className="mt-1.5 text-sm font-bold text-wine">{ind.link} →</span>
               </div>

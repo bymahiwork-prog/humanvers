@@ -9,27 +9,25 @@ export default function Hero() {
           <span>SHALIMAR BAGH, DELHI</span>
         </div>
 
-        <h1 className="font-normal">
-          <span className="block font-display text-[clamp(60px,10.5vw,168px)] font-extrabold leading-[0.9] tracking-[-0.035em]">
+        <div>
+          <p className="font-display text-[clamp(48px,7.5vw,120px)] font-extrabold leading-[0.9] tracking-[-0.035em]">
             Marketing
-          </span>
-          <span className="accent block pl-[12%] text-[clamp(64px,11vw,180px)] leading-[0.9] text-wine">
-            that feels
-          </span>
-          <span className="flex flex-wrap items-end gap-x-10 gap-y-6">
-            <span className="font-display text-[clamp(60px,10.5vw,168px)] font-extrabold leading-[0.95] tracking-[-0.035em]">
+          </p>
+          <p className="accent pl-[12%] text-[clamp(52px,8vw,128px)] leading-[0.9] text-wine">that feels</p>
+          <div className="flex flex-wrap items-end gap-x-10 gap-y-6">
+            <p className="font-display text-[clamp(48px,7.5vw,120px)] font-extrabold leading-[0.95] tracking-[-0.035em]">
               human.
-            </span>
-            <span className="max-w-[300px] border-b-2 border-wine pb-5 font-sans text-lg font-semibold leading-snug">
+            </p>
+            <h1 className="max-w-[300px] border-b-2 border-wine pb-5 font-sans text-lg font-semibold leading-snug">
               AI-Powered Digital Marketing Agency in Delhi
-            </span>
-          </span>
-        </h1>
+            </h1>
+          </div>
+        </div>
 
         {/* Floating reel card + spinning badge (desktop only) */}
         <div
           aria-hidden="true"
-          className="absolute right-[2%] top-[70px] hidden h-[400px] w-[250px] rotate-6 flex-col items-center justify-center gap-3 rounded-[28px] bg-wine text-sand shadow-[0_30px_60px_rgba(25,23,21,.25)] lg:flex"
+          className="absolute right-[2%] top-[70px] hidden h-[380px] w-[240px] rotate-6 flex-col items-center justify-center gap-3 rounded-[28px] bg-wine text-sand shadow-[0_30px_60px_rgba(25,23,21,.25)] lg:flex"
         >
           {/* TODO: replace with a muted autoplay client reel (9:16) */}
           <svg width="46" height="46" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.4">
@@ -55,7 +53,7 @@ export default function Hero() {
           </svg>
         </Link>
 
-        <div className="mt-14 flex flex-wrap items-center justify-between gap-8">
+        <div className="mt-12 flex max-w-[640px] flex-col items-start gap-7">
           <p className="max-w-[540px] text-[19px] leading-relaxed text-muted">
             We build marketing systems for{" "}
             <em className="accent text-[23px] text-wine">F&amp;B, real estate and product brands</em> —
