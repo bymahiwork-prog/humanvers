@@ -4,6 +4,7 @@ import { notFound } from "next/navigation";
 import Header from "@/app/Components/site/Header";
 import Footer from "@/app/Components/site/Footer";
 import { FinalCta } from "@/app/Components/homepage/QuotesFaqCta";
+import WebPortfolio from "@/app/Components/service/WebPortfolio";
 import { SERVICE_PAGES, getServicePage } from "@/app/lib/services";
 import { SERVICES, SITE, serviceHref } from "@/app/lib/site";
 
@@ -109,6 +110,8 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
             </div>
           </div>
         </section>
+
+        {slug === "website-design" && <WebPortfolio />}
 
         {/* Pillars */}
         <section className="bg-wine px-[5%] py-24 text-cream">
