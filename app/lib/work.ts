@@ -92,7 +92,7 @@ export const SHOWCASE: ShowcaseRow[] = [
       { src: "/work/grids/cloud.jpg", label: "Cloud stay Instagram grid" },
       { src: "/work/grids/omora.jpg", label: "Omora Instagram grid" },
       { src: "/work/grids/surya.jpg", label: "Hotel Surya International Instagram grid" },
-      { src: "/work/grids/velvet-bar.jpg", label: "Restaurant and bar Instagram grid" },
+      { src: "/work/grids/seezen.jpg", label: "Seezen Coffee House Instagram grid" },
     ],
   },
   {
