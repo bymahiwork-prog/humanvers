@@ -61,7 +61,7 @@ function Row({ row, reverse }: { row: ShowcaseRow; reverse: boolean }) {
 
 export default function Showcase() {
   return (
-    <section aria-label="Work by craft" className="flex flex-col gap-20 border-t border-line py-24">
+    <section aria-label="Work by craft" className="flex flex-col gap-20 py-24">
       {SHOWCASE.map((row, i) => (
         <Row key={row.id} row={row} reverse={i % 2 === 1} />
       ))}
