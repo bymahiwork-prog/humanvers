@@ -10,6 +10,7 @@ export type ShowcaseRow = {
   aspect: string; // tailwind aspect class
   width: string; // tile width
   items: ShowcaseItem[];
+  still?: boolean; // show as a static grid instead of a moving row
 };
 
 export type WorkTab = { id: string; label: string; rows: ShowcaseRow[] };
@@ -33,8 +34,9 @@ const photoshoots = (items: ShowcaseItem[]): ShowcaseRow => ({
   width: "w-[240px] md:w-[300px]",
   items,
 });
-const websites = (items: ShowcaseItem[]): ShowcaseRow => ({
+const websites = (items: ShowcaseItem[], still = false): ShowcaseRow => ({
   id: "websites",
+  still,
   title: "Websites",
   accent: "we’ve built",
   aspect: "aspect-[16/10]",
@@ -63,7 +65,11 @@ export const WORK_TABS: WorkTab[] = [
     label: "F&B & Hospitality",
     rows: [
       social(FNB_SOCIAL),
-      photoshoots([]),
+      photoshoots([
+        { src: "/work/photoshoots/fnb-tartlets.jpg", label: "Plated tartlets — food photoshoot" },
+        { src: "/work/photoshoots/fnb-terrine.jpg", label: "Terrine with vegetable bundle — food photoshoot" },
+        { src: "/work/photoshoots/fnb-fish.jpg", label: "Seared fish with parmesan tuile — food photoshoot" },
+      ]),
       websites([
         { src: "/portfolio/seezen.jpg", label: "Seezen Coffee House", url: "https://www.seezen.in" },
         { src: "/portfolio/zammaya.jpg", label: "Zammaya", url: "https://zammay.vercel.app" },
@@ -76,12 +82,13 @@ export const WORK_TABS: WorkTab[] = [
     id: "product",
     label: "Product & Lifestyle",
     rows: [
-      social([]),
-      photoshoots([]),
-      websites([
+      websites(
+        [
         { src: mshot("https://rezora.uk"), label: "REZORA", url: "https://rezora.uk" },
         { src: mshot("https://www.kinderartimpex.com/"), label: "Kinder Art Impex", url: "https://www.kinderartimpex.com/" },
-      ]),
+        ],
+        true,
+      ),
     ],
   },
 ];

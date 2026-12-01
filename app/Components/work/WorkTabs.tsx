@@ -3,6 +3,7 @@
 import { useState } from "react";
 import { WORK_TABS } from "@/app/lib/work";
 import { Row } from "./Showcase";
+import StillGrid from "./StillGrid";
 
 export default function WorkTabs() {
   const [active, setActive] = useState(WORK_TABS[0].id);
@@ -37,9 +38,13 @@ export default function WorkTabs() {
         aria-labelledby={`tab-${tab.id}`}
         className="flex flex-col gap-20"
       >
-        {rows.map((row, i) => (
-          <Row key={`${tab.id}-${row.id}`} row={row} reverse={i % 2 === 1} />
-        ))}
+        {rows.map((row, i) =>
+          row.still ? (
+            <StillGrid key={`${tab.id}-${row.id}`} row={row} />
+          ) : (
+            <Row key={`${tab.id}-${row.id}`} row={row} reverse={i % 2 === 1} />
+          ),
+        )}
       </div>
     </section>
   );
