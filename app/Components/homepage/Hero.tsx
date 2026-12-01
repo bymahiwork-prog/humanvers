@@ -2,75 +2,44 @@ import Link from "next/link";
 
 export default function Hero() {
   return (
-    <section id="top" className="relative px-[5%] pb-16 pt-14 md:pt-18">
-      <div className="relative mx-auto max-w-[1320px]">
-        <div className="mb-7 flex flex-wrap justify-between gap-4 text-[13px] font-semibold tracking-[0.15em] text-subtle">
-          <span>( AI-NATIVE MARKETING STUDIO )</span>
-          <span>WORKING WITH BRANDS WORLDWIDE</span>
+    <section id="top" className="px-[5%] pb-20 pt-12">
+      <div className="mx-auto max-w-[1320px]">
+        {/* Meta row */}
+        <div className="flex flex-wrap items-center justify-between gap-4 border-b border-line pb-5 text-[11px] font-semibold tracking-[0.3em] text-subtle">
+          <span>AI-NATIVE MARKETING STUDIO</span>
+          <span className="hidden sm:inline">SOCIAL · SEARCH · ADS · WEB</span>
         </div>
 
-        <div>
-          <p className="font-serif text-[clamp(56px,8.5vw,136px)] font-medium leading-[0.9] tracking-[-0.01em]">
-            Marketing
+        {/* Headline */}
+        <p className="pb-16 pt-20 font-serif text-[clamp(56px,9vw,148px)] font-normal leading-[0.95] tracking-[-0.015em] md:pt-28">
+          Marketing that
+          <br />
+          feels <em className="text-wine">human.</em>
+        </p>
+
+        {/* Bottom row */}
+        <div className="grid gap-10 border-t border-line pt-8 md:grid-cols-12 md:gap-8">
+          <h1 className="text-[11px] font-semibold leading-relaxed tracking-[0.3em] text-wine md:col-span-3">
+            AI-POWERED DIGITAL
+            <br />
+            MARKETING AGENCY
+          </h1>
+          <p className="max-w-[520px] text-lg leading-relaxed text-muted md:col-span-5">
+            We build marketing systems for F&amp;B, real estate and product brands — content,
+            search and ads that bring real customers, not just likes.
           </p>
-          <p className="accent pl-[12%] text-[clamp(52px,8vw,128px)] leading-[0.9] text-wine">that feels</p>
-          <div className="flex flex-wrap items-end gap-x-10 gap-y-6">
-            <p className="font-serif text-[clamp(56px,8.5vw,136px)] font-medium leading-[0.9] tracking-[-0.01em]">
-              human.
-            </p>
-            <h1 className="max-w-[300px] border-b-2 border-wine pb-5 font-sans text-lg font-semibold leading-snug">
-              AI-Powered Digital Marketing Agency
-            </h1>
-          </div>
-        </div>
-
-        {/* Floating reel card + spinning badge (desktop only) */}
-        <div
-          aria-hidden="true"
-          className="absolute right-[2%] top-[70px] hidden h-[380px] w-[240px] rotate-6 flex-col items-center justify-center gap-3 rounded-[28px] bg-wine text-sand shadow-[0_30px_60px_rgba(25,23,21,.25)] lg:flex"
-        >
-          {/* TODO: replace with a muted autoplay client reel (9:16) */}
-          <svg width="46" height="46" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.4">
-            <circle cx="12" cy="12" r="10" />
-            <path d="M10 8l6 4-6 4z" />
-          </svg>
-          <span className="text-[13px]">Client reel · 9:16</span>
-        </div>
-        <Link
-          href="/contact"
-          aria-label="Book a free audit"
-          className="animate-spin-slow absolute right-[250px] top-[330px] hidden h-[150px] w-[150px] lg:block"
-        >
-          <svg width="150" height="150" viewBox="0 0 150 150" aria-hidden="true">
-            <defs>
-              <path id="hv-circle" d="M75,75 m-58,0 a58,58 0 1,1 116,0 a58,58 0 1,1 -116,0" />
-            </defs>
-            <circle cx="75" cy="75" r="74" fill="#e9c7a2" />
-            <text fontFamily="var(--font-inter-tight)" fontSize="13" fontWeight="700" letterSpacing="3.2" fill="#70251f">
-              <textPath href="#hv-circle">BOOK A FREE AUDIT • BOOK A FREE AUDIT •</textPath>
-            </text>
-            <path d="M62 88 L88 62 M70 62 H88 V80" stroke="#70251f" strokeWidth="2.5" fill="none" />
-          </svg>
-        </Link>
-
-        <div className="mt-12 flex max-w-[640px] flex-col items-start gap-7">
-          <p className="max-w-[540px] text-[19px] leading-relaxed text-muted">
-            We build marketing systems for{" "}
-            <em className="accent text-[23px] text-wine">F&amp;B, real estate and product brands</em> —
-            content, search and ads that bring real customers, not just likes.
-          </p>
-          <div className="flex flex-wrap gap-3.5">
+          <div className="flex flex-col items-start gap-4 md:col-span-4 md:items-end">
             <Link
               href="/contact"
-              className="rounded-full bg-wine px-7 py-4.5 text-base font-semibold text-cream hover:bg-wine-deep"
+              className="rounded-full bg-wine px-7 py-4 text-[15px] font-semibold text-cream transition-colors hover:bg-ink"
             >
               Book a Free Audit
             </Link>
             <Link
-              href="#work"
-              className="rounded-full border-[1.5px] border-ink px-7 py-4 text-base font-semibold hover:bg-ink hover:text-cream"
+              href="/work"
+              className="border-b border-ink pb-1 text-[13px] font-semibold tracking-[0.2em] transition-colors hover:border-wine hover:text-wine"
             >
-              See Our Work ↓
+              SEE OUR WORK →
             </Link>
           </div>
         </div>
