@@ -117,6 +117,19 @@ export const CLIENTS = [
   "IBCA",
 ];
 
+// Logos for the homepage client strip (cream versions on maroon).
+// Clients without a logo file show their name in serif until one is added.
+export const CLIENT_LOGOS: { name: string; src?: string; w?: number }[] = [
+  { name: "Seezen", src: "/clients/seezen.png", w: 40 },
+  { name: "Effortless Events", src: "/clients/effortless-events.png", w: 170 },
+  { name: "REZORA" },
+  { name: "Zammaya", src: "/clients/zammaya.png", w: 63 },
+  { name: "Amaare", src: "/clients/amaare.svg", w: 62 },
+  { name: "Kinder Art Impex" },
+  { name: "Art of Taste" },
+  { name: "IBCA" },
+];
+
 export type CaseStudy = {
   client: string;
   cat: string;
