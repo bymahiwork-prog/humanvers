@@ -23,30 +23,9 @@ export default function WorkTabs() {
     <section aria-label="Our work by industry" className="pb-24 pt-16">
       <span id="work-fnb" className="block scroll-mt-20" />
       <span id="work-product" className="block scroll-mt-20" />
-      <div className="mx-auto mb-16 w-[90%] max-w-[1320px]">
-        <div role="tablist" aria-label="Industry" className="flex flex-wrap gap-2 border-b border-line">
-          {WORK_TABS.map((t) => (
-            <button
-              key={t.id}
-              type="button"
-              role="tab"
-              aria-selected={t.id === active}
-              aria-controls={`panel-${t.id}`}
-              id={`tab-${t.id}`}
-              onClick={() => setActive(t.id)}
-              className={`-mb-px border-b-2 px-1 pb-4 pr-8 font-serif text-[clamp(22px,2.2vw,30px)] transition-colors ${
-                t.id === active ? "border-wine text-ink" : "border-transparent text-subtle hover:text-ink"
-              }`}
-            >
-              {t.label}
-            </button>
-          ))}
-        </div>
-      </div>
       <div
         id={`panel-${tab.id}`}
-        role="tabpanel"
-        aria-labelledby={`tab-${tab.id}`}
+        aria-label={tab.label}
         className="flex flex-col gap-20"
       >
         {rows.map((row, i) =>
