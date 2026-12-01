@@ -1,34 +1,30 @@
 import Link from "next/link";
+import { CLIENTS } from "@/app/lib/site";
+
+const STATS = [
+  { value: "200", label: "conversations in 30 days for Effortless Events" },
+  { value: String(CLIENTS.length), label: "brands across F&B, events and product" },
+  { value: "Worldwide", label: "clients wherever they are — we work remotely and travel for shoots" },
+];
 
 export default function Hero() {
   return (
-    <section id="top" className="px-[5%] pb-20 pt-12">
-      <div className="mx-auto max-w-[1320px]">
-        {/* Meta row */}
-        <div className="flex flex-wrap items-center justify-between gap-4 border-b border-line pb-5 text-[11px] font-semibold tracking-[0.3em] text-subtle">
-          <span>AI-NATIVE MARKETING STUDIO</span>
-          <span className="hidden sm:inline">SOCIAL · SEARCH · ADS · WEB</span>
-        </div>
-
-        {/* Headline */}
-        <p className="pb-16 pt-20 font-serif text-[clamp(56px,9vw,148px)] font-normal leading-[0.95] tracking-[-0.015em] md:pt-28">
-          Marketing that
-          <br />
-          feels <em className="text-wine">human.</em>
-        </p>
-
-        {/* Bottom row */}
-        <div className="grid gap-10 border-t border-line pt-8 md:grid-cols-12 md:gap-8">
-          <h1 className="text-[11px] font-semibold leading-relaxed tracking-[0.3em] text-wine md:col-span-3">
-            AI-POWERED DIGITAL
-            <br />
-            MARKETING AGENCY
+    <section id="top" className="px-[5%] pb-24 pt-16 md:pt-24">
+      <div className="mx-auto grid max-w-[1320px] items-center gap-14 lg:grid-cols-12 lg:gap-6">
+        <div className="flex flex-col gap-8 lg:col-span-8">
+          <h1 className="text-[11px] font-semibold tracking-[0.3em] text-wine">
+            AI-POWERED DIGITAL MARKETING AGENCY
           </h1>
-          <p className="max-w-[520px] text-lg leading-relaxed text-muted md:col-span-5">
-            We build marketing systems for F&amp;B, real estate and product brands — content,
-            search and ads that bring real customers, not just likes.
+          <p className="font-serif text-[clamp(56px,8.5vw,128px)] font-normal leading-[0.95] tracking-[-0.015em]">
+            Marketing that
+            <br />
+            feels <em className="text-wine">human.</em>
           </p>
-          <div className="flex flex-col items-start gap-4 md:col-span-4 md:items-end">
+          <p className="max-w-[520px] text-lg leading-relaxed text-muted">
+            We build marketing systems for F&amp;B, real estate and product brands — content, search
+            and ads that bring real customers, not just likes.
+          </p>
+          <div className="flex flex-wrap items-center gap-6">
             <Link
               href="/contact"
               className="rounded-full bg-wine px-7 py-4 text-[15px] font-semibold text-cream transition-colors hover:bg-ink"
@@ -43,6 +39,18 @@ export default function Hero() {
             </Link>
           </div>
         </div>
+
+        <dl className="flex flex-col border-t border-line lg:col-span-4 lg:border-l lg:border-t-0 lg:pl-10">
+          {STATS.map((s, i) => (
+            <div
+              key={s.value}
+              className={`flex flex-col-reverse gap-1.5 py-6 ${i < STATS.length - 1 ? "border-b border-line" : ""}`}
+            >
+              <dt className="text-sm leading-relaxed text-muted">{s.label}</dt>
+              <dd className="font-serif text-[clamp(44px,4vw,56px)] leading-none text-wine">{s.value}</dd>
+            </div>
+          ))}
+        </dl>
       </div>
     </section>
   );
