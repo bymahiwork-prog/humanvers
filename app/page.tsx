@@ -12,7 +12,7 @@ import { Faq, FinalCta } from "@/app/Components/homepage/QuotesFaqCta";
 export const metadata: Metadata = {
   title: { absolute: "Humanverse | AI-Powered Digital Marketing Agency" },
   description:
-    "AI-powered digital marketing agency for restaurants, real estate and D2C brands worldwide. Social media, SEO, GEO, ads and AI video. Free audit.",
+    "AI-powered digital marketing agency for restaurants, hospitality and product brands worldwide. Social media, SEO, GEO, ads and AI video. Free audit.",
   alternates: { canonical: "/" },
 };
 

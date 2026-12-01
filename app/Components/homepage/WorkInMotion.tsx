@@ -4,7 +4,7 @@ import { HOME_ROW } from "@/app/lib/work";
 
 export default function WorkInMotion() {
   return (
-    <section id="work" aria-label="Our work" className="flex flex-col gap-10 py-24">
+    <section id="work" aria-label="Our work" className="flex flex-col gap-10 py-14 md:py-20">
       <div className="mx-auto flex w-[90%] max-w-[1320px] flex-wrap items-end justify-between gap-6">
         <div className="flex flex-col gap-4">
           <span className="text-[11px] font-semibold tracking-[0.3em] text-subtle">( OUR WORK )</span>

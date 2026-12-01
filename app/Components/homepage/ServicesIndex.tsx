@@ -5,9 +5,9 @@ const ROMAN = ["I", "II", "III", "IV", "V", "VI"];
 
 export default function ServicesIndex() {
   return (
-    <section id="services" className="px-[5%] pb-28 pt-24">
+    <section id="services" className="px-[5%] py-14 md:py-20">
       <div className="mx-auto max-w-[1320px]">
-        <div className="mb-14 flex flex-wrap items-end justify-between gap-8">
+        <div className="mb-10 flex flex-wrap items-end justify-between gap-8">
           <div className="flex flex-col gap-4">
             <span className="text-xs font-semibold tracking-[0.3em] text-subtle">( SERVICES )</span>
             <h2 className="font-serif text-[clamp(38px,4.4vw,64px)] font-medium leading-[1.02] tracking-[-0.01em]">

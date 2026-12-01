@@ -22,7 +22,7 @@ export const SERVICE_PAGES: ServicePage[] = [
     n: "01",
     metaTitle: "Social Media Marketing Agency | Humanverse",
     metaDescription:
-      "Instagram and social media management for restaurants, real estate and D2C brands. Reels, grid design, content calendars and community care.",
+      "Instagram and social media management for restaurants, hospitality and D2C brands. Reels, grid design, content calendars and community care.",
     display: ["Feeds people", "stop for."],
     h1: "Social Media Marketing Agency",
     intro:

@@ -1,12 +1,12 @@
 import { STEPS } from "@/app/lib/site";
 
-const stepOffsets = ["lg:mt-0", "lg:mt-10", "lg:mt-20", "lg:mt-30", "lg:mt-40"];
+const stepOffsets = ["lg:mt-0", "lg:mt-6", "lg:mt-12", "lg:mt-18", "lg:mt-24"];
 
 export function Process() {
   return (
-    <section className="px-[5%] py-30">
+    <section className="px-[5%] py-14 md:py-20">
       <div className="mx-auto max-w-[1320px]">
-        <h2 className="mb-16 font-display text-[clamp(34px,4.2vw,60px)] font-extrabold leading-[0.95] tracking-[-0.03em]">
+        <h2 className="mb-10 font-display text-[clamp(34px,4.2vw,60px)] font-extrabold leading-[0.95] tracking-[-0.03em]">
           How we <span className="accent text-wine">grow you</span>
         </h2>
         <ol className="flex flex-wrap">

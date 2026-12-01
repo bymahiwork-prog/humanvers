@@ -1,20 +1,20 @@
 import Link from "next/link";
 import { INDUSTRIES } from "@/app/lib/site";
 
-const offsets = ["lg:mt-0", "lg:mt-16", "lg:mt-32"];
+const offsets = ["lg:mt-0", "lg:mt-16"];
 
 export default function Industries() {
   return (
-    <section id="industries" className="bg-wine px-[5%] pb-32 pt-28 text-cream">
+    <section id="industries" className="bg-wine px-[5%] py-14 md:py-20 text-cream">
       <div className="mx-auto max-w-[1320px]">
-        <div className="mb-16 flex flex-wrap items-end justify-between gap-6">
+        <div className="mb-12 flex flex-wrap items-end justify-between gap-6">
           <h2 className="accent text-[clamp(36px,4.5vw,64px)] leading-[0.95]">
-            Three worlds.
+            Two worlds.
             <br />
             <span className="font-display font-extrabold not-italic tracking-[-0.03em]">One obsession.</span>
           </h2>
           <p className="max-w-[320px] text-base leading-relaxed text-[#e6d6c6]">
-            We go deep on three industries, so every campaign starts from what already works.
+            We go deep on two worlds, so every campaign starts from what already works.
           </p>
         </div>
         <div className="flex flex-wrap items-start gap-6">

@@ -36,7 +36,7 @@ export function Faq() {
     })),
   };
   return (
-    <section id="faq" className="px-[5%] pb-30 pt-10">
+    <section id="faq" className="px-[5%] pb-14 pt-4 md:pb-20">
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd).replace(/</g, "\\u003c") }}
@@ -70,7 +70,7 @@ export function Faq() {
 
 export function FinalCta() {
   return (
-    <section id="contact" className="bg-ink px-[5%] pb-10 pt-30 text-cream">
+    <section id="contact" className="bg-ink px-[5%] pb-10 pt-20 text-cream">
       <div className="mx-auto max-w-[1320px]">
         <h2 className="font-display text-[clamp(56px,8vw,128px)] font-extrabold leading-[0.85] tracking-[-0.04em]">
           Let’s <span className="accent text-sand">talk.</span>

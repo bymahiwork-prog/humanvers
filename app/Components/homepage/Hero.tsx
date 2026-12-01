@@ -9,7 +9,7 @@ const STATS = [
 
 export default function Hero() {
   return (
-    <section id="top" className="px-[5%] pb-24 pt-16 md:pt-24">
+    <section id="top" className="px-[5%] pb-14 pt-14 md:pb-16 md:pt-20">
       <div className="mx-auto grid max-w-[1320px] items-center gap-14 lg:grid-cols-12 lg:gap-6">
         <div className="flex flex-col gap-8 lg:col-span-8">
           <h1 className="text-[11px] font-semibold tracking-[0.3em] text-wine">
@@ -21,7 +21,7 @@ export default function Hero() {
             feels <em className="text-wine">human.</em>
           </p>
           <p className="max-w-[520px] text-lg leading-relaxed text-muted">
-            We build marketing systems for F&amp;B, real estate and product brands — content, search
+            We build marketing systems for F&amp;B, hospitality and product brands — content, search
             and ads that bring real customers, not just likes.
           </p>
           <div className="flex flex-wrap items-center gap-6">

@@ -23,7 +23,7 @@ export const metadata: Metadata = {
     template: "%s | Humanverse",
   },
   description:
-    "AI-powered digital marketing agency for restaurants, real estate and D2C brands worldwide. Social media, SEO, GEO, ads and AI video. Free audit.",
+    "AI-powered digital marketing agency for restaurants, hospitality and product brands worldwide. Social media, SEO, GEO, ads and AI video. Free audit.",
   openGraph: {
     type: "website",
     siteName: "Humanverse",
@@ -37,7 +37,7 @@ const orgJsonLd = {
   "@type": "MarketingAgency",
   name: "Humanverse",
   description:
-    "AI-native digital marketing agency for restaurants, real estate and product brands worldwide.",
+    "AI-native digital marketing agency for restaurants, hospitality and product brands worldwide.",
   url: SITE.url,
   logo: `${SITE.url}/humanverse-logo-maroon.png`,
   telephone: SITE.phone,

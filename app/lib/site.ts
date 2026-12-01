@@ -82,22 +82,14 @@ export const serviceHref = (slug: string) => `/services/${slug}`;
 export const INDUSTRIES = [
   {
     num: "01",
-    tag: "F&B",
-    title: "Restaurants & Cafés",
-    blurb: "Reels, Google presence and launch campaigns that fill tables.",
+    tag: "F&B & HOSPITALITY",
+    title: "Restaurants, Cafés & Stays",
+    blurb: "Reels, photoshoots, Google presence and launch campaigns that fill tables and rooms.",
     link: "Restaurant marketing",
     href: "/industries/restaurant-marketing",
   },
   {
     num: "02",
-    tag: "REAL ESTATE",
-    title: "Real Estate",
-    blurb: "Lead-generation ads and listing content that bring site visits.",
-    link: "Real estate marketing",
-    href: "/industries/real-estate-marketing",
-  },
-  {
-    num: "03",
     tag: "PRODUCT",
     title: "Product & D2C Brands",
     blurb: "Shopify stores, AI product video and ads that sell.",
