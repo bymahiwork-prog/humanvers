@@ -5,7 +5,7 @@ import Hero from "@/app/Components/homepage/Hero";
 import TickerAndClients from "@/app/Components/homepage/TickerAndClients";
 import ServicesIndex from "@/app/Components/homepage/ServicesIndex";
 import Industries from "@/app/Components/homepage/Industries";
-import WorkProof from "@/app/Components/homepage/WorkProof";
+import WorkInMotion from "@/app/Components/homepage/WorkInMotion";
 import { Process } from "@/app/Components/homepage/ProcessFounder";
 import { Faq, FinalCta } from "@/app/Components/homepage/QuotesFaqCta";
 
@@ -23,9 +23,9 @@ export default function Home() {
       <main className="overflow-x-hidden">
         <Hero />
         <TickerAndClients />
+        <WorkInMotion />
         <ServicesIndex />
         <Industries />
-        <WorkProof />
         <Process />
         <Faq />
         <FinalCta />

@@ -3,18 +3,20 @@ import { SHOWCASE, type ShowcaseRow } from "@/app/lib/work";
 
 const TILE_TONES = ["bg-wine text-cream", "bg-sand text-ink", "bg-ink text-cream", "bg-cream-deep text-ink"];
 
-function Row({ row, reverse }: { row: ShowcaseRow; reverse: boolean }) {
+export function Row({ row, reverse, hideTitle = false }: { row: ShowcaseRow; reverse: boolean; hideTitle?: boolean }) {
   // Repeat so the strip is always wider than the screen, then double for a seamless loop.
   const base = row.items.length < 6 ? [...row.items, ...row.items] : row.items;
   const loop = [...base, ...base];
 
   return (
     <div className="flex flex-col gap-6">
-      <div className="mx-auto flex w-full max-w-[1320px] items-baseline justify-between px-[5%] xl:px-0">
+      {!hideTitle && (
+      <div className="mx-auto flex w-[90%] max-w-[1320px] items-baseline justify-between">
         <h2 className="font-serif text-[clamp(30px,3.2vw,46px)] font-medium leading-none">
           {row.title} <em className="text-wine">{row.accent}</em>
         </h2>
       </div>
+      )}
       <div className="pause-on-hover overflow-hidden">
         <ul
           className={`flex w-max gap-5 ${reverse ? "animate-marquee-slow-reverse" : "animate-marquee-slow"}`}

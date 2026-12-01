@@ -130,39 +130,6 @@ export const CLIENT_LOGOS: { name: string; src?: string; w?: number }[] = [
   { name: "IBCA" },
 ];
 
-export type CaseStudy = {
-  client: string;
-  cat: string;
-  metric?: string; // headline number, only when confirmed
-  metricLabel: string;
-  image?: string;
-  rot: string;
-};
-
-export const CASES: CaseStudy[] = [
-  {
-    client: "Effortless Events",
-    cat: "GOOGLE ADS · EVENTS",
-    metric: "200",
-    metricLabel: "conversations in 30 days",
-    image: "/portfolio/effortless-events.jpg",
-    rot: "-rotate-3",
-  },
-  {
-    client: "Seezen Coffee House",
-    cat: "META ADS · F&B",
-    metricLabel: "Meta Ads, social media & website",
-    image: "/portfolio/seezen.jpg",
-    rot: "rotate-2",
-  },
-  {
-    client: "IBCA",
-    cat: "SOCIAL MEDIA",
-    metricLabel: "Social media management",
-    rot: "-rotate-1",
-  },
-];
-
 export const STEPS = [
   { n: "i", title: "Understand", body: "We audit your brand, audience and competitors." },
   { n: "ii", title: "Strategize", body: "One clear plan across content, search and ads." },
