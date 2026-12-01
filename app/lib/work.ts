@@ -1,64 +1,90 @@
-// Moving showcase rows on /work. Drop images into /public/work/<folder>/
-// and list them here; rows with no images show placeholder tiles.
+// Work, split by industry first, then by type of work.
+// Drop images into /public/work/<folder>/ and list them here.
+// Rows with no items are hidden automatically.
+export type ShowcaseItem = { src: string; label: string; url?: string };
+
 export type ShowcaseRow = {
   id: string;
   title: string;
   accent: string;
   aspect: string; // tailwind aspect class
   width: string; // tile width
-  items: { src?: string; label: string; url?: string }[];
+  items: ShowcaseItem[];
 };
+
+export type WorkTab = { id: string; label: string; rows: ShowcaseRow[] };
 
 export const mshot = (url: string) =>
   `https://s.wordpress.com/mshots/v1/${encodeURIComponent(url)}?w=1200&h=750&vpw=1280&vph=800`;
 
-const placeholders = (labels: string[]) => labels.map((label) => ({ label }));
+const social = (items: ShowcaseItem[]): ShowcaseRow => ({
+  id: "social",
+  title: "Social",
+  accent: "media",
+  aspect: "aspect-[4/5]",
+  width: "w-[260px] md:w-[320px]",
+  items,
+});
+const photoshoots = (items: ShowcaseItem[]): ShowcaseRow => ({
+  id: "photoshoots",
+  title: "Photo",
+  accent: "shoots",
+  aspect: "aspect-[4/5]",
+  width: "w-[240px] md:w-[300px]",
+  items,
+});
+const websites = (items: ShowcaseItem[]): ShowcaseRow => ({
+  id: "websites",
+  title: "Websites",
+  accent: "we’ve built",
+  aspect: "aspect-[16/10]",
+  width: "w-[320px] md:w-[420px]",
+  items,
+});
 
-export const SHOWCASE: ShowcaseRow[] = [
-  {
-    id: "creatives",
-    title: "Social & artist",
-    accent: "creatives",
-    aspect: "aspect-[4/5]",
-    width: "w-[240px] md:w-[280px]",
-    items: placeholders(["Seezen", "Og’s", "Flair", "DJ night", "Live gig", "Guest artist"]),
-  },
-  {
-    id: "grids",
-    title: "Instagram",
-    accent: "grids",
-    aspect: "aspect-[4/5]",
-    width: "w-[280px] md:w-[360px]",
-    items: [
+const FNB_SOCIAL: ShowcaseItem[] = [
       { src: "/work/grids/mayfair.jpg", label: "Mayfair Instagram grid" },
+      { src: "/work/statics/ibca-chocolatier.jpg", label: "IBCA post — student chocolatier" },
       { src: "/work/grids/monet.jpg", label: "Monet Instagram grid" },
+      { src: "/work/statics/ibca-after-you-join.jpg", label: "IBCA post — what happens after you join" },
       { src: "/work/grids/cloud.jpg", label: "Cloud stay Instagram grid" },
+      { src: "/work/statics/ibca-learning-by-doing.jpg", label: "IBCA post — learning by doing" },
       { src: "/work/grids/omora.jpg", label: "Omora Instagram grid" },
+      { src: "/work/statics/ibca-new-batch.jpg", label: "IBCA post — the new batch" },
       { src: "/work/grids/surya.jpg", label: "Hotel Surya International Instagram grid" },
+      { src: "/work/statics/ibca-student-desserts.jpg", label: "IBCA post — made by students" },
       { src: "/work/grids/seezen.jpg", label: "Seezen Coffee House Instagram grid" },
+      { src: "/work/statics/ibca-petit-gateau.jpg", label: "IBCA post — petit gateau buffet" },
+    ];
+
+export const WORK_TABS: WorkTab[] = [
+  {
+    id: "fnb",
+    label: "F&B & Hospitality",
+    rows: [
+      social(FNB_SOCIAL),
+      photoshoots([]),
+      websites([
+        { src: "/portfolio/seezen.jpg", label: "Seezen Coffee House", url: "https://www.seezen.in" },
+        { src: "/portfolio/zammaya.jpg", label: "Zammaya", url: "https://zammay.vercel.app" },
+        { src: "/portfolio/effortless-events.jpg", label: "Effortless Events", url: "https://effortlessevents.in" },
+        { src: mshot("https://www.amaarebreezebar.com/"), label: "Amaare Breeze Bar", url: "https://www.amaarebreezebar.com/" },
+      ]),
     ],
   },
   {
-    id: "photoshoots",
-    title: "Brand",
-    accent: "photoshoots",
-    aspect: "aspect-[4/5]",
-    width: "w-[240px] md:w-[280px]",
-    items: placeholders(["Food", "Interiors", "Drinks", "Product", "People", "Events"]),
-  },
-  {
-    id: "websites",
-    title: "Websites",
-    accent: "we’ve built",
-    aspect: "aspect-[16/10]",
-    width: "w-[340px] md:w-[440px]",
-    items: [
-      { src: "/portfolio/seezen.jpg", label: "Seezen Coffee House", url: "https://www.seezen.in" },
-      { src: "/portfolio/zammaya.jpg", label: "Zammaya", url: "https://zammay.vercel.app" },
-      { src: "/portfolio/effortless-events.jpg", label: "Effortless Events", url: "https://effortlessevents.in" },
-      { src: mshot("https://www.amaarebreezebar.com/"), label: "Amaare Breeze Bar", url: "https://www.amaarebreezebar.com/" },
-      { src: mshot("https://rezora.uk"), label: "REZORA", url: "https://rezora.uk" },
-      { src: mshot("https://www.kinderartimpex.com/"), label: "Kinder Art Impex", url: "https://www.kinderartimpex.com/" },
+    id: "product",
+    label: "Product & Lifestyle",
+    rows: [
+      social([]),
+      photoshoots([]),
+      websites([
+        { src: mshot("https://rezora.uk"), label: "REZORA", url: "https://rezora.uk" },
+        { src: mshot("https://www.kinderartimpex.com/"), label: "Kinder Art Impex", url: "https://www.kinderartimpex.com/" },
+      ]),
     ],
   },
 ];
+
+// Homepage "Proof, not promises." row
+export const HOME_ROW: ShowcaseRow = social(FNB_SOCIAL);

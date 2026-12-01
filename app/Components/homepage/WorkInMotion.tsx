@@ -1,8 +1,6 @@
 import Link from "next/link";
 import { Row } from "@/app/Components/work/Showcase";
-import { SHOWCASE } from "@/app/lib/work";
-
-const grids = SHOWCASE.find((r) => r.id === "grids")!;
+import { HOME_ROW } from "@/app/lib/work";
 
 export default function WorkInMotion() {
   return (
@@ -21,7 +19,7 @@ export default function WorkInMotion() {
           SEE ALL OUR WORK →
         </Link>
       </div>
-      <Row row={{ ...grids, title: "", accent: "" }} reverse={false} hideTitle />
+      <Row row={HOME_ROW} reverse={false} hideTitle />
     </section>
   );
 }

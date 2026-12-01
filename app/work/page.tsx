@@ -2,13 +2,13 @@ import type { Metadata } from "next";
 import Header from "@/app/Components/site/Header";
 import Footer from "@/app/Components/site/Footer";
 import { FinalCta } from "@/app/Components/homepage/QuotesFaqCta";
-import Showcase from "@/app/Components/work/Showcase";
-import { CLIENTS } from "@/app/lib/site";
+import WorkTabs from "@/app/Components/work/WorkTabs";
+import TickerAndClients from "@/app/Components/homepage/TickerAndClients";
 
 export const metadata: Metadata = {
   title: { absolute: "Our Work | Digital Marketing Case Studies | Humanverse" },
   description:
-    "Client work from Humanverse: restaurant, fashion, events and D2C brands we've grown with social media, SEO, ads and websites.",
+    "Client work from Humanverse: social media, photoshoots and websites for F&B, hospitality and product brands we've helped grow.",
   alternates: { canonical: "/work" },
 };
 
@@ -17,36 +17,26 @@ export default function WorkPage() {
     <>
       <Header />
       <main className="overflow-x-hidden">
-        <section className="px-[5%] pb-14 pt-20">
-          <div className="mx-auto flex max-w-[1320px] flex-col gap-8">
-            <span className="text-xs font-semibold tracking-[0.3em] text-subtle">( SELECTED WORK )</span>
-            <p className="font-serif text-[clamp(52px,7.5vw,116px)] font-medium leading-[0.92] tracking-[-0.01em]">
-              Proof, <em className="text-wine">not promises.</em>
-            </p>
-            <div className="flex flex-wrap items-end justify-between gap-6">
-              <h1 className="border-l-[3px] border-wine pl-4 text-lg font-semibold">
-                Our Work — Digital Marketing Case Studies
+        <section className="px-[5%] pb-12 pt-16 md:pt-20">
+          <div className="mx-auto flex max-w-[1320px] flex-wrap items-end justify-between gap-8">
+            <div className="flex flex-col gap-6">
+              <h1 className="text-[11px] font-semibold tracking-[0.3em] text-wine">
+                OUR WORK — DIGITAL MARKETING CASE STUDIES
               </h1>
-              <p className="max-w-[420px] text-base leading-relaxed text-subtle">
-                Restaurants, fashion labels, event companies and product brands we’ve helped grow —
-                from India to the UK.
+              <p className="font-serif text-[clamp(48px,6vw,92px)] leading-[0.95] tracking-[-0.01em]">
+                Proof, <em className="text-wine">not promises.</em>
               </p>
             </div>
+            <p className="max-w-[400px] text-base leading-relaxed text-subtle">
+              Social media, photoshoots and websites for restaurants, hospitality and product brands
+              around the world.
+            </p>
           </div>
         </section>
 
-        <section aria-label="Brands we've worked with" className="border-y border-line px-[5%] py-14">
-          <div className="mx-auto flex max-w-[1320px] flex-wrap items-center justify-between gap-x-12 gap-y-5">
-            <p className="font-serif text-2xl italic text-wine">Brands we’ve worked with —</p>
-            {CLIENTS.map((c) => (
-              <span key={c} className="font-serif text-[28px] text-[#3a302c]">
-                {c}
-              </span>
-            ))}
-          </div>
-        </section>
+        <WorkTabs />
 
-        <Showcase />
+        <TickerAndClients />
 
         <FinalCta />
       </main>
