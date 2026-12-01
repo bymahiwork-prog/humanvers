@@ -9,7 +9,7 @@ export type ServicePage = {
   display: [string, string]; // [plain, italic accent]
   h1: string;
   intro: string;
-  visual: { k1: string; v1: string; k2: string; v2: string };
+  visual: { k1: string; v1: string; k2: string; v2: string; img?: string };
   pillarsHeading: [string, string];
   pillars: { n: string; title: string; body: string }[];
   included: string[];
@@ -30,6 +30,7 @@ export const SERVICE_PAGES: ServicePage[] = [
     visual: {
       k1: "MONTHLY GRID",
       v1: "9-post feed preview",
+      img: "/work/grids/seezen.jpg",
       k2: "REEL HOOK",
       v2: "“POV: you found the city’s best brunch”",
     },

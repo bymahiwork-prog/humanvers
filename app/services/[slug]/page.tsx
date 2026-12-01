@@ -1,10 +1,13 @@
 import type { Metadata } from "next";
+import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import Header from "@/app/Components/site/Header";
 import Footer from "@/app/Components/site/Footer";
 import { FinalCta } from "@/app/Components/homepage/QuotesFaqCta";
 import WebPortfolio from "@/app/Components/service/WebPortfolio";
+import { Row } from "@/app/Components/work/Showcase";
+import { HOME_ROW } from "@/app/lib/work";
 import { SERVICE_PAGES, getServicePage } from "@/app/lib/services";
 import { SERVICES, SITE, serviceHref } from "@/app/lib/site";
 
@@ -98,12 +101,21 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
                 </a>
               </div>
             </div>
-            <div aria-hidden="true" className="relative min-h-[420px] flex-[1_1_380px]">
+            <div aria-hidden="true" className={`relative flex-[1_1_380px] ${page.visual.img ? "pb-16" : "min-h-[420px]"}`}>
+              {page.visual.img ? (
+                <div className="relative aspect-[4/5] w-[80%] max-w-[420px] -rotate-3 overflow-hidden rounded-3xl border border-[#e0d3c2] bg-cream-deep shadow-[0_24px_50px_rgba(25,23,21,.12)]">
+                  <Image src={page.visual.img} alt="" fill sizes="420px" className="object-cover" priority />
+                  <span className="absolute left-4 top-4 rounded-full bg-cream/95 px-3 py-1.5 text-[11px] font-bold tracking-[0.15em] text-wine">
+                    {page.visual.k1}
+                  </span>
+                </div>
+              ) : (
               <div className="flex h-[290px] -rotate-3 flex-col justify-between rounded-3xl border border-[#e0d3c2] bg-cream-deep p-7 shadow-[0_24px_50px_rgba(25,23,21,.12)]">
                 <span className="text-xs font-bold tracking-[0.15em] text-wine">{page.visual.k1}</span>
                 <span className="accent text-[26px] text-ink">{page.visual.v1}</span>
               </div>
-              <div className="absolute bottom-0 right-0 flex w-[78%] rotate-3 flex-col gap-3 rounded-3xl bg-ink p-7 text-cream shadow-[0_24px_50px_rgba(25,23,21,.3)]">
+              )}
+              <div className={`absolute right-0 flex w-[78%] rotate-3 flex-col gap-3 rounded-3xl bg-ink p-7 text-cream shadow-[0_24px_50px_rgba(25,23,21,.3)] ${page.visual.img ? "bottom-0 max-w-[360px]" : "bottom-0"}`}>
                 <span className="text-xs font-bold tracking-[0.15em] text-sand">{page.visual.k2}</span>
                 <span className="text-[17px] leading-normal">{page.visual.v2}</span>
               </div>
@@ -112,6 +124,11 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
         </section>
 
         {slug === "website-design" && <WebPortfolio />}
+        {slug === "social-media-marketing" && (
+          <section aria-label="Grids and social creatives we've made" className="pb-20">
+            <Row row={HOME_ROW} reverse={false} />
+          </section>
+        )}
 
         {/* Pillars */}
         <section className="bg-wine px-[5%] py-24 text-cream">
