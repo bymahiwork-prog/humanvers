@@ -66,9 +66,18 @@ export const WORK_TABS: WorkTab[] = [
     rows: [
       social(FNB_SOCIAL),
       photoshoots([
-        { src: "/work/photoshoots/fnb-tartlets.jpg", label: "Plated tartlets — food photoshoot" },
-        { src: "/work/photoshoots/fnb-terrine.jpg", label: "Terrine with vegetable bundle — food photoshoot" },
-        { src: "/work/photoshoots/fnb-fish.jpg", label: "Seared fish with parmesan tuile — food photoshoot" },
+        { src: "/work/photoshoots/fnb-martini-table.jpg", label: "Cocktails at a candlelit table — food & drink photoshoot" },
+        { src: "/work/photoshoots/fnb-tartlets.jpg", label: "Plated tartlets — food & drink photoshoot" },
+        { src: "/work/photoshoots/fnb-garnish-pinch.jpg", label: "Chef finishing a salad — food & drink photoshoot" },
+        { src: "/work/photoshoots/fnb-cocktail-lineup.jpg", label: "Cocktail line-up — food & drink photoshoot" },
+        { src: "/work/photoshoots/fnb-terrine.jpg", label: "Terrine with vegetable bundle — food & drink photoshoot" },
+        { src: "/work/photoshoots/fnb-honey-spoon.jpg", label: "Crispy pouch with caviar — food & drink photoshoot" },
+        { src: "/work/photoshoots/fnb-old-fashioned.jpg", label: "Old fashioned at the bar — food & drink photoshoot" },
+        { src: "/work/photoshoots/fnb-fish.jpg", label: "Seared fish with parmesan tuile — food & drink photoshoot" },
+        { src: "/work/photoshoots/fnb-sprouts-plate.jpg", label: "Plated small bites — food & drink photoshoot" },
+        { src: "/work/photoshoots/fnb-croissant-tea.jpg", label: "Croissants and tea pour — food & drink photoshoot" },
+        { src: "/work/photoshoots/fnb-salmon-toast.jpg", label: "Salmon and avocado toasts — food & drink photoshoot" },
+        { src: "/work/photoshoots/fnb-coupe-cocktail.jpg", label: "Coupe cocktail with mint — food & drink photoshoot" },
       ]),
       websites([
         { src: "/portfolio/seezen.jpg", label: "Seezen Coffee House", url: "https://www.seezen.in" },
