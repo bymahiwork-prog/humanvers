@@ -4,28 +4,33 @@ import Image from "next/image";
 import Link from "next/link";
 import { useEffect, useRef, useState } from "react";
 import { SERVICES, serviceHref } from "@/app/lib/site";
+import { INDUSTRY_PAGES, industryHref } from "@/app/lib/industries";
+
+const MENUS = {
+  services: { label: "Services", items: SERVICES.map((s) => ({ href: serviceHref(s.slug), label: s.title })) },
+  industries: { label: "Industries", items: INDUSTRY_PAGES.map((p) => ({ href: industryHref(p.slug), label: p.short })) },
+} as const;
+type MenuId = keyof typeof MENUS;
 
 const NAV = [
-  { label: "Work", href: "/work" },
-  { label: "Industries", href: "/#industries" },
   { label: "About", href: "/aboutus" },
   { label: "Journal", href: "/journal" },
 ];
 
 export default function Header() {
-  const [servicesOpen, setServicesOpen] = useState(false);
+  const [openMenu, setOpenMenu] = useState<MenuId | null>(null);
   const [mobileOpen, setMobileOpen] = useState(false);
-  const dropRef = useRef<HTMLDivElement>(null);
+  const navRef = useRef<HTMLElement>(null);
 
   useEffect(() => {
     const onClick = (e: MouseEvent) => {
-      if (dropRef.current && !dropRef.current.contains(e.target as Node)) {
-        setServicesOpen(false);
+      if (navRef.current && !navRef.current.contains(e.target as Node)) {
+        setOpenMenu(null);
       }
     };
     const onKey = (e: KeyboardEvent) => {
       if (e.key === "Escape") {
-        setServicesOpen(false);
+        setOpenMenu(null);
         setMobileOpen(false);
       }
     };
@@ -36,6 +41,53 @@ export default function Header() {
       document.removeEventListener("keydown", onKey);
     };
   }, []);
+
+  const dropdown = (id: MenuId) => {
+    const m = MENUS[id];
+    const open = openMenu === id;
+    return (
+      <div className="relative">
+        <button
+          type="button"
+          aria-expanded={open}
+          aria-controls={`${id}-menu`}
+          onClick={() => setOpenMenu(open ? null : id)}
+          className="flex items-center gap-1.5 hover:text-wine"
+        >
+          {m.label}
+          <svg
+            width="12"
+            height="12"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            strokeWidth="2.2"
+            aria-hidden="true"
+            className={`transition-transform ${open ? "rotate-180" : ""}`}
+          >
+            <path d="M6 9l6 6 6-6" />
+          </svg>
+        </button>
+        {open && (
+          <div
+            id={`${id}-menu`}
+            className="absolute -left-6 top-10 w-[300px] rounded-[18px] border border-[#e0d3c2] bg-cream p-2.5 shadow-[0_24px_50px_rgba(25,23,21,.18)]"
+          >
+            {m.items.map((it) => (
+              <Link
+                key={it.href}
+                href={it.href}
+                onClick={() => setOpenMenu(null)}
+                className="block rounded-xl px-4 py-3 font-display text-[16px] font-semibold text-ink hover:bg-cream-deep hover:text-wine"
+              >
+                {it.label}
+              </Link>
+            ))}
+          </div>
+        )}
+      </div>
+    );
+  };
 
   return (
     <header className="sticky top-0 z-50 border-b border-[#e0d3c2] bg-cream/95 px-[5%] backdrop-blur">
@@ -56,47 +108,12 @@ export default function Header() {
           </span>
         </Link>
 
-        <nav aria-label="Main" className="hidden items-center gap-8 text-[15px] text-[#3a302c] lg:flex">
-          <div ref={dropRef} className="relative">
-            <button
-              type="button"
-              aria-expanded={servicesOpen}
-              aria-controls="services-menu"
-              onClick={() => setServicesOpen((o) => !o)}
-              className="flex items-center gap-1.5 hover:text-wine"
-            >
-              Services
-              <svg
-                width="12"
-                height="12"
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                strokeWidth="2.2"
-                aria-hidden="true"
-                className={`transition-transform ${servicesOpen ? "rotate-180" : ""}`}
-              >
-                <path d="M6 9l6 6 6-6" />
-              </svg>
-            </button>
-            {servicesOpen && (
-              <div
-                id="services-menu"
-                className="absolute -left-6 top-10 w-[300px] rounded-[18px] border border-[#e0d3c2] bg-cream p-2.5 shadow-[0_24px_50px_rgba(25,23,21,.18)]"
-              >
-                {SERVICES.map((s) => (
-                  <Link
-                    key={s.slug}
-                    href={serviceHref(s.slug)}
-                    onClick={() => setServicesOpen(false)}
-                    className="block rounded-xl px-4 py-3 font-display text-[16px] font-semibold text-ink hover:bg-cream-deep hover:text-wine"
-                  >
-                    {s.title}
-                  </Link>
-                ))}
-              </div>
-            )}
-          </div>
+        <nav ref={navRef} aria-label="Main" className="hidden items-center gap-8 text-[15px] text-[#3a302c] lg:flex">
+          {dropdown("services")}
+          <Link href="/work" className="hover:text-wine">
+            Work
+          </Link>
+          {dropdown("industries")}
           {NAV.map((n) => (
             <Link key={n.label} href={n.href} className="hover:text-wine">
               {n.label}
@@ -128,21 +145,30 @@ export default function Header() {
 
       {mobileOpen && (
         <nav id="mobile-menu" aria-label="Mobile" className="border-t border-[#e0d3c2] px-[5%] pb-8 pt-4 lg:hidden">
-          <p className="mb-2 text-xs font-bold tracking-[0.2em] text-wine">SERVICES</p>
-          <ul className="mb-6 flex flex-col">
-            {SERVICES.map((s) => (
-              <li key={s.slug}>
-                <Link
-                  href={serviceHref(s.slug)}
-                  onClick={() => setMobileOpen(false)}
-                  className="block border-b border-line py-3 font-display text-lg font-semibold"
-                >
-                  {s.title}
-                </Link>
-              </li>
-            ))}
-          </ul>
+          {(Object.keys(MENUS) as MenuId[]).map((id) => (
+            <div key={id}>
+              <p className="mb-2 text-xs font-bold tracking-[0.2em] text-wine">{MENUS[id].label.toUpperCase()}</p>
+              <ul className="mb-6 flex flex-col">
+                {MENUS[id].items.map((it) => (
+                  <li key={it.href}>
+                    <Link
+                      href={it.href}
+                      onClick={() => setMobileOpen(false)}
+                      className="block border-b border-line py-3 font-display text-lg font-semibold"
+                    >
+                      {it.label}
+                    </Link>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          ))}
           <ul className="flex flex-col gap-3 text-lg">
+            <li>
+              <Link href="/work" onClick={() => setMobileOpen(false)}>
+                Work
+              </Link>
+            </li>
             {NAV.map((n) => (
               <li key={n.label}>
                 <Link href={n.href} onClick={() => setMobileOpen(false)}>
