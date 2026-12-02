@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Inter, Inter_Tight, Cormorant_Garamond } from "next/font/google";
+import { Inter, Inter_Tight, Cormorant_Garamond, Unbounded } from "next/font/google";
 import "./globals.css";
 import { SITE } from "@/app/lib/site";
 
@@ -8,6 +8,11 @@ const interTight = Inter_Tight({
   variable: "--font-inter-tight",
   subsets: ["latin"],
   weight: ["500", "600", "700", "800"],
+});
+const unbounded = Unbounded({
+  variable: "--font-unbounded",
+  subsets: ["latin"],
+  weight: ["500", "600"],
 });
 const cormorant = Cormorant_Garamond({
   variable: "--font-cormorant",
@@ -54,7 +59,7 @@ export default function RootLayout({
   return (
     <html
       lang="en"
-      className={`${inter.variable} ${interTight.variable} ${cormorant.variable} h-full antialiased`}
+      className={`${inter.variable} ${interTight.variable} ${cormorant.variable} ${unbounded.variable} h-full antialiased`}
     >
       <body className="min-h-full flex flex-col font-sans">
         <script
