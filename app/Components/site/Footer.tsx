@@ -22,7 +22,7 @@ export default function Footer() {
         </div>
         <div className="flex flex-col">
           <span className="font-semibold text-cream">Company</span>
-          <Link href="/aboutus" className="hover:text-cream">About</Link>
+          <Link href="/about" className="hover:text-cream">About</Link>
           <Link href="/work" className="hover:text-cream">Work</Link>
           <Link href="/journal" className="hover:text-cream">Journal</Link>
           <Link href="/contact" className="hover:text-cream">Contact</Link>

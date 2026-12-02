@@ -13,7 +13,7 @@ const MENUS = {
 type MenuId = keyof typeof MENUS;
 
 const NAV = [
-  { label: "About", href: "/aboutus" },
+  { label: "About", href: "/about" },
   { label: "Journal", href: "/journal" },
 ];
 
