@@ -1,11 +1,10 @@
 import type { Metadata } from "next";
 import Header from "@/app/Components/site/Header";
 import Footer from "@/app/Components/site/Footer";
-import Hero from "@/app/Components/homepage/Hero";
+import { FramedHero, FramedProof } from "@/app/Components/homepage/Framed";
 import TickerAndClients from "@/app/Components/homepage/TickerAndClients";
 import ServicesIndex from "@/app/Components/homepage/ServicesIndex";
 import Industries from "@/app/Components/homepage/Industries";
-import WorkInMotion from "@/app/Components/homepage/WorkInMotion";
 import { Process } from "@/app/Components/homepage/ProcessFounder";
 import { Faq, FinalCta } from "@/app/Components/homepage/QuotesFaqCta";
 
@@ -21,9 +20,9 @@ export default function Home() {
     <>
       <Header />
       <main className="overflow-x-hidden">
-        <Hero />
+        <FramedHero />
         <TickerAndClients />
-        <WorkInMotion />
+        <FramedProof />
         <ServicesIndex />
         <Industries />
         <Process />
