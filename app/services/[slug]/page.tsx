@@ -101,19 +101,52 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
                 </a>
               </div>
             </div>
-            <div aria-hidden="true" className={`relative flex-[1_1_380px] ${page.visual.img ? "pb-16" : "min-h-[420px]"}`}>
+            <div aria-hidden="true" className={`relative flex-[1_1_380px] ${page.visual.wide ? "pb-28" : "pb-16"}`}>
               {page.visual.img ? (
-                <div className="relative aspect-[4/5] w-[80%] max-w-[420px] -rotate-3 overflow-hidden rounded-3xl border border-[#e0d3c2] bg-cream-deep shadow-[0_24px_50px_rgba(25,23,21,.12)]">
-                  <Image src={page.visual.img} alt="" fill sizes="420px" className="object-cover" priority />
+                <div
+                  className={`relative -rotate-3 overflow-hidden rounded-3xl border border-[#e0d3c2] bg-cream-deep shadow-[0_24px_50px_rgba(25,23,21,.12)] ${
+                    page.visual.wide ? "aspect-[16/10] w-[94%] max-w-[600px]" : "aspect-[4/5] w-[80%] max-w-[420px]"
+                  }`}
+                >
+                  <Image
+                    src={page.visual.img}
+                    alt=""
+                    fill
+                    sizes={page.visual.wide ? "600px" : "420px"}
+                    className={`object-cover ${page.visual.wide ? "object-top" : ""}`}
+                    priority
+                  />
                   <span className="absolute left-4 top-4 rounded-full bg-cream/95 px-3 py-1.5 text-[11px] font-bold tracking-[0.15em] text-wine">
                     {page.visual.k1}
                   </span>
                 </div>
               ) : (
-              <div className="flex h-[290px] -rotate-3 flex-col justify-between rounded-3xl border border-[#e0d3c2] bg-cream-deep p-7 shadow-[0_24px_50px_rgba(25,23,21,.12)]">
-                <span className="text-xs font-bold tracking-[0.15em] text-wine">{page.visual.k1}</span>
-                <span className="accent text-[26px] text-ink">{page.visual.v1}</span>
-              </div>
+                <div className="flex w-[94%] max-w-[560px] -rotate-3 flex-col gap-4 rounded-3xl border border-[#e0d3c2] bg-cream p-6 shadow-[0_24px_50px_rgba(25,23,21,.12)]">
+                  <span className="text-xs font-bold tracking-[0.15em] text-wine">{page.visual.k1}</span>
+                  <div className="flex items-center gap-3 rounded-full border border-line bg-white/70 px-5 py-3 text-[15px] text-ink">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" aria-hidden="true">
+                      <circle cx="11" cy="11" r="7" />
+                      <path d="m20 20-3.5-3.5" />
+                    </svg>
+                    best café near me
+                  </div>
+                  {[
+                    { name: "Your Café", meta: "★ 4.8 · 1.2k reviews · Open now", top: true },
+                    { name: "Another café", meta: "★ 4.3 · 640 reviews" },
+                    { name: "Corner bistro", meta: "★ 4.1 · 310 reviews" },
+                  ].map((r) => (
+                    <div
+                      key={r.name}
+                      className={`flex items-center justify-between rounded-2xl px-4 py-3 ${r.top ? "bg-wine text-cream" : "bg-cream-deep text-muted"}`}
+                    >
+                      <span className="flex flex-col">
+                        <span className={`text-[15px] font-semibold ${r.top ? "" : "text-ink"}`}>{r.name}</span>
+                        <span className={`text-[12.5px] ${r.top ? "text-sand" : ""}`}>{r.meta}</span>
+                      </span>
+                      {r.top && <span className="text-[11px] font-bold tracking-[0.15em] text-sand">#1</span>}
+                    </div>
+                  ))}
+                </div>
               )}
               <div className={`absolute right-0 flex w-[78%] rotate-3 flex-col gap-3 rounded-3xl bg-ink p-7 text-cream shadow-[0_24px_50px_rgba(25,23,21,.3)] ${page.visual.img ? "bottom-0 max-w-[360px]" : "bottom-0"}`}>
                 <span className="text-xs font-bold tracking-[0.15em] text-sand">{page.visual.k2}</span>

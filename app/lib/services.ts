@@ -9,7 +9,7 @@ export type ServicePage = {
   display: [string, string]; // [plain, italic accent]
   h1: string;
   intro: string;
-  visual: { k1: string; v1: string; k2: string; v2: string; img?: string };
+  visual: { k1: string; v1: string; k2: string; v2: string; img?: string; wide?: boolean; mock?: "search" };
   pillarsHeading: [string, string];
   pillars: { n: string; title: string; body: string }[];
   included: string[];
@@ -78,6 +78,7 @@ export const SERVICE_PAGES: ServicePage[] = [
     visual: {
       k1: "GOOGLE",
       v1: "best café near me → Your Café ★ 4.8",
+      mock: "search",
       k2: "AI ANSWER",
       v2: "“For brunch nearby, many locals recommend Your Café…”",
     },
@@ -123,10 +124,11 @@ export const SERVICE_PAGES: ServicePage[] = [
     intro:
       "Performance campaigns built for bookings, leads and sales — with creatives, targeting and landing pages that work together.",
     visual: {
-      k1: "CAMPAIGN",
+      k1: "AD CREATIVE",
       v1: "Leads · your city · 25 km",
-      k2: "AD SET",
-      v2: "Weekend brunch — WhatsApp leads",
+      img: "/work/statics/ibca-new-batch.jpg",
+      k2: "CAMPAIGN",
+      v2: "New batch — WhatsApp leads",
     },
     pillarsHeading: ["Every rupee", "tracked."],
     pillars: [
@@ -167,8 +169,10 @@ export const SERVICE_PAGES: ServicePage[] = [
     intro:
       "Fast, beautiful, search-ready websites and Shopify stores that turn visitors into enquiries and orders.",
     visual: {
-      k1: "HOMEPAGE",
+      k1: "SEEZEN.IN",
       v1: "Fast · mobile-first · SEO-ready",
+      img: "/portfolio/seezen.jpg",
+      wide: true,
       k2: "SHOPIFY",
       v2: "Product page — Add to cart",
     },
@@ -211,10 +215,11 @@ export const SERVICE_PAGES: ServicePage[] = [
     intro:
       "Shoots, AI-generated video and scripts that make your product look its best — faster, and at a fraction of a full production.",
     visual: {
-      k1: "AI VIDEO",
-      v1: "Product reveal · 9:16 · 15s",
-      k2: "SHOOT DAY",
-      v2: "On-site food & interiors",
+      k1: "SHOOT DAY",
+      v1: "On-site food & interiors",
+      img: "/work/photoshoots/fnb-coupe-cocktail.jpg",
+      k2: "AI VIDEO",
+      v2: "Product reveal · 9:16 · 15s",
     },
     pillarsHeading: ["Real shoots.", "AI magic."],
     pillars: [
@@ -252,8 +257,9 @@ export const SERVICE_PAGES: ServicePage[] = [
     intro:
       "Positioning, research, pitch decks and monthly reports — so you always know what's working and what to do next.",
     visual: {
-      k1: "GROWTH PLAN",
+      k1: "BRAND DIRECTION",
       v1: "90-day roadmap",
+      img: "/work/grids/mayfair.jpg",
       k2: "REPORT",
       v2: "Monthly performance snapshot",
     },
