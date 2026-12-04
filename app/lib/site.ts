@@ -7,7 +7,7 @@ export const SITE = {
   url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://www.humanverse.in",
   phone: "+91 95997 99389",
   phoneHref: "tel:+919599799389",
-  whatsappHref: "https://wa.me/919599799389",
+  whatsappHref: "https://wa.me/918287644511",
   email: "humanverse.info@gmail.com",
   instagram: "@humanverse_official",
   instagramHref: "https://instagram.com/humanverse_official",
