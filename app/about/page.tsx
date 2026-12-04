@@ -1,9 +1,10 @@
 import type { Metadata } from "next";
 import Image from "next/image";
+import Link from "next/link";
 import Header from "@/app/Components/site/Header";
 import Footer from "@/app/Components/site/Footer";
 import { FinalCta } from "@/app/Components/homepage/QuotesFaqCta";
-import { CLIENTS, SITE } from "@/app/lib/site";
+import { SITE } from "@/app/lib/site";
 
 const TITLE = "About Humanverse | AI-Powered Digital Marketing Agency";
 const DESCRIPTION =
@@ -20,9 +21,8 @@ const FOUNDERS = ["Mahi", "Mayank"];
 
 const BTS = [
   { src: "/about/bts-phone-flatlay.jpg", alt: "Shooting a flat lay on a phone", w: 735, h: 1103, offset: "lg:mt-0" },
-  { src: "/about/bts-podcast-camera.jpg", alt: "Camera set up for a podcast shoot", w: 736, h: 981, offset: "lg:mt-24" },
-  { src: "/about/bts-phone-recording.jpg", alt: "Recording product content on a phone", w: 736, h: 920, offset: "lg:mt-8" },
-  { src: "/about/bts-studio-shoot.jpg", alt: "Studio shoot on a tripod", w: 735, h: 1103, offset: "lg:mt-32" },
+  { src: "/about/bts-podcast-camera.jpg", alt: "Camera set up for a podcast shoot", w: 736, h: 981, offset: "md:mt-16" },
+  { src: "/about/bts-studio-shoot.jpg", alt: "Studio shoot on a tripod", w: 735, h: 1103, offset: "md:mt-8" },
 ];
 
 const MONTH = [
@@ -65,16 +65,39 @@ export default function AboutPage() {
         />
 
         {/* Opening */}
-        <section className="px-[5%] pb-14 pt-20 md:pb-20 md:pt-28">
-          <div className="mx-auto flex max-w-[1100px] flex-col gap-8">
-            <h1 className="text-[11px] font-semibold tracking-[0.3em] text-wine">
-              ABOUT HUMANVERSE — AI-POWERED DIGITAL MARKETING AGENCY
-            </h1>
-            <p className="font-serif text-[clamp(40px,5.6vw,84px)] leading-[1.02] tracking-[-0.01em]">
-              We’re a small team that cares too much about how your brand <em className="text-wine">feels.</em>
-            </p>
-          </div>
-        </section>
+        <div className="px-[3%] py-6">
+          <section className="mx-auto grid max-w-[1400px] overflow-hidden rounded-[28px] border border-line md:grid-cols-[minmax(0,7fr)_minmax(0,5fr)]">
+            <div className="flex flex-col justify-center gap-7 px-7 py-12 md:px-14 md:py-16">
+              <h1 className="text-[11px] font-semibold tracking-[0.3em] text-wine">
+                ABOUT HUMANVERSE — AI-POWERED DIGITAL MARKETING AGENCY
+              </h1>
+              <p className="font-wide text-[clamp(26px,3.4vw,48px)] font-medium uppercase leading-[1.08]">
+                A small team that cares
+                <span className="block text-wine">too much about how your brand feels.</span>
+              </p>
+              <p className="max-w-[480px] text-[15px] leading-relaxed text-muted md:text-base">
+                Founded by Mahi &amp; Mayank. We plan, shoot, post, advertise and build websites for F&amp;B,
+                hospitality and product brands around the world.
+              </p>
+              <Link
+                href="/contact"
+                className="w-fit rounded-full bg-wine px-8 py-4 text-[13px] font-semibold tracking-[0.2em] text-cream transition-colors hover:bg-wine-deep"
+              >
+                WORK WITH US
+              </Link>
+            </div>
+            <div className="relative min-h-[380px] md:min-h-[560px]">
+              <Image
+                src="/about/bts-phone-recording.jpg"
+                alt="Recording product content on a phone during a Humanverse shoot"
+                fill
+                priority
+                sizes="(min-width:768px) 42vw, 100vw"
+                className="object-cover"
+              />
+            </div>
+          </section>
+        </div>
 
         {/* Letter */}
         <section className="border-y border-line bg-cream-deep px-[5%] py-14 md:py-20">
@@ -113,7 +136,7 @@ export default function AboutPage() {
             <h2 className="mb-10 font-serif text-[clamp(32px,3.6vw,52px)] leading-[1.05]">
               Behind the <em className="text-wine">scenes</em>
             </h2>
-            <div className="grid grid-cols-2 gap-4 md:gap-6 lg:grid-cols-4 lg:items-start">
+            <div className="grid grid-cols-2 gap-4 md:grid-cols-3 md:items-start md:gap-6">
               {BTS.map((p) => (
                 <figure key={p.src} className={`overflow-hidden rounded-2xl ${p.offset}`}>
                   <Image
@@ -121,7 +144,7 @@ export default function AboutPage() {
                     alt={p.alt}
                     width={p.w}
                     height={p.h}
-                    sizes="(min-width:1024px) 25vw, 50vw"
+                    sizes="(min-width:768px) 33vw, 50vw"
                     className="h-auto w-full object-cover"
                   />
                 </figure>
@@ -164,21 +187,6 @@ export default function AboutPage() {
                 </li>
               ))}
             </ul>
-          </div>
-        </section>
-
-        {/* Where we've worked */}
-        <section className="border-t border-line px-[5%] py-14 md:py-16">
-          <div className="mx-auto flex max-w-[1100px] flex-col gap-6">
-            <h2 className="text-[11px] font-semibold tracking-[0.3em] text-subtle">BRANDS WE’VE WORKED WITH</h2>
-            <p className="font-serif text-[clamp(26px,3vw,40px)] leading-snug">
-              {CLIENTS.map((c, i) => (
-                <span key={c}>
-                  {c}
-                  {i < CLIENTS.length - 1 && <span className="mx-3 italic text-wine">/</span>}
-                </span>
-              ))}
-            </p>
           </div>
         </section>
 
