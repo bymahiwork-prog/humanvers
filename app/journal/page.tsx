@@ -6,7 +6,7 @@ import Footer from "@/app/Components/site/Footer";
 import { FinalCta } from "@/app/Components/homepage/QuotesFaqCta";
 import { JOURNAL, formatDate, journalHref } from "@/app/lib/journal";
 
-const TITLE = "Journal | Marketing Playbooks for F&B and Product Brands | Humanverse";
+const TITLE = "Journal: Marketing Playbooks for F&B & Product Brands";
 const DESCRIPTION =
   "Practical marketing playbooks for restaurants, cafés, hospitality and D2C brands: Instagram, SEO, GEO, ads and AI video, from the Humanverse team.";
 
@@ -14,7 +14,7 @@ export const metadata: Metadata = {
   title: { absolute: TITLE },
   description: DESCRIPTION,
   alternates: { canonical: "/journal" },
-  openGraph: { title: TITLE, description: DESCRIPTION, url: "/journal" },
+  openGraph: { title: TITLE, description: DESCRIPTION, url: "/journal", images: ["/og.jpg"] },
 };
 
 export default function JournalPage() {

@@ -19,7 +19,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const post = getPost(slug);
   if (!post) return {};
   return {
-    title: { absolute: `${post.title} | Humanverse` },
+    title: { absolute: `${post.seoTitle} | Humanverse` },
     description: post.description,
     alternates: { canonical: journalHref(slug) },
     openGraph: {

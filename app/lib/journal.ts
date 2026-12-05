@@ -5,6 +5,7 @@ export type JournalBlock = { h2: string; paras?: string[]; list?: string[] };
 export type JournalPost = {
   slug: string;
   title: string;
+  seoTitle: string; // under ~60 chars, used in <title>
   description: string;
   category: string;
   date: string; // ISO
@@ -20,6 +21,7 @@ export type JournalPost = {
 export const JOURNAL: JournalPost[] = [
   {
     slug: "get-your-cafe-recommended-by-chatgpt",
+    seoTitle: "Get Your Café Recommended by ChatGPT & AI Search",
     title: "How to get your café recommended by ChatGPT and Google’s AI answers",
     description:
       "A practical guide to GEO and AEO for cafés and restaurants: what AI assistants read, and the five fixes that make your place the one they recommend.",
@@ -97,6 +99,7 @@ export const JOURNAL: JournalPost[] = [
   },
   {
     slug: "restaurant-instagram-monthly-plan",
+    seoTitle: "Restaurant Instagram: What to Post Each Month",
     title: "What should a restaurant post on Instagram? A simple monthly plan",
     description:
       "A realistic monthly Instagram plan for restaurants, cafés and bars: the mix of reels, grids and stories that gets people to save, share and book.",
@@ -163,6 +166,7 @@ export const JOURNAL: JournalPost[] = [
   },
   {
     slug: "ai-product-video-for-d2c-brands",
+    seoTitle: "AI Product Video for D2C Brands: When It Works",
     title: "AI product video for D2C brands: when it works, and when to shoot",
     description:
       "How product brands can use AI-generated video for ads and social, where it beats a traditional shoot, and where real footage still wins.",

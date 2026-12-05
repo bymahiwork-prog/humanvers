@@ -29,7 +29,7 @@ export async function generateMetadata({
     title: { absolute: page.metaTitle },
     description: page.metaDescription,
     alternates: { canonical: serviceHref(slug) },
-    openGraph: { title: page.metaTitle, description: page.metaDescription, url: serviceHref(slug) },
+    openGraph: { title: page.metaTitle, description: page.metaDescription, url: serviceHref(slug), images: ["/og.jpg"] },
   };
 }
 
