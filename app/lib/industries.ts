@@ -93,7 +93,7 @@ export const INDUSTRY_PAGES: IndustryPage[] = [
       },
       {
         title: "Shoots cost too much to test.",
-        body: "A new shoot for every ad idea adds up. AI product video lets you test more angles for a fraction of the cost.",
+        body: "A new shoot for every ad idea adds up. AI product video lets you test more angles without booking a new shoot each time.",
       },
     ],
     services: ["website-design", "ai-video-content", "meta-google-ads", "seo-geo-aeo", "social-media-marketing"],

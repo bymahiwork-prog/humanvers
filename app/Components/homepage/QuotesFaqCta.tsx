@@ -1,30 +1,6 @@
 import Link from "next/link";
 import { FAQS, SITE } from "@/app/lib/site";
 
-const QUOTE_STYLES = ["bg-wine text-cream", "bg-cream-deep text-ink", "bg-ink text-cream"];
-
-export function Testimonials() {
-  return (
-    <section className="px-[5%] py-28">
-      <div className="mx-auto max-w-[1320px]">
-        <h2 className="accent mb-12 text-[clamp(34px,4vw,56px)] text-wine">In their words</h2>
-        <div className="flex flex-wrap gap-6">
-          {QUOTE_STYLES.map((cls, i) => (
-            <figure
-              key={i}
-              className={`m-0 flex min-h-[260px] flex-[1_1_320px] flex-col justify-between gap-7 rounded-[28px] p-9 ${cls}`}
-            >
-              {/* TODO: real client quotes */}
-              <blockquote className="font-serif text-[26px] leading-snug">“[Real client quote]”</blockquote>
-              <figcaption className="text-sm font-semibold">[Client name] · [Business]</figcaption>
-            </figure>
-          ))}
-        </div>
-      </div>
-    </section>
-  );
-}
-
 export function Faq() {
   const faqJsonLd = {
     "@context": "https://schema.org",

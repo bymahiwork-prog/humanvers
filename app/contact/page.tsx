@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Image from "next/image";
+import Link from "next/link";
 import Header from "@/app/Components/site/Header";
 import Footer from "@/app/Components/site/Footer";
 import { SITE } from "@/app/lib/site";
@@ -50,7 +51,7 @@ export default function ContactPage() {
   return (
     <>
       <Header />
-      <main className="overflow-x-hidden">
+      <main id="main" className="overflow-x-hidden">
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(ld).replace(/</g, "\\u003c") }} />
         <div className="px-[3%] py-6">
           <section className="mx-auto grid max-w-[1400px] overflow-hidden rounded-[28px] border border-line md:grid-cols-[minmax(0,7fr)_minmax(0,5fr)]">
@@ -83,6 +84,10 @@ export default function ContactPage() {
                   </li>
                 ))}
               </ul>
+              <p className="max-w-[520px] text-[13px] leading-relaxed text-subtle">
+                When you contact us, we use your details only to reply and prepare your audit or quote. See our{" "}
+                <Link href="/privacy" className="text-wine underline">Privacy Policy</Link>.
+              </p>
             </div>
             <div className="relative min-h-[320px] md:min-h-[560px]">
               <Image

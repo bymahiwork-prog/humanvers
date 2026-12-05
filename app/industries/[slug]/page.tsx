@@ -76,7 +76,7 @@ export default async function IndustryPage({ params }: { params: Promise<{ slug:
   return (
     <>
       <Header />
-      <main className="overflow-x-hidden">
+      <main id="main" className="overflow-x-hidden">
         <script type="application/ld+json" dangerouslySetInnerHTML={ld(serviceLd)} />
         <script type="application/ld+json" dangerouslySetInnerHTML={ld(faqLd)} />
         <script type="application/ld+json" dangerouslySetInnerHTML={ld(crumbsLd)} />

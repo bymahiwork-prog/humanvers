@@ -28,6 +28,7 @@ export default function WorkTabs() {
         aria-label={tab.label}
         className="flex flex-col gap-20"
       >
+        <h2 className="sr-only">{tab.label} work</h2>
         {rows.map((row, i) =>
           row.still ? (
             <StillGrid key={`${tab.id}-${row.id}`} row={row} />

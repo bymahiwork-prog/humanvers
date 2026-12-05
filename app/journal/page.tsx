@@ -22,7 +22,7 @@ export default function JournalPage() {
   return (
     <>
       <Header />
-      <main className="overflow-x-hidden">
+      <main id="main" className="overflow-x-hidden">
         <div className="px-[3%] py-6">
           <div className="mx-auto flex max-w-[1400px] flex-col gap-12 rounded-[28px] border border-line px-[4%] py-12 md:gap-16 md:py-16">
             <header className="flex flex-col gap-5">

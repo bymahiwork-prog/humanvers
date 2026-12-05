@@ -16,7 +16,7 @@ export type ShowcaseRow = {
 export type WorkTab = { id: string; label: string; rows: ShowcaseRow[] };
 
 export const mshot = (url: string) =>
-  `https://s.wordpress.com/mshots/v1/${encodeURIComponent(url)}?w=1200&h=750&vpw=1280&vph=800`;
+  `/_next/image?url=${encodeURIComponent(`https://s.wordpress.com/mshots/v1/${encodeURIComponent(url)}?w=1200&h=750&vpw=1280&vph=800`)}&w=1200&q=75`;
 
 const social = (items: ShowcaseItem[]): ShowcaseRow => ({
   id: "social",
@@ -76,14 +76,13 @@ export const WORK_TABS: WorkTab[] = [
         { src: "/work/photoshoots/fnb-fish.jpg", label: "Seared fish with parmesan tuile — food & drink photoshoot" },
         { src: "/work/photoshoots/fnb-sprouts-plate.jpg", label: "Plated small bites — food & drink photoshoot" },
         { src: "/work/photoshoots/fnb-croissant-tea.jpg", label: "Croissants and tea pour — food & drink photoshoot" },
-        { src: "/work/photoshoots/fnb-salmon-toast.jpg", label: "Salmon and avocado toasts — food & drink photoshoot" },
         { src: "/work/photoshoots/fnb-coupe-cocktail.jpg", label: "Coupe cocktail with mint — food & drink photoshoot" },
       ]),
       websites([
         { src: "/portfolio/seezen.jpg", label: "Seezen Coffee House", url: "https://www.seezen.in" },
         { src: "/portfolio/zammaya.jpg", label: "Zammaya", url: "https://zammay.vercel.app" },
         { src: "/portfolio/effortless-events.jpg", label: "Effortless Events", url: "https://effortlessevents.in" },
-        { src: mshot("https://www.amaarebreezebar.com/"), label: "Amaare Breeze Bar", url: "https://www.amaarebreezebar.com/" },
+        { src: "/portfolio/amaare.jpg", label: "Amaare Breeze Bar", url: "https://www.amaarebreezebar.com/" },
       ]),
     ],
   },

@@ -19,7 +19,7 @@ export default function StillGrid({ row }: { row: ShowcaseRow }) {
               <div className={`${row.aspect} overflow-hidden rounded-2xl border border-line bg-cream-deep`}>
                 <img
                   src={it.src}
-                  alt={`${it.label} website`}
+                  alt={`${it.label} website (opens in a new tab)`}
                   loading="lazy"
                   className="h-full w-full object-cover object-top text-[0px] transition-transform duration-700 group-hover:scale-[1.02]"
                 />

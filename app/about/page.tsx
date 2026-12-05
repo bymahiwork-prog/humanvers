@@ -58,7 +58,7 @@ export default function AboutPage() {
   return (
     <>
       <Header />
-      <main className="overflow-x-hidden">
+      <main id="main" className="overflow-x-hidden">
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(ld).replace(/</g, "\\u003c") }}

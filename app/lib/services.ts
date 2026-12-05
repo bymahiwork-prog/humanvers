@@ -1,5 +1,4 @@
 // Full copy for each service page, from the "Humanverse Website — SEO Content" doc.
-// Bracketed values like [X] are placeholders to confirm before launch.
 
 export type ServicePage = {
   slug: string;
@@ -42,7 +41,7 @@ export const SERVICE_PAGES: ServicePage[] = [
     ],
     included: [
       "Monthly content calendar",
-      "[X] posts a month",
+      "Agreed number of posts a month",
       "Reel scripting & editing",
       "Grid & feed design",
       "Stories & highlights",
@@ -53,7 +52,7 @@ export const SERVICE_PAGES: ServicePage[] = [
     faqs: [
       {
         q: "How many posts do I get each month?",
-        a: "Plans start at [X] posts a month, including reels. Bigger plans add more reels and stories.",
+        a: "It depends on your plan. We agree the number of posts and reels with you up front, and bigger plans add more reels and stories.",
       },
       {
         q: "Do you shoot content or do we send it?",
@@ -101,7 +100,7 @@ export const SERVICE_PAGES: ServicePage[] = [
     faqs: [
       {
         q: "How long does SEO take to show results?",
-        a: "Local results often move in [X] months; competitive keywords take longer. We report progress monthly.",
+        a: "SEO takes time and no one can honestly guarantee rankings. Fixes to your Google profile and website can show early movement; competitive keywords take longer. We report progress every month.",
       },
       {
         q: "What is the difference between SEO and GEO?",
@@ -195,7 +194,7 @@ export const SERVICE_PAGES: ServicePage[] = [
     faqs: [
       {
         q: "How long does a website take?",
-        a: "A brand website takes about [X] weeks; a Shopify store about [X] weeks.",
+        a: "It depends on the number of pages, products and how quickly content is ready. We give you a timeline in writing before we start.",
       },
       {
         q: "Will my website show up on Google?",
@@ -213,7 +212,7 @@ export const SERVICE_PAGES: ServicePage[] = [
     display: ["Content that", "moves."],
     h1: "Content Creation & AI Video Agency",
     intro:
-      "Shoots, AI-generated video and scripts that make your product look its best — faster, and at a fraction of a full production.",
+      "Shoots, AI-generated video and scripts that make your product look its best, often quicker and cheaper than a full production.",
     visual: {
       k1: "SHOOT DAY",
       v1: "On-site food & interiors",

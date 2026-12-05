@@ -92,7 +92,7 @@ export default function Header() {
   return (
     <header className="sticky top-0 z-50 border-b border-[#e0d3c2] bg-cream/95 px-[5%] backdrop-blur">
       <div className="mx-auto flex max-w-[1320px] items-center justify-between gap-6 py-4">
-        <Link href="/" className="flex items-center gap-3" aria-label="Humanverse home">
+        <Link href="/" className="flex items-center gap-3">
           <Image
             src="/humanverse-mark-maroon.png"
             alt=""

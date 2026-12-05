@@ -63,7 +63,7 @@ export const SERVICES: Service[] = [
     title: "Content & AI Video",
     short: "AI Video",
     blurb:
-      "Real shoots and AI-generated video that make your product impossible to scroll past.",
+      "Real shoots and AI-generated video made to stop the scroll.",
     menu: "Shoots, AI video & scripts",
   },
   {
@@ -141,7 +141,7 @@ export const FAQS = [
   },
   {
     q: "How soon will I see results from ads?",
-    a: "Usually within the first few weeks. Effortless Events got 200 conversations in 30 days from Google Ads, and we keep optimising every week after launch.",
+    a: "It depends on your budget, offer and market, so no one can promise results. For Effortless Events, Google Ads brought 200 conversations in the first 30 days. We keep optimising after launch.",
   },
   {
     q: "Do you work with brands outside India?",

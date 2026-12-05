@@ -92,3 +92,26 @@ body {
 section[id] {
   scroll-margin-top: 80px;
 }
+
+/* Accessibility: visible keyboard focus everywhere */
+:focus-visible {
+  outline: 2px solid var(--color-wine);
+  outline-offset: 3px;
+  border-radius: 4px;
+}
+footer :focus-visible,
+.bg-wine :focus-visible,
+.bg-ink :focus-visible {
+  outline-color: var(--color-sand);
+}
+
+/* Pause moving strips on keyboard focus, and when the visitor presses "Pause animations" */
+.pause-on-hover:focus-within > * {
+  animation-play-state: paused;
+}
+html[data-motion="paused"] .animate-marquee,
+html[data-motion="paused"] .animate-marquee-slow,
+html[data-motion="paused"] .animate-marquee-slow-reverse,
+html[data-motion="paused"] .animate-spin-slow {
+  animation-play-state: paused;
+}

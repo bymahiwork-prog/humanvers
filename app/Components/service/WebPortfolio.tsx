@@ -11,7 +11,7 @@ const SITES = [
 ];
 
 const shot = (url: string) =>
-  `https://s.wordpress.com/mshots/v1/${encodeURIComponent(url)}?w=1200&h=2400&vpw=1280&vph=2560`;
+  `/_next/image?url=${encodeURIComponent(`https://s.wordpress.com/mshots/v1/${encodeURIComponent(url)}?w=1200&h=2400&vpw=1280&vph=2560`)}&w=1200&q=75`;
 
 export default function WebPortfolio() {
   return (
@@ -37,7 +37,6 @@ export default function WebPortfolio() {
                 target="_blank"
                 rel="noopener noreferrer"
                 className="group flex flex-col gap-5"
-                aria-label={`${s.name} — visit live site`}
               >
                 {/* Browser frame */}
                 <div className="overflow-hidden rounded-2xl border border-line bg-cream-deep shadow-[0_24px_50px_rgba(25,23,21,.10)] transition-shadow duration-500 group-hover:shadow-[0_30px_60px_rgba(25,23,21,.18)]">
@@ -61,7 +60,7 @@ export default function WebPortfolio() {
                     <h3 className="font-serif text-[28px] font-medium leading-tight">{s.name}</h3>
                     <span className="text-sm text-subtle">{s.type}</span>
                   </div>
-                  <span className="text-[11px] font-semibold tracking-[0.3em] text-wine">VISIT SITE ↗</span>
+                  <span className="text-[11px] font-semibold tracking-[0.3em] text-wine">VISIT SITE ↗<span className="sr-only"> (opens in a new tab)</span></span>
                 </div>
               </a>
             </li>

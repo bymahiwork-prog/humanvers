@@ -72,7 +72,7 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
   return (
     <>
       <Header />
-      <main className="overflow-x-hidden">
+      <main id="main" className="overflow-x-hidden">
         <script type="application/ld+json" dangerouslySetInnerHTML={ld(serviceLd)} />
         <script type="application/ld+json" dangerouslySetInnerHTML={ld(faqLd)} />
         <script type="application/ld+json" dangerouslySetInnerHTML={ld(crumbsLd)} />
@@ -122,7 +122,10 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
                 </div>
               ) : (
                 <div className="flex w-[94%] max-w-[560px] -rotate-3 flex-col gap-4 rounded-3xl border border-[#e0d3c2] bg-cream p-6 shadow-[0_24px_50px_rgba(25,23,21,.12)]">
-                  <span className="text-xs font-bold tracking-[0.15em] text-wine">{page.visual.k1}</span>
+                  <span className="flex justify-between text-xs font-bold tracking-[0.15em] text-wine">
+                    {page.visual.k1}
+                    <span className="font-semibold text-subtle">ILLUSTRATIVE EXAMPLE</span>
+                  </span>
                   <div className="flex items-center gap-3 rounded-full border border-line bg-white/70 px-5 py-3 text-[15px] text-ink">
                     <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" aria-hidden="true">
                       <circle cx="11" cy="11" r="7" />

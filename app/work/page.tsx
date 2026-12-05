@@ -18,7 +18,7 @@ export default function WorkPage() {
   return (
     <>
       <Header />
-      <main className="overflow-x-hidden">
+      <main id="main" className="overflow-x-hidden">
         <section className="relative isolate overflow-hidden bg-ink text-cream">
           <div aria-hidden className="absolute inset-y-0 right-0 -z-10 w-full md:w-[55%]">
             <Image

@@ -6,7 +6,7 @@ const FRAME = "rounded-[28px] border border-line";
 
 const HERO_IMAGES = [
   "/work/photoshoots/fnb-coupe-cocktail.jpg",
-  "/work/photoshoots/fnb-salmon-toast.jpg",
+  "/work/photoshoots/fnb-tartlets.jpg",
   "/work/photoshoots/fnb-old-fashioned.jpg",
 ];
 
@@ -18,21 +18,21 @@ const PILLARS = [
 
 // Bento gallery: position classes per tile on desktop.
 const GALLERY = [
-  { src: "/work/photoshoots/fnb-cocktail-lineup.jpg", cls: "lg:row-span-2" },
-  { src: "/work/grids/seezen.jpg", cls: "" },
-  { src: "/work/photoshoots/fnb-tartlets.jpg", cls: "" },
-  { src: "/work/grids/mayfair.jpg", cls: "lg:row-span-2" },
-  { src: "/work/photoshoots/fnb-martini-table.jpg", cls: "col-span-2" },
-  { src: "/work/photoshoots/fnb-croissant-tea.jpg", cls: "" },
-  { src: "/work/grids/omora.jpg", cls: "" },
-  { src: "/work/photoshoots/fnb-garnish-pinch.jpg", cls: "" },
-  { src: "/work/grids/monet.jpg", cls: "" },
+  { src: "/work/photoshoots/fnb-cocktail-lineup.jpg", cls: "lg:row-span-2", alt: "Cocktail line-up from a bar photoshoot" },
+  { src: "/work/grids/seezen.jpg", cls: "", alt: "Seezen Coffee House Instagram grid" },
+  { src: "/work/photoshoots/fnb-terrine.jpg", cls: "", alt: "Vegetable terrine from a restaurant photoshoot" },
+  { src: "/work/grids/mayfair.jpg", cls: "lg:row-span-2", alt: "Mayfair Instagram grid" },
+  { src: "/work/photoshoots/fnb-martini-table.jpg", cls: "col-span-2", alt: "Cocktails on a candlelit table" },
+  { src: "/work/photoshoots/fnb-croissant-tea.jpg", cls: "", alt: "Croissants and tea at a café table" },
+  { src: "/work/grids/omora.jpg", cls: "", alt: "Omora Instagram grid" },
+  { src: "/work/photoshoots/fnb-garnish-pinch.jpg", cls: "", alt: "A chef finishing a dish with a garnish" },
+  { src: "/work/grids/monet.jpg", cls: "", alt: "Monet Instagram grid" },
 ];
 
 const STORIES = [
-  { client: "Effortless Events", what: "Google Ads", body: "200 conversations in the first 30 days, from search ads built around how couples plan events." },
-  { client: "Seezen", what: "Social, Meta ads & website", body: "A café feed with a clear look, ads that bring people in, and a website to match." },
-  { client: "IBCA", what: "Social media", body: "Grids, statics and reels for a bakery & culinary academy, posted every week." },
+  { client: "Effortless Events", what: "Google Ads", body: "200 conversations in the first 30 days from Google Ads." },
+  { client: "Seezen", what: "Social, Meta ads & website", body: "A café feed with a clear look, Meta ads and a website to match." },
+  { client: "IBCA", what: "Social media", body: "Grids, statics and reels for their Instagram." },
   { client: "REZORA", what: "Shopify store", body: "A UK cookware store built for search and AI answers from day one." },
 ];
 
@@ -130,7 +130,7 @@ export function FramedProof() {
             <div className="grid auto-rows-[160px] grid-cols-2 gap-3 md:auto-rows-[200px] lg:grid-cols-4">
               {GALLERY.map((g) => (
                 <div key={g.src} className={`relative overflow-hidden rounded-[16px] ${g.cls}`}>
-                  <Image src={g.src} alt="" fill sizes="(min-width:1024px) 25vw, 50vw" className="object-cover transition-transform duration-500 hover:scale-[1.04]" />
+                  <Image src={g.src} alt={g.alt} fill sizes="(min-width:1024px) 25vw, 50vw" className="object-cover transition-transform duration-500 hover:scale-[1.04]" />
                 </div>
               ))}
             </div>

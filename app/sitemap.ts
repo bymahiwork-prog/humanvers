@@ -11,6 +11,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: u("/about"), changeFrequency: "yearly", priority: 0.6 },
     { url: u("/contact"), changeFrequency: "yearly", priority: 0.7 },
     { url: u("/journal"), changeFrequency: "weekly", priority: 0.7 },
+    ...["/privacy", "/terms", "/cookies", "/refunds"].map((p) => ({ url: u(p), changeFrequency: "yearly" as const, priority: 0.3 })),
     ...SERVICES.map((s) => ({ url: u(`/services/${s.slug}`), changeFrequency: "monthly" as const, priority: 0.9 })),
     ...INDUSTRY_PAGES.map((p) => ({ url: u(industryHref(p.slug)), changeFrequency: "monthly" as const, priority: 0.9 })),
     ...JOURNAL.map((p) => ({ url: u(journalHref(p.slug)), lastModified: p.date, changeFrequency: "yearly" as const, priority: 0.6 })),

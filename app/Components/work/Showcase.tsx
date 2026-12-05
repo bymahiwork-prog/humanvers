@@ -31,7 +31,7 @@ export function Row({
             const img = (
               <img
                 src={it.src}
-                alt={it.url ? `${it.label} — visit site` : it.label}
+                alt={it.url ? `${it.label} — visit site (opens in a new tab)` : it.label}
                 loading="lazy"
                 className="h-full w-full border border-line bg-cream-deep object-cover object-top text-[0px]"
               />
