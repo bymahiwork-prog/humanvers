@@ -21,7 +21,7 @@ Each post is one JSON file with exactly these fields (see the three existing fil
   "title": "The calendar title, word for word",
   "seoTitle": "A shorter version under 60 characters",
   "description": "One or two sentences, 120-160 characters, for Google and social previews.",
-  "category": "One of: Social media | SEO & GEO | Ads | Launches | Content & AI video | Hospitality | Websites",
+  "category": "One of: Social media | SEO & GEO | Ads | Product brands | Restaurants & bars | Hospitality | Events | Brand growth",
   "date": "YYYY-MM-DD (today)",
   "readMins": 5,
   "image": "/work/photoshoots/<file>.jpg",
@@ -34,7 +34,7 @@ Each post is one JSON file with exactly these fields (see the three existing fil
 ```
 
 - `slug`: from the title, short (4-8 words), no dates, unique in `content/journal/`.
-- `category` maps from the calendar `pillar`: Restaurant & café social → Social media; Google, SEO & AI search → SEO & GEO; Ads → Ads; Launches → Launches; D2C, product & AI video → Content & AI video; Hospitality, events & shoots → Hospitality; Websites & working with an agency → Websites.
+- `category` maps from the calendar `pillar`: Social media & content → Social media; Google, SEO & AI search → SEO & GEO; Ads → Ads; Product & D2C brands → Product brands; Restaurants & bars → Restaurants & bars; Hotels & hospitality → Hospitality; Events & catering → Events; Launches & growing a brand → Brand growth.
 - `related`: 1-2 of these service slugs only: `social-media-marketing`, `seo-geo-aeo`, `meta-google-ads`, `website-design`, `ai-video-content`, `brand-growth-strategy`.
 - `image`: pick one that fits from `public/work/photoshoots/` (food and drink shoots) or `public/work/grids/` (Instagram grids). Do not use `public/about/` images. Avoid using the same image as the previous 2 posts.
 - `body`: 5-7 sections. Each section is an `h2` plus `paras` (1-3 short paragraphs) and/or a `list`. 700-1,100 words in total. `readMins` = words ÷ 200, rounded.
@@ -44,14 +44,14 @@ Each post is one JSON file with exactly these fields (see the three existing fil
 
 Google penalises mass-produced pages written mainly to rank ("scaled content abuse"). Every post must be genuinely useful on its own.
 
-- Write for a restaurant, café, hotel or product-brand owner in India. Plain, warm English. Short sentences. No jargon without a one-line explanation.
+- Write for business owners and marketers across F&B, hospitality, events and product/D2C brands, in India and abroad. Humanverse is not a café agency: unless the title is about a specific industry, use examples from a mix of industries (a product brand, a hotel, an event company, a restaurant), not cafés by default. Plain, warm English. Short sentences. No jargon without a one-line explanation.
 - Give practical steps, checklists, examples and templates someone can use today. Lead each section with its point.
 - Never invent statistics, studies, percentages, prices, client results or quotes. If a number is not below, do not use one.
 - Only these Humanverse facts may be used, and only where they genuinely fit:
   - Effortless Events: Google Ads brought 200 conversations in the first 30 days.
   - Humanverse built REZORA's UK Shopify store, and the websites for Seezen Coffee House and Effortless Events.
   - Humanverse runs Instagram for Seezen Coffee House and IBCA, and shoots food and drink content on location.
-  - Humanverse works with F&B, hospitality and product brands worldwide.
+  - Humanverse works with F&B, hospitality, events and product brands worldwide.
 - Do not name competitors. Do not claim to be "the best" or "number one". Do not promise rankings or results.
 - No two posts may read alike: check the last 5 posts in `content/journal/` and use a different structure and opening.
 - Do not copy text from other websites. Write it fresh.
