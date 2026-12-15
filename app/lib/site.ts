@@ -4,7 +4,7 @@
 export const SITE = {
   name: "Humanverse",
   // TODO: replace with the live domain before launch.
-  url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://www.humanverse.in",
+  url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://www.humanverseai.in",
   phone: "+91 95997 99389",
   phoneHref: "tel:+919599799389",
   whatsappHref: "https://wa.me/918287644511",
