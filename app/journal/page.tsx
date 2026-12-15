@@ -18,7 +18,7 @@ export const metadata: Metadata = {
 };
 
 export default function JournalPage() {
-  const [featured, ...rest] = [...JOURNAL].sort((a, b) => b.date.localeCompare(a.date));
+  const [featured, ...rest] = JOURNAL;
   return (
     <>
       <Header />

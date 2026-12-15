@@ -1,0 +1,64 @@
+{
+  "slug": "ai-product-video-for-d2c-brands",
+  "seoTitle": "AI Product Video for D2C Brands: When It Works",
+  "title": "AI product video for D2C brands: when it works, and when to shoot",
+  "description": "How product brands can use AI-generated video for ads and social, where it beats a traditional shoot, and where real footage still wins.",
+  "category": "Content & AI video",
+  "date": "2026-12-02",
+  "readMins": 5,
+  "image": "/work/photoshoots/fnb-garnish-pinch.jpg",
+  "imageAlt": "A hand adding a garnish, close up",
+  "intro": "AI video tools can now turn a handful of product photos into short, polished clips. Used well, they let a D2C brand test far more ad ideas for the same budget. Used badly, they look fake. Here is where the line is.",
+  "body": [
+    {
+      "h2": "Where AI product video works well",
+      "list": [
+        "Testing ad angles: make several versions of an idea quickly and let the numbers pick the winner.",
+        "Product reveals and hero moments: a pan turning in soft light, a bottle catching a sunrise, a box opening.",
+        "Seasonal and launch content when there is no time or budget for a full shoot.",
+        "Backgrounds and settings you can’t easily access, like a sunny kitchen in winter."
+      ]
+    },
+    {
+      "h2": "Where a real shoot still wins",
+      "list": [
+        "Hands using the product, food being cooked, fabric moving on a person. Close, detailed human interaction is still where AI slips.",
+        "Founder and team content, testimonials and anything that has to feel real.",
+        "Hero imagery for your website, which people look at closely and for longer."
+      ]
+    },
+    {
+      "h2": "The best approach is both",
+      "paras": [
+        "Start with a short, well-planned shoot to capture accurate product photos and a few human moments. Use those as the base for AI video, so colours, shapes and details stay true to the real product.",
+        "This gives you a steady stream of fresh creatives for ads, which matters because ad performance drops when people see the same video too often."
+      ]
+    },
+    {
+      "h2": "Keep it honest",
+      "paras": [
+        "AI video should show your product as it really is. Never change what the product looks like or what it does. Customers who feel misled return products and leave reviews."
+      ]
+    },
+    {
+      "h2": "How to measure it",
+      "paras": [
+        "Judge AI creatives like any other ad: hook rate (did people stop?), click-through rate and cost per purchase. Keep the winners running, refresh the rest every few weeks."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Is AI product video cheaper than a shoot?",
+      "a": "Usually, per video. The biggest saving is in testing: you can make many variations of an idea without booking a new shoot for each one."
+    },
+    {
+      "q": "Will customers notice it’s AI?",
+      "a": "Done carefully, with accurate product photos as the base, most short clips look natural. Close-up human interaction is where it is most noticeable, which is why we still shoot those moments for real."
+    }
+  ],
+  "related": [
+    "ai-video-content",
+    "meta-google-ads"
+  ]
+}
