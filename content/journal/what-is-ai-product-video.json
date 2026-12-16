@@ -1,0 +1,102 @@
+{
+  "slug": "what-is-ai-product-video",
+  "title": "What is AI product video and how do D2C brands use it?",
+  "seoTitle": "What Is AI Product Video? A Guide for D2C Brands",
+  "description": "AI product video explained in plain English: what it is, the main types, five ways D2C brands use it, and a simple workflow to make your first clips.",
+  "category": "Product brands",
+  "date": "2026-12-16",
+  "readMins": 5,
+  "image": "/work/photoshoots/fnb-honey-spoon.jpg",
+  "imageAlt": "A spoon lifting honey from a jar, close up",
+  "intro": "AI product video is short video made with AI tools, using real photos of your product as the starting point. For a D2C brand, it means more ad and social content without booking a new shoot every time. This guide explains what it is, the forms it takes, and how to make your first clips well.",
+  "body": [
+    {
+      "h2": "A plain definition",
+      "paras": [
+        "An AI video tool takes an input, usually a product photo plus a written description of the scene, and generates a few seconds of moving footage. The product can rotate, catch the light, sit in a new setting or be revealed from a box.",
+        "The key word is input. The tool does not know what your product looks like. It only knows what you show it. Clean, accurate photos give you clips that look like your real product. Vague photos give you something that looks almost right, which is worse than nothing."
+      ]
+    },
+    {
+      "h2": "The four main types",
+      "list": [
+        "Photo to motion: a still product photo is animated. A bottle turns slowly, steam rises from a cup, a fabric ripples. This is the simplest and most reliable type.",
+        "New scene: the product is placed in a setting you never shot, such as a beach, a marble kitchen or a snowy window ledge.",
+        "Edited footage: real video you already have is changed, for example a new background, a different season or an extra product in the frame.",
+        "Presenter video: an AI-generated person talks about the product. Use this one carefully. If a viewer could mistake it for a real customer, it can mislead, so label it clearly or skip it."
+      ]
+    },
+    {
+      "h2": "Five ways D2C brands use it",
+      "paras": [
+        "Most brands start with ads, then find it useful across the whole journey from first view to checkout."
+      ],
+      "list": [
+        "Ad testing: make several versions of one idea, with different openings, settings or colours, and let real results decide which one gets the budget.",
+        "Product pages: a short looping clip at the top of a product page shows shape, texture and scale better than a still photo.",
+        "Marketplace and catalogue listings: a moving thumbnail can help a product stand out in a grid of static images, where the platform allows video.",
+        "Launch teasers: build anticipation for a new flavour, colourway or bundle before the stock even arrives, using photos from the sample.",
+        "Seasonal refreshes: put the same hero product into a festive, summer or gifting setting without a new shoot each season."
+      ]
+    },
+    {
+      "h2": "A simple workflow for your first clips",
+      "paras": [
+        "This is the order we recommend, whether you sell skincare, sauces or homeware."
+      ],
+      "list": [
+        "Shoot the source photos properly. Even light, plain background, every side of the product, plus close-ups of the label, texture and any details people care about.",
+        "Write one line per clip: what moves, what the setting is and what mood you want. For example: “Jar on a wooden table, morning light, honey slowly dripping from the spoon.”",
+        "Generate three to five versions of each idea. Expect to throw most of them away.",
+        "Check every frame against the real product (see the checklist below).",
+        "Edit the best clips into finished ads or posts: add your logo, a short text hook and a clear next step like “Shop now”.",
+        "Publish, measure and replace. Keep what works, retire what does not, and make new versions of the winners."
+      ]
+    },
+    {
+      "h2": "Check this before you publish",
+      "paras": [
+        "AI tools can quietly change details. A customer who receives something different from the video will notice, and may return it or say so in a review. Before any clip goes live, check:"
+      ],
+      "list": [
+        "Is the label text correct and readable, with no made-up letters?",
+        "Are the colour, size and shape true to the real product?",
+        "Does the clip suggest a feature, ingredient or result the product does not have?",
+        "Are hands, liquids and pouring natural, or slightly off?",
+        "Would you be comfortable if a customer held the real product next to this video?"
+      ]
+    },
+    {
+      "h2": "When to mix it with a real shoot",
+      "paras": [
+        "AI product video works best as an addition to real footage, not a replacement. Moments where people use, taste, wear or unbox the product still look best when they are filmed for real. So does anything meant to show trust, like founder stories and customer reviews.",
+        "A practical rhythm is one well-planned shoot to build a library of accurate photos and human moments, then AI video to stretch that library into many more variations over the following weeks. We shoot food and drink content on location for exactly this reason: good source material makes everything that follows better."
+      ]
+    },
+    {
+      "h2": "How to know if it is working",
+      "paras": [
+        "Judge AI clips the same way you judge any creative. Look at whether people stop scrolling in the first seconds, whether they click, and what each purchase costs. On product pages, compare time on page and add-to-cart rate before and after adding video.",
+        "If you would like a second pair of eyes on your product content and where AI video could fit, you can book a free audit with Humanverse."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "What do I need to make an AI product video?",
+      "a": "Clear, well-lit photos of your real product from several angles, a short description of each scene, and an AI video tool. The quality of your photos matters more than which tool you choose."
+    },
+    {
+      "q": "Can I use AI product video in Meta and Google ads?",
+      "a": "Yes, AI-made clips can run as ads like any other video, as long as they follow each platform's advertising policies and show the product honestly. Check the current rules on labelling AI content, as platforms update them."
+    },
+    {
+      "q": "Is AI product video only for big brands?",
+      "a": "No. It is often most useful for small D2C brands, because it lets them produce varied content without the cost of frequent shoots. Starting with a few strong photos is enough."
+    }
+  ],
+  "related": [
+    "ai-video-content",
+    "meta-google-ads"
+  ]
+}
