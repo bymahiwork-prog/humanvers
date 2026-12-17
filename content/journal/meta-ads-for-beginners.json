@@ -1,0 +1,107 @@
+{
+  "slug": "meta-ads-for-beginners",
+  "title": "Meta ads for beginners: Facebook and Instagram ads explained",
+  "seoTitle": "Meta Ads for Beginners: Facebook & Instagram Ads",
+  "description": "New to Meta ads? A plain-English guide to how Facebook and Instagram ads work, the words you will see, and how to set up and judge your first campaign.",
+  "category": "Ads",
+  "date": "2026-12-17",
+  "readMins": 4,
+  "image": "/work/grids/omora.jpg",
+  "imageAlt": "An Instagram grid showing the kind of brand content used in Meta ads",
+  "intro": "Meta ads are paid posts that appear on Facebook, Instagram, Messenger and Meta's partner apps. You set a goal and a budget, Meta shows your ad to the people it thinks are most likely to act, and you pay as it runs. This guide covers the words you need, a first campaign you can set up in an afternoon, and how to tell if it is working.",
+  "body": [
+    {
+      "h2": "Is it the same as boosting a post?",
+      "paras": [
+        "Not quite. The Boost button on Instagram or Facebook is a shortcut with fewer options. Ads Manager, Meta's full ad tool, lets you choose a specific goal, control where ads appear, test different versions and see proper results.",
+        "Boosting is fine for getting a good post in front of more people. For anything where you want bookings, sales or enquiries, use Ads Manager."
+      ]
+    },
+    {
+      "h2": "The words you will see",
+      "paras": [
+        "Meta ads come in three layers, and most beginner confusion comes from mixing them up."
+      ],
+      "list": [
+        "Campaign: the top layer, where you pick your objective (what you want people to do)",
+        "Ad set: the middle layer, where you set the budget, schedule, audience and placements (where the ad appears)",
+        "Ad: the creative itself, meaning the image or video, the text and the button",
+        "Pixel and Conversions API: code on your website that tells Meta when someone buys, books or fills a form, so it can find more people like them",
+        "CPM: what you pay for 1,000 times your ad is shown",
+        "CTR: click-through rate, the share of people who saw the ad and clicked",
+        "CPA or cost per result: what you pay, on average, for each sale, lead or message"
+      ]
+    },
+    {
+      "h2": "Pick the objective that matches the action you want",
+      "paras": [
+        "Meta optimises for exactly what you ask for. Ask for clicks and you get clickers; ask for purchases and it looks for buyers. Choose the objective closest to the real business result."
+      ],
+      "list": [
+        "A product brand selling online: Sales, with the pixel tracking purchases",
+        "A hotel or venue wanting direct bookings: Sales or Leads, depending on how bookings happen",
+        "An event or catering company wanting enquiries: Leads, using an instant form or WhatsApp messages",
+        "A restaurant or bar launching something new: Awareness or Engagement to reach locals, alongside a booking link"
+      ]
+    },
+    {
+      "h2": "Set up your first campaign",
+      "paras": [
+        "Before spending anything, connect your Facebook Page and Instagram account to a Business Portfolio (Meta's business account), add a payment method and install the pixel on your website. Then keep the first campaign simple:"
+      ],
+      "list": [
+        "One campaign, one objective",
+        "One ad set with a broad audience: your location, a sensible age range and few or no interest filters, so Meta's system can learn",
+        "Advantage+ placements switched on, unless you have a strong reason to limit them",
+        "Three to five ads with genuinely different ideas: a short video, a customer-style clip, a clear product or room shot",
+        "A daily budget you are comfortable letting run for at least a week without touching"
+      ]
+    },
+    {
+      "h2": "Creative does most of the work",
+      "paras": [
+        "With broad audiences, your ad itself decides who stops. Make the first second count: show the product, the room, the plate or the event straight away. Use vertical video for Reels and Stories. Add captions, since many people watch with the sound off. Say one clear thing and give one clear next step.",
+        "Ads that look like native Instagram content, filmed in real places with real people, tend to feel less like an interruption. Changing the image or hook usually teaches you more than changing the audience."
+      ]
+    },
+    {
+      "h2": "How to tell if it is working",
+      "paras": [
+        "Give a new campaign a few days before judging it, because Meta spends the first stretch learning. Avoid editing it every day, since big changes restart that learning.",
+        "Then look at the number tied to your objective: cost per purchase, cost per lead or cost per message. Compare it with what a customer is worth to you. Use CTR and how long people watch your videos to see which creative is pulling its weight, pause the clear losers and try new ideas against the winner."
+      ]
+    },
+    {
+      "h2": "Common beginner mistakes",
+      "list": [
+        "Choosing Traffic when you actually want sales or bookings",
+        "Running ads without the pixel, so Meta cannot see results",
+        "Splitting a small budget across many ad sets",
+        "Narrowing the audience with lots of interests from day one",
+        "Turning ads off after one slow day",
+        "Sending people to a slow or confusing landing page"
+      ],
+      "paras": [
+        "Paid social rewards patience and good creative more than clever settings. If you would like someone to look over your account before you spend more, you can book a free audit with Humanverse."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How much should I spend on Meta ads as a beginner?",
+      "a": "Start with a daily budget you can afford to run for at least a week or two without changing it, so Meta has time to learn. The right amount depends on your margins and what a customer is worth to you, so set it from your own numbers rather than a fixed rule."
+    },
+    {
+      "q": "Do I need a website to run Facebook and Instagram ads?",
+      "a": "No. You can send people to Instagram, WhatsApp, Messenger or an instant lead form. A website with the pixel installed does give Meta better information about who buys or books, which helps it find similar people."
+    },
+    {
+      "q": "Are Facebook ads and Instagram ads set up separately?",
+      "a": "No. Both are run from Meta Ads Manager in the same campaign. You choose placements in the ad set, and with Advantage+ placements Meta spreads your budget across Facebook, Instagram and its other apps."
+    }
+  ],
+  "related": [
+    "meta-google-ads",
+    "ai-video-content"
+  ]
+}

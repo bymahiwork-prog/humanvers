@@ -1,0 +1,94 @@
+{
+  "slug": "rank-your-business-on-google-maps",
+  "title": "How to rank your business on Google Maps: a step-by-step guide",
+  "seoTitle": "How to Rank on Google Maps: Step-by-Step Guide",
+  "description": "A practical, step-by-step guide to showing up higher on Google Maps: set up your Business Profile, earn better reviews and keep your listing active.",
+  "category": "SEO & GEO",
+  "date": "2026-12-17",
+  "readMins": 4,
+  "image": "/work/photoshoots/fnb-terrine.jpg",
+  "imageAlt": "A plated terrine photographed for a restaurant's Google Business Profile",
+  "intro": "Someone nearby types \"boutique hotel\", \"event planner\" or \"dinner near me\" into Google Maps and picks from the first few names they see. Getting into that short list is not luck. It comes from a complete Business Profile, steady reviews and signs that your business is real and active, and every step below can be started this week.",
+  "body": [
+    {
+      "h2": "How Google decides who shows up",
+      "paras": [
+        "Google says local results are based on three things: relevance (how well your listing matches the search), distance (how far you are from the person searching) and prominence (how well known and trusted your business looks, online and off).",
+        "You cannot move your address, so distance is fixed. Relevance and prominence are where the work is. Everything in this guide feeds one of those two."
+      ]
+    },
+    {
+      "h2": "Step 1: Claim and verify your Business Profile",
+      "paras": [
+        "Search for your business on Google Maps. If a listing exists, choose the option to claim it; if not, add it through Google Business Profile. Google will ask you to verify that you run the business, often by video, phone or post. An unverified listing rarely ranks well and anyone can suggest edits to it.",
+        "Once verified, add every manager who needs access under their own login, so the listing never depends on one person's email."
+      ]
+    },
+    {
+      "h2": "Step 2: Fill in every field, and choose categories with care",
+      "paras": [
+        "Your primary category is the single most important relevance setting. Pick the most specific one that describes what you are, such as \"Wedding planner\" rather than \"Event management company\" if weddings are your core work. Then add secondary categories for anything else you genuinely offer."
+      ],
+      "list": [
+        "Business name exactly as it appears on your signage, with no extra keywords stuffed in",
+        "Address or service area, phone number and website link",
+        "Opening hours, plus special hours for holidays and events",
+        "Attributes such as outdoor seating, wheelchair access or free Wi-Fi",
+        "A description that says plainly what you do, who for and where",
+        "Products, services or menu items, each with a short description"
+      ]
+    },
+    {
+      "h2": "Step 3: Make your name, address and phone match everywhere",
+      "paras": [
+        "Google cross-checks your details against your website, social profiles, booking platforms and directories. If one place says \"Road\" and another \"Rd.\", that is fine. If one has an old phone number or a previous address, it creates doubt.",
+        "Make a simple list of every place your business is listed, check each one and fix anything out of date. Put the same details in your website footer and on your contact page."
+      ]
+    },
+    {
+      "h2": "Step 4: Build a steady flow of reviews",
+      "paras": [
+        "Reviews feed prominence, and they are also what people read before they choose you. Ask every happy customer, at the right moment: when a hotel guest checks out, when an event wraps, when an online order arrives. A short link or QR code makes it easy.",
+        "Never buy reviews, offer rewards for them or ask only the people you know will rate you highly. It breaks Google's rules and can get reviews removed. Reply to every review, good or bad, briefly and by name. A calm, helpful reply to a complaint often reassures future customers more than a dozen five-star ratings."
+      ]
+    },
+    {
+      "h2": "Step 5: Keep the listing alive",
+      "paras": [
+        "A listing that changes over time looks like a business that is open and cared for. Add fresh photos every month: your space, your team, your products, real dishes or rooms. Use Google posts for offers, events and new launches. Answer questions in the Q&A section before a stranger does."
+      ],
+      "list": [
+        "Weekly: reply to new reviews and questions",
+        "Monthly: add 5-10 new photos and one post",
+        "Every season: check hours, menu or services, and categories",
+        "Before every holiday: set special hours"
+      ]
+    },
+    {
+      "h2": "Step 6: Support it from your website and beyond",
+      "paras": [
+        "Your website should back up what the listing says. Have a clear page for each main service or location, mention the areas you serve in plain words, and add local business schema (a small piece of code that tells search engines your name, address and hours).",
+        "Mentions elsewhere help prominence too: a feature in a local news site, a listing with your trade association, a partner venue linking to you. Aim for real mentions from places your customers trust, not bulk directory submissions.",
+        "Ranking takes steady work over months, and no one can promise a position. If you want a clear view of where your listing stands, you can book a free audit with Humanverse."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How long does it take to rank on Google Maps?",
+      "a": "It varies by area and competition. Fixes like a correct category and complete profile can be picked up within weeks, while reviews and local mentions build up over several months. Consistency matters more than any single change."
+    },
+    {
+      "q": "Can I rank on Google Maps without a physical shop?",
+      "a": "Yes. Service businesses such as caterers or event planners can set a service area and hide their address. You will still need to verify the business, and you will mainly show for searches in the areas you list."
+    },
+    {
+      "q": "Does adding keywords to my business name help?",
+      "a": "It may seem to work briefly, but it goes against Google's guidelines and can lead to your listing being suspended. Use your real business name and put the keywords in your categories, description and services instead."
+    }
+  ],
+  "related": [
+    "seo-geo-aeo",
+    "website-design"
+  ]
+}
