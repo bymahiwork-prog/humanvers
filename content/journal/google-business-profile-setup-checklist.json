@@ -1,0 +1,129 @@
+{
+  "slug": "google-business-profile-setup-checklist",
+  "title": "Google Business Profile: the complete setup checklist",
+  "seoTitle": "Google Business Profile Setup Checklist",
+  "description": "A tick-box checklist for setting up a Google Business Profile properly: verification, business details, photos, services, reviews and weekly upkeep.",
+  "category": "SEO & GEO",
+  "date": "2026-12-21",
+  "readMins": 4,
+  "image": "/work/photoshoots/fnb-sprouts-plate.jpg",
+  "imageAlt": "A plated dish of sprouts photographed on location for a restaurant",
+  "intro": "Keep this page open while you work through your listing, and tick each item as you go. It covers everything a Google Business Profile asks for, in the order that saves the most time, plus the small weekly habits that keep it accurate once it is live.",
+  "body": [
+    {
+      "h2": "Before you start: gather these in one folder",
+      "paras": [
+        "Setting up goes much faster when nothing has to be hunted down halfway through. Collect these first, whether you run a hotel, a restaurant, an event company or a shop selling your own products."
+      ],
+      "list": [
+        "Your business name exactly as it appears on your signage, invoices and website",
+        "Your full address, or the list of areas you serve if customers do not come to you",
+        "One phone number that someone actually answers",
+        "Your website link, plus any booking, menu or order links",
+        "Regular opening hours and any upcoming holiday hours",
+        "Your logo, a cover image and at least ten recent photos",
+        "A one-paragraph description of what you do and who it is for"
+      ]
+    },
+    {
+      "h2": "Account and verification",
+      "paras": [
+        "Sign in with a business Google account that more than one person can reach, not a staff member's personal email. If someone leaves, you do not want the listing to leave with them."
+      ],
+      "list": [
+        "Search for your business on Google Maps first; if a listing already exists, claim it rather than making a second one",
+        "Choose whether customers visit you, you visit them, or both",
+        "Complete verification using whichever method Google offers you, and keep the business looking exactly as described while it checks",
+        "Add at least one other owner or manager to the profile",
+        "Note down who has access, so it can be updated when people change roles"
+      ]
+    },
+    {
+      "h2": "Business details",
+      "paras": [
+        "These fields decide which searches you can appear in, so accuracy matters more than cleverness. Write your name as it really is; adding keywords to the name is against Google's guidelines and can get the listing suspended."
+      ],
+      "list": [
+        "Primary category: the single phrase that best describes the business, such as \"Boutique hotel\" or \"Event planner\"",
+        "Secondary categories: only ones you genuinely offer",
+        "Name, address and phone matching your website word for word",
+        "Opening hours, plus special hours for festivals and public holidays",
+        "Description: what you offer, who it suits and where you are, in plain sentences",
+        "Attributes: tick everything that applies, such as outdoor seating, wheelchair access or free Wi-Fi",
+        "Links to your website, booking page, menu or online shop"
+      ]
+    },
+    {
+      "h2": "Photos and visuals",
+      "paras": [
+        "Photos are often the first thing people look at, and they set expectations before anyone reads a word. Use real, recent pictures of the actual place and product. A product brand can show its packaging and studio; an event company can show set-ups from real events.",
+        "Humanverse shoots food and drink content on location for this reason: a listing full of honest, well-lit photos does more than a polished stock image ever will."
+      ],
+      "list": [
+        "Logo and cover photo",
+        "The outside, so people recognise you on arrival",
+        "The inside or your workspace",
+        "Your main products, dishes, rooms or services",
+        "Your team at work",
+        "New photos added every month or two"
+      ]
+    },
+    {
+      "h2": "Services, products and menus",
+      "paras": [
+        "Lead with what people most often ask you about. These sections let you answer common questions directly on the listing, before anyone visits your website."
+      ],
+      "list": [
+        "Add each main service with a short, plain description",
+        "Add key products with a photo and a short description",
+        "Restaurants and bars: link or upload a current menu",
+        "Hotels: confirm room types and amenities are correct",
+        "Update these whenever an offer, menu or price list changes"
+      ]
+    },
+    {
+      "h2": "Reviews and posts",
+      "paras": [
+        "A listing that looks cared for earns more trust. Ask every happy customer for a review, and make it easy with the review link from your profile on a card, a receipt or a follow-up message. Never offer anything in return for a review, and never write them yourself.",
+        "Reply to every review, good or bad, within a few days. Thank people by name, and answer complaints calmly with a way to take it further offline. Posts work like a small noticeboard: share an offer, an event or a new product, with a photo and a clear button."
+      ],
+      "list": [
+        "Review link saved and shared with the team",
+        "Someone responsible for replying to reviews each week",
+        "A post scheduled for every new offer, event or launch"
+      ]
+    },
+    {
+      "h2": "Your weekly five-minute check",
+      "paras": [
+        "A profile is never finished. Once a week, open it and run through this short list. It takes a few minutes and stops small errors from turning into lost customers.",
+        "Setting up the profile is the easy part; keeping it accurate is what pays off. If you would like a second pair of eyes on yours, you can book a free audit with Humanverse."
+      ],
+      "list": [
+        "Are the hours right for the coming week, including holidays?",
+        "Any new reviews to reply to?",
+        "Has anyone suggested an edit to your details? Accept or reject it",
+        "Is there a new photo or post to add?",
+        "Do the website and booking links still work?"
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Is a Google Business Profile free?",
+      "a": "Yes. Creating and managing a Google Business Profile costs nothing. Google may offer paid ads alongside it, but the listing itself is free."
+    },
+    {
+      "q": "Can I have a Google Business Profile without a shop or office?",
+      "a": "Yes. If you visit customers or work from home, choose the option for serving customers at their location, list the areas you cover and hide your address. Event companies and home-based product brands often set up this way."
+    },
+    {
+      "q": "How do I get more reviews on my Google Business Profile?",
+      "a": "Ask every happy customer, at the moment they are most pleased, and give them the direct review link so it takes seconds. Put the link on receipts, follow-up messages or a card at the counter. Do not offer rewards for reviews, as that breaks Google's rules."
+    }
+  ],
+  "related": [
+    "seo-geo-aeo",
+    "website-design"
+  ]
+}

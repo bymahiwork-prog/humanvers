@@ -1,0 +1,100 @@
+{
+  "slug": "instagram-ads-budget-india",
+  "title": "How much should a brand spend on Instagram ads in India?",
+  "seoTitle": "How Much to Spend on Instagram Ads in India",
+  "description": "How to work out an Instagram ad budget in India from your own numbers: what a customer is worth, a test phase, a scale phase and the costs people forget.",
+  "category": "Ads",
+  "date": "2026-12-21",
+  "readMins": 4,
+  "image": "/work/grids/monet.jpg",
+  "imageAlt": "An Instagram grid of styled brand posts arranged in a clean layout",
+  "intro": "Any fixed rupee figure you are told is a guess about someone else's business. The right budget comes from three numbers you already have: what a customer is worth, how much of that you can spend to win them, and how long you can keep spending while the ads learn. This post shows how to put those together.",
+  "body": [
+    {
+      "h2": "Why the answer starts with your numbers, not Instagram's",
+      "paras": [
+        "Instagram ads in India are sold by auction. You choose how much to spend, and what that money buys changes with your audience, your city, the season and how good your ad is. Festive weeks, for example, are busy for everyone, so the same budget can stretch less far.",
+        "That is why two brands spending the same amount can get very different results. A better question than \"how much should I spend?\" is \"how much can I afford to spend to win one customer?\" Once you know that, the budget almost writes itself."
+      ]
+    },
+    {
+      "h2": "The three numbers to write down first",
+      "list": [
+        "What one customer is worth: the profit from their first order or booking, and, if they tend to come back, the profit over a year",
+        "Your target cost per result: the most you are happy to pay for one sale, lead, booking or message while still making money",
+        "Your test runway: how many weeks you can keep the ads running without panicking, even before results settle"
+      ],
+      "paras": [
+        "Write these on one line. If you do not know the first one, work it out before spending anything. It is the number every later decision rests on."
+      ]
+    },
+    {
+      "h2": "Turn them into a monthly budget",
+      "paras": [
+        "Here is the simple sum. Decide how many customers you want from ads this month, multiply by your target cost per result, and that is your starting monthly budget. Divide by thirty for a daily budget.",
+        "Then sanity-check it. If that figure is more than you can comfortably lose while you are still learning, lower the goal, not the target cost. It is better to run one campaign properly for a month than three campaigns thinly for a week."
+      ],
+      "list": [
+        "Customers wanted this month × target cost per result = monthly budget",
+        "Monthly budget ÷ 30 = daily budget",
+        "Too high to risk? Reduce customers wanted, keep the target cost"
+      ]
+    },
+    {
+      "h2": "Spend in two phases: test, then scale",
+      "paras": [
+        "In the test phase, put your budget behind one clear objective, one audience and a few different creatives. Leave it alone long enough for Meta's system to learn, usually at least a week, and judge it on cost per result, not likes.",
+        "In the scale phase, keep what worked and raise the budget in small steps rather than big jumps, since sudden changes can reset the learning. Keep adding fresh creative, because even a strong ad tires once the same people have seen it many times."
+      ]
+    },
+    {
+      "h2": "How it differs by type of business",
+      "list": [
+        "Product and D2C brands: budget against cost per purchase, and include the value of repeat orders if customers reorder",
+        "Hotels and stays: you are paying for bookings with a long lead time, so allow longer before judging, and plan extra for peak seasons",
+        "Event companies: spending is tied to a date, so plan most of the budget for the weeks before the event, then stop",
+        "Restaurants and bars: often aim for messages, calls or reservations from people nearby, which keeps the audience small and focused"
+      ],
+      "paras": [
+        "The method is the same in each case. What changes is the result you count and how long it takes to arrive."
+      ]
+    },
+    {
+      "h2": "Costs beyond the ad spend",
+      "paras": [
+        "The number in Ads Manager is not the whole cost. Check your Meta invoices to see whether tax is added on top of what you set, and plan for it. Creative is the other big one: ads need fresh photos and videos regularly, whether you shoot them, make them with AI tools or both.",
+        "Finally, count the time to manage and reply. An ad that brings fifty messages is wasted if nobody answers them quickly."
+      ]
+    },
+    {
+      "h2": "Signs your budget needs to change",
+      "list": [
+        "Your cost per result stays above your target after a fair test: fix the offer, page or creative before adding money",
+        "Your cost per result sits comfortably below target: raise the budget gradually",
+        "Results are fine but you cannot keep up with enquiries: hold the budget and fix the follow-up first",
+        "Ads are delivering but nobody new is responding: refresh the creative"
+      ],
+      "paras": [
+        "A good budget is one you can explain from your own numbers. If you would like help working yours out, you can book a free audit with Humanverse."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "What is the minimum budget for Instagram ads in India?",
+      "a": "Meta sets a small minimum daily budget that you will see when you create a campaign, and it can change. The more useful minimum is the amount you can keep running for at least a week or two without stopping, so the ads have time to learn."
+    },
+    {
+      "q": "Is it better to boost a post or use Ads Manager?",
+      "a": "Boosting is quick for getting more eyes on one post. Ads Manager gives you more control over the objective, audience and placements, which matters when you are paying for sales, leads or bookings rather than reach."
+    },
+    {
+      "q": "Should I run Instagram ads every month?",
+      "a": "Run them when you have a clear goal and a cost per result you are happy with. Many brands keep a steady base campaign running and add extra spend around launches, sales or events."
+    }
+  ],
+  "related": [
+    "meta-google-ads",
+    "brand-growth-strategy"
+  ]
+}
