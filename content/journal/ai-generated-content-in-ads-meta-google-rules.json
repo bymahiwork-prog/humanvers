@@ -1,0 +1,101 @@
+{
+  "slug": "ai-generated-content-in-ads-meta-google-rules",
+  "title": "AI-generated content in ads: what Meta and Google allow",
+  "seoTitle": "AI Content in Ads: What Meta and Google Allow",
+  "description": "Can you run ads made with AI on Meta and Google? Yes, with labels and limits. Here is what each platform does, what to disclose and what to avoid.",
+  "category": "Product brands",
+  "date": "2026-12-27",
+  "readMins": 5,
+  "image": "/work/photoshoots/fnb-honey-spoon.jpg",
+  "imageAlt": "A spoon lifting honey from a jar in a product close-up",
+  "intro": "Short answer: both Meta and Google allow ads made or edited with AI. What they do not allow is AI used to mislead, and both now label AI content in certain cases. This post explains how each platform handles it as of December 2026, what you may need to disclose, and a checklist to run before any AI-made ad goes live.",
+  "body": [
+    {
+      "h2": "The rule underneath every rule",
+      "paras": [
+        "Neither platform has a separate rulebook for AI ads. The normal advertising policies apply: no false claims, no fake endorsements, no misleading pictures of the product. AI simply makes those mistakes easier to make by accident.",
+        "So the safest way to think about it is this: an AI image is fine if a customer who bought the product would say the ad was a fair picture of what arrived. If they would feel tricked, the ad is a problem, whatever tool made it."
+      ]
+    },
+    {
+      "h2": "How Meta handles AI in ads",
+      "paras": [
+        "Meta adds an \"AI info\" label to ads that were made or significantly edited with its own generative AI ad tools. Meta has said it is extending this to ads made with other AI tools, detected through industry-standard signals such as embedded metadata. For most ads, the label sits in the ad's three-dot menu. If an ad shows a photorealistic person created by AI, Meta places the label more visibly, next to \"Sponsored\".",
+        "Small touch-ups that do not meaningfully change the image, such as cropping or adjusting brightness, do not trigger a label on their own. Ads about elections, politics or social issues have stricter rules: advertisers must disclose when a realistic image, video or audio was digitally created or altered."
+      ]
+    },
+    {
+      "h2": "How Google handles AI in ads",
+      "paras": [
+        "Google Ads now has an AI label setting. When you upload an image or video asset, you can mark it as created or edited with AI. Labelled ads get a note in the \"How this ad was made\" section that users can open from the ad's menu. In some places, including the EU and India, the label can also appear as a visible overlay on the ad.",
+        "Since July 2026, Google also allows advertisers to put their own AI label directly in the creative without breaking its text overlay rules. Assets made with Google's own AI tools may be labelled automatically and carry an invisible watermark. Election ads still need the separate \"altered or synthetic content\" disclosure.",
+        "If you sell through Google Merchant Center, there is one more step. AI-generated product images must keep the metadata that marks them as AI-made, and AI-written titles and descriptions go in separate structured fields."
+      ]
+    },
+    {
+      "h2": "What to disclose, and when",
+      "paras": [
+        "Google notes that laws in the EU, India and some US states can require ads with certain AI-made content to say so, and that its label setting does not on its own guarantee you meet those laws. Rules differ by country and are still changing, so if you advertise in several markets, ask a lawyer which ones apply to you.",
+        "A practical habit while the rules settle:"
+      ],
+      "list": [
+        "Label any asset where AI created a realistic person, place or scene that did not exist.",
+        "Label any asset where AI meaningfully changed how the product looks, such as animating still photos into a video.",
+        "Do not strip metadata from files made with AI tools; platforms use it to detect and label content.",
+        "Keep a simple record of which tool made each asset and what it changed."
+      ]
+    },
+    {
+      "h2": "What is usually fine, and what is not",
+      "paras": [
+        "Most everyday AI use in ads causes no trouble when the product itself is shown honestly. For a skincare brand, a snack company, a hotel or an event business, that includes generating a background scene around a real product photo, turning product stills into a short motion clip, extending an image to fit Stories and banners, removing clutter from a real photo, and drafting caption variations that a person then checks.",
+        "The patterns below are different. They break general advertising policy whether or not you label them:"
+      ],
+      "list": [
+        "Changing the product: making a dish bigger, a fabric shinier or a room larger than it really is.",
+        "Before-and-after images generated by AI for health, beauty or fitness claims.",
+        "AI people presented as real customers giving testimonials.",
+        "Any likeness of a celebrity or public figure, real or imitated, implying they endorse you.",
+        "Fake screenshots of reviews, ratings or press coverage."
+      ]
+    },
+    {
+      "h2": "A pre-launch checklist",
+      "paras": [
+        "Run every AI-assisted ad through these five questions before it goes live. If any answer is no, fix the ad first."
+      ],
+      "list": [
+        "Does the product look the way it will look when it arrives?",
+        "Are all claims in the text true and provable without the image?",
+        "Is every person shown either real and consenting, or clearly not presented as a real customer?",
+        "Have you used the platform's AI label setting where it applies, and kept the file's metadata?",
+        "Would you be comfortable if a customer asked how the ad was made?"
+      ]
+    },
+    {
+      "h2": "Keep checking the rules",
+      "paras": [
+        "Both platforms have changed their AI labelling more than once in the past two years, and more change is likely. Before a big campaign, reread the current help pages on AI labels for Meta and Google Ads, and keep your own record of what you disclosed and why.",
+        "If you want help making AI video that is honest about your product and fits each platform's rules, Humanverse can review your current ads in a free audit."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can I use AI-generated images in Facebook and Instagram ads?",
+      "a": "Yes. Meta allows AI-made images in ads, as long as they follow its normal advertising standards and do not mislead. Meta may add an \"AI info\" label, shown more prominently if the ad features a photorealistic AI-generated person."
+    },
+    {
+      "q": "Do I have to label AI-generated ads on Google?",
+      "a": "Google Ads gives you an AI label setting for assets created or edited with AI, and election ads must disclose synthetic content. Laws in places such as the EU and India can also require disclosure, so check the rules for each market you advertise in."
+    },
+    {
+      "q": "Will AI-generated ads get rejected?",
+      "a": "Not because they use AI. Ads are usually rejected when the AI content misleads, for example by changing how the product looks, inventing testimonials or implying a celebrity endorsement."
+    }
+  ],
+  "related": [
+    "ai-video-content",
+    "meta-google-ads"
+  ]
+}
