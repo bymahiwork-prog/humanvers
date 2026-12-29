@@ -1,0 +1,107 @@
+{
+  "slug": "plan-instagram-grid-9-posts-at-a-time",
+  "title": "Instagram grid design: how to plan 9 posts at a time",
+  "seoTitle": "Instagram Grid Design: Plan 9 Posts at a Time",
+  "description": "A step-by-step way to plan your Instagram grid nine posts at a time: pick a pattern, mix content types, fix colours, and preview the grid before you publish.",
+  "category": "Social media",
+  "date": "2026-12-29",
+  "readMins": 4,
+  "image": "/work/grids/seezen.jpg",
+  "imageAlt": "An Instagram grid of planned food and drink posts for a coffee house",
+  "intro": "When someone taps your profile, they judge the brand by the top nine posts in a few seconds. Planning those nine together, instead of one post at a time, is the simplest way to make the profile look intentional. This guide gives you a repeatable method you can use every two or three weeks.",
+  "body": [
+    {
+      "h2": "Why nine is the right batch",
+      "paras": [
+        "Nine posts fill three full rows, which is roughly what a visitor sees on the first screen of your profile on a phone. Plan in nines and every batch looks complete on its own, even before the next one arrives.",
+        "It also suits a realistic posting rhythm. At three or four posts a week, nine posts covers two to three weeks, which is easy to shoot, write and schedule in one sitting.",
+        "One thing to know first: Instagram now shows profile posts in a taller, portrait-shaped preview rather than perfect squares. Design for that crop, and keep important text and faces away from the top and bottom edges."
+      ]
+    },
+    {
+      "h2": "Step 1: choose a grid pattern",
+      "paras": [
+        "A pattern gives the grid rhythm without making it rigid. Pick one and stick with it for at least a few batches."
+      ],
+      "list": [
+        "Checkerboard: alternate a photo and a text or graphic post",
+        "Rows: each row of three shares a theme, such as product, people, place",
+        "Columns: the middle column is always one kind of post, like reels or quotes",
+        "Colour blocks: one colour dominates each batch, then shifts with the season",
+        "Free mix: no fixed pattern, held together by consistent colour and editing"
+      ]
+    },
+    {
+      "h2": "Step 2: decide the mix of content",
+      "paras": [
+        "Before you think about looks, decide what the nine posts need to do. A good batch mixes showing, teaching and proving, so the profile is not only adverts.",
+        "Here is a starting mix you can adapt. A product brand might lean on product and how-to posts. A hotel might lean on place and guest moments. An event company might lean on finished setups and behind the scenes."
+      ],
+      "list": [
+        "3 posts that show the product, dish, room or setup",
+        "2 posts with people: team, makers, guests or clients, with permission",
+        "2 helpful or behind-the-scenes posts",
+        "1 proof post: a review, a press mention or a before-and-after",
+        "1 offer or call to action, such as booking, launching or a seasonal menu"
+      ]
+    },
+    {
+      "h2": "Step 3: fix your colours, light and type",
+      "paras": [
+        "Consistency comes from a few fixed choices, not from filters. Pick two or three main colours that already appear in your brand, products or space, and let most images carry at least one of them.",
+        "Shoot in similar light where you can. Daylight shots next to warm indoor shots look uneven side by side. If you add text to posts, use the same one or two fonts and keep it short enough to read at thumbnail size."
+      ],
+      "list": [
+        "Two or three brand colours written down",
+        "One editing preset or the same manual adjustments every time",
+        "One or two fonts for any text on posts",
+        "A rule for text placement, such as always centred or always bottom left"
+      ]
+    },
+    {
+      "h2": "Step 4: lay it out and preview",
+      "paras": [
+        "Draw a three-by-three box on paper, in a notes app or in a design tool, and drop your nine ideas in. Remember the order is reversed on Instagram: the first post you publish ends up at the bottom right of the batch, and the last one sits top left.",
+        "Many scheduling tools let you drag drafts around a preview grid before anything goes live. Use it to spot problems: two similar close-ups side by side, three dark images in a row, or every text post landing in the same column."
+      ],
+      "list": [
+        "Number the posts 1 to 9 in publishing order",
+        "Check each row reads well left to right",
+        "Swap any two posts that look alike and sit next to each other",
+        "Choose reel cover frames that match the grid, not random stills"
+      ]
+    },
+    {
+      "h2": "Step 5: write captions and schedule in one go",
+      "paras": [
+        "Write all nine captions in the same session while the plan is fresh. Lead each one with its main point, add one useful detail, and end with a single clear next step, like saving the post or tapping the link in your bio.",
+        "Schedule the batch, then leave room for real-time posts. If something good happens, a quick story usually covers it without breaking the grid."
+      ]
+    },
+    {
+      "h2": "Keep the grid working, not just pretty",
+      "paras": [
+        "A tidy grid earns a second look, but captions, reels and replies are what turn visitors into customers. After each batch, check which posts brought saves, shares, profile visits and messages, and plan more of those in the next nine. Pinned posts sit at the top of the grid too, so pin your best introduction, your top review and a current offer.",
+        "Humanverse runs Instagram for brands such as Seezen Coffee House and IBCA. If you would like us to look at your grid, book a free audit and we will share what we would change."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How do I plan my Instagram grid before posting?",
+      "a": "Map nine posts in a three-by-three layout, decide the content mix and colours, then preview them in a planning or scheduling tool. Publish in reverse order, since the first post you share ends up bottom right of the batch."
+    },
+    {
+      "q": "Does the Instagram grid still matter?",
+      "a": "Yes. Many people check a profile before following, booking or buying, and the top rows are the first impression. Reach mostly comes from reels and shares, so the grid should support good content, not replace it."
+    },
+    {
+      "q": "What size should Instagram grid posts be?",
+      "a": "The profile grid now shows a taller 3:4 preview, so portrait images work best: 1080 by 1350 pixels (4:5) or 1080 by 1440 pixels (3:4). Keep key text and faces near the centre so they are not cropped."
+    }
+  ],
+  "related": [
+    "social-media-marketing",
+    "ai-video-content"
+  ]
+}
