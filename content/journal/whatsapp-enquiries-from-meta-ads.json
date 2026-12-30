@@ -1,0 +1,101 @@
+{
+  "slug": "whatsapp-enquiries-from-meta-ads",
+  "title": "How to get WhatsApp enquiries from Meta ads",
+  "seoTitle": "How to Get WhatsApp Enquiries From Meta Ads",
+  "description": "Set up Click-to-WhatsApp ads on Facebook and Instagram, write ads that start real conversations, and reply fast enough to turn chats into bookings and sales.",
+  "category": "Ads",
+  "date": "2026-12-30",
+  "readMins": 4,
+  "image": "/work/photoshoots/fnb-martini-table.jpg",
+  "imageAlt": "Cocktails served on a table, the kind of photo used in a Meta ad",
+  "intro": "A WhatsApp enquiry is often warmer than a form fill: the person chose to talk to you, on an app they already use all day. Meta lets you run ads on Facebook and Instagram that open a WhatsApp chat with your business in one tap. This guide covers the setup, the ad itself, and the part most businesses get wrong, which is what happens after the chat opens.",
+  "body": [
+    {
+      "h2": "Decide what a good enquiry looks like first",
+      "paras": [
+        "Before you touch Ads Manager, write down the one conversation you want the ad to start. A hotel might want \"Do you have a room for these dates?\" A product brand might want \"Which size should I order?\" An event company might want \"Are you free on this date, and what does it cost?\"",
+        "That single question shapes everything else: the offer in the ad, the pre-filled message, and the replies you prepare. Ads that try to start every kind of conversation usually start vague ones, and vague chats rarely turn into sales."
+      ]
+    },
+    {
+      "h2": "Set up WhatsApp Business properly",
+      "paras": [
+        "Click-to-WhatsApp ads need a WhatsApp Business number connected to your Facebook Page. You can link it from your Page settings or from Meta Business Suite. Use a number that someone on your team actually watches, not a personal phone that sits in a drawer."
+      ],
+      "list": [
+        "Install the WhatsApp Business app (or use the WhatsApp Business Platform if several people need to reply)",
+        "Fill in the business profile: name, category, address, hours, website and a short description",
+        "Add a catalogue if you sell products or packages, so people can browse inside the chat",
+        "Write a greeting message that thanks people and asks the one question you need answered",
+        "Set an away message for after hours that says when someone will reply",
+        "Save quick replies for the questions you get every day: price, location, availability, delivery"
+      ]
+    },
+    {
+      "h2": "Build the campaign in Ads Manager",
+      "paras": [
+        "Meta changes its menus from time to time, but the core steps have stayed similar. In Ads Manager, choose an objective that supports messaging, such as Engagement, Leads or Sales. At the ad set level, set the conversion location to messaging apps and pick WhatsApp.",
+        "Then choose your audience and placements. For a local business, a tight radius around your location usually beats a whole city. For a product brand that ships nationally or abroad, start broad and let the ad copy do the filtering.",
+        "Finally, set up the message template that appears when someone taps the ad. You can add a pre-filled message and a few suggested questions people can tap instead of typing. Keep these close to the question you wrote down in the first step."
+      ]
+    },
+    {
+      "h2": "Write an ad that earns a message",
+      "paras": [
+        "People tap \"Send WhatsApp message\" when the ad gives them a clear reason to ask something. Lead with what they get, then make the ask feel easy."
+      ],
+      "list": [
+        "Show the real thing: the room, the product in someone's hand, the event set up, the plate on the table",
+        "Put the offer or the question in the first line of the copy, because most people read only that",
+        "Tell people what to type, for example \"Message us your date and guest count\"",
+        "Say how fast you reply, but only if you can keep that promise",
+        "Use video if you have it: a 10 to 15 second clip that shows the experience usually explains more than a still"
+      ]
+    },
+    {
+      "h2": "Reply like the sale depends on it, because it does",
+      "paras": [
+        "The ad only opens the door. Someone who messaged you is often messaging two or three other businesses at the same time, and the first useful reply tends to win. Decide who owns the chats during each part of the day, and make replying the first job of that shift.",
+        "A simple structure works for most enquiries: answer their question, ask one question back, and suggest a next step. For example: \"Yes, we have a sea-view room on those dates. Is it for two adults? I can hold it for you until tomorrow evening.\" That is warmer and faster than sending a full price list as a PDF."
+      ]
+    },
+    {
+      "h2": "Track chats, not just clicks",
+      "paras": [
+        "Ads Manager reports how many conversations started, but that number alone does not tell you whether the ads are working. Keep a simple record of what each chat became.",
+        "Use WhatsApp Business labels such as New, Quoted, Booked and Lost, or a shared sheet with the date, the ad it came from and the outcome. After two or three weeks you will see which ads bring buyers and which bring browsers. Pause the second kind, even if they look cheap per conversation."
+      ]
+    },
+    {
+      "h2": "Common mistakes to avoid",
+      "list": [
+        "Sending people to a number nobody checks at weekends or in the evening",
+        "Asking for too much in the first reply, such as a long form inside the chat",
+        "Using the same generic pre-filled message for every ad",
+        "Judging the campaign by cost per conversation alone, instead of by bookings or orders",
+        "Forgetting to follow up with people who went quiet after a quote"
+      ],
+      "paras": [
+        "If you would like a second pair of eyes on your WhatsApp ads and reply flow, you can book a free audit with Humanverse and we will walk through it with you."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Do I need the WhatsApp Business app to run Click-to-WhatsApp ads?",
+      "a": "You need a WhatsApp Business number connected to your Facebook Page. Most small businesses use the free WhatsApp Business app; teams with several people replying often move to the WhatsApp Business Platform through a provider."
+    },
+    {
+      "q": "Which Meta ad objective is best for WhatsApp messages?",
+      "a": "Choose an objective that supports messaging, such as Engagement, Leads or Sales, and set the conversion location to WhatsApp. Pick the one that matches what you want to happen after the chat, and judge it by the bookings or orders it brings, not only the number of chats."
+    },
+    {
+      "q": "Can I run WhatsApp ads on Instagram as well as Facebook?",
+      "a": "Yes. Click-to-WhatsApp ads can run across Facebook and Instagram placements, as long as your WhatsApp Business number is connected to the Facebook Page linked to your ad account."
+    }
+  ],
+  "related": [
+    "meta-google-ads",
+    "social-media-marketing"
+  ]
+}

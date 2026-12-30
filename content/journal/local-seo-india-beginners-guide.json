@@ -1,0 +1,93 @@
+{
+  "slug": "local-seo-india-beginners-guide",
+  "title": "Local SEO in India: a beginner's guide for businesses",
+  "seoTitle": "Local SEO in India: A Beginner's Guide",
+  "description": "A plain-English guide to local SEO in India: set up Google Business Profile, keep your details consistent, earn reviews and show up in \"near me\" and AI search.",
+  "category": "SEO & GEO",
+  "date": "2026-12-30",
+  "readMins": 4,
+  "image": "/work/photoshoots/fnb-sprouts-plate.jpg",
+  "imageAlt": "A plated dish photographed for a restaurant's Google Business Profile",
+  "intro": "Local SEO is how a business shows up when someone nearby searches for what it sells: \"banquet hall in Pune\", \"cake delivery near me\", \"boutique hotel in Udaipur\". You do not need a big website or a big budget to start. You need an accurate Google listing, consistent details across the web, steady reviews, and a few pages that answer local questions well.",
+  "body": [
+    {
+      "h2": "What local SEO actually covers",
+      "paras": [
+        "When someone searches with a place in mind, Google usually shows a map with a handful of businesses above the normal results. Getting into that map, and being the one people tap, is the heart of local SEO.",
+        "Google says it ranks these local results mainly on three things: relevance (does your business match the search), distance (how close you are to the searcher or the place they typed) and prominence (how well known and well reviewed you are). You cannot move your shop, but you can work on the other two."
+      ]
+    },
+    {
+      "h2": "Start with your Google Business Profile",
+      "paras": [
+        "Your Google Business Profile is the listing that appears in Maps and in the local results. Claim it, verify it, and fill in every field. Many listings in India are left half done, so a complete one already stands out."
+      ],
+      "list": [
+        "Business name exactly as it appears on your signboard, with no extra keywords stuffed in",
+        "The most specific primary category you can find, such as \"Wedding venue\" rather than \"Event venue\"",
+        "A precise map pin; check it on your phone standing at your entrance",
+        "Phone number that is answered, plus WhatsApp if customers prefer it",
+        "Hours, including holiday and festival hours",
+        "Services or products with short descriptions and, where you are comfortable, prices",
+        "Real photos of the outside, the inside, your team and what you sell, added regularly"
+      ]
+    },
+    {
+      "h2": "Keep your name, address and phone the same everywhere",
+      "paras": [
+        "Search engines cross-check your details across the web. If your address is written three different ways on Google, your website, Justdial, Instagram and a delivery app, it creates doubt about which one is right.",
+        "Pick one exact format and use it everywhere. Indian addresses are long, so decide once on the building name, street, area, landmark, city and PIN code, and copy-paste that version. Then go through the directories and platforms where you already appear and correct anything old, including previous phone numbers."
+      ]
+    },
+    {
+      "h2": "Make reviews a habit, not a campaign",
+      "paras": [
+        "Reviews help both rankings and the decision to visit. The aim is a steady flow of honest reviews, not a sudden burst.",
+        "Ask at the moment people are happiest: when a guest checks out, when an event ends, when a delivery arrives. Share a short link to your review form by WhatsApp or on a small QR card. Never offer discounts in exchange for reviews or post fake ones; it breaks Google's rules and can get reviews removed.",
+        "Reply to every review, good or bad. Thank people by name, mention what they enjoyed, and answer complaints calmly with a way to fix things. Future customers read your replies as much as the reviews."
+      ]
+    },
+    {
+      "h2": "Give your website local pages that help people",
+      "paras": [
+        "Your website supports your Google listing. Each important service and location deserves its own clear page, written for a real customer rather than for a keyword.",
+        "A caterer in Bengaluru might have a page for wedding catering and another for corporate lunches. A hotel might have a page about getting there from the airport and the station. A D2C brand with a store might have a page with store timings, parking and what is in stock there. Put your address, phone, map and opening hours on the page, and make sure it loads quickly on a mobile connection."
+      ]
+    },
+    {
+      "h2": "Things that matter more in India",
+      "list": [
+        "Search in local languages: many people search in Hindi or a regional language, or mix it with English, so use the words your customers use on your site and in posts",
+        "WhatsApp as the contact route: show a WhatsApp button wherever you show a phone number",
+        "Landmarks: people navigate by them, so mention a well-known nearby landmark in your address and directions",
+        "Directories and apps: keep your listings on platforms your customers actually use, such as Justdial or a food delivery app, accurate and matching",
+        "Festivals and seasons: update hours, offers and photos before peak dates, not during them"
+      ]
+    },
+    {
+      "h2": "Do not forget AI search",
+      "paras": [
+        "More people now ask AI assistants for recommendations, such as \"a good place for a team dinner in Gurugram\". These tools lean on the same signals: clear business details, consistent listings, genuine reviews and pages that answer specific questions. Plain, factual text about what you offer, who it is for and where you are helps both Google and AI tools understand you.",
+        "Set aside 30 minutes a week: add new photos, reply to reviews, post an update and check your details are still correct. If you want help working out where to start, you can book a free audit with Humanverse and we will look at your local listing with you."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Is Google Business Profile free in India?",
+      "a": "Yes. Creating, verifying and managing a Google Business Profile is free. You only pay if you choose to run Google Ads alongside it."
+    },
+    {
+      "q": "How long does local SEO take to show results?",
+      "a": "It varies with your area and how competitive your category is. Fixing a half-complete listing can make a visible difference fairly quickly, while reviews and website pages build up value over months."
+    },
+    {
+      "q": "Can I rank locally without a physical shop?",
+      "a": "Yes, if you serve customers at their location, such as caterers or event planners. Set up your Google Business Profile as a service-area business, hide your address if you do not take walk-ins, and list the cities or areas you cover."
+    }
+  ],
+  "related": [
+    "seo-geo-aeo",
+    "website-design"
+  ]
+}
