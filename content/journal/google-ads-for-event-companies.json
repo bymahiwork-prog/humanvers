@@ -1,0 +1,94 @@
+{
+  "slug": "google-ads-for-event-companies",
+  "title": "Google Ads for event companies: how to get more enquiries",
+  "seoTitle": "Google Ads for Event Companies: Get More Enquiries",
+  "description": "How event planners, caterers and venues can use Google Search ads to reach people already looking: keywords, ad copy, landing pages, tracking and budget.",
+  "category": "Events",
+  "date": "2027-01-02",
+  "readMins": 4,
+  "image": "/work/photoshoots/fnb-coupe-cocktail.jpg",
+  "imageAlt": "A coupe cocktail with garnish, styled for an event menu",
+  "intro": "People planning a wedding, a corporate offsite or a birthday usually start with a search. Google Search ads put your event company in front of them at that exact moment. The wins come from a few unglamorous choices: the right keywords, a page built for enquiries, and tracking every call and message.",
+  "body": [
+    {
+      "h2": "Why search ads suit event businesses",
+      "paras": [
+        "Someone typing \"wedding planner in Jaipur\" or \"corporate event catering Dubai\" already has a need, a place and often a date. Social ads create interest; search ads catch demand that already exists.",
+        "That makes Google a natural fit for event planners, caterers, decorators and venues. You are not convincing people they need an event. You are convincing them to talk to you first."
+      ]
+    },
+    {
+      "h2": "Build campaigns around event type and place",
+      "paras": [
+        "Split your account by what you sell, not by one big list of keywords. A campaign for weddings, one for corporate events and one for private parties lets you write sharper ads and see which kind of enquiry each budget brings in.",
+        "Inside each, use keywords that combine the service and the location, because that is how planners search.",
+        "Start small. Two or three well-built campaigns are easier to manage and learn from than ten thin ones, and you can add more once you know which event types bring the best enquiries."
+      ],
+      "list": [
+        "Service plus city: \"wedding planner Udaipur\", \"event management company Bangalore\"",
+        "Service plus event: \"corporate offsite planner\", \"birthday party decorator\"",
+        "Service plus intent: \"wedding catering quote\", \"book event venue\"",
+        "Use phrase match and exact match at the start, so you control which searches trigger your ads"
+      ]
+    },
+    {
+      "h2": "Block the searches you do not want",
+      "paras": [
+        "Event keywords attract plenty of people who will never book: job seekers, students, people looking for ideas. Add negative keywords so your budget is not spent on them. Review the search terms report every week for the first month and keep adding to the list."
+      ],
+      "list": [
+        "Jobs and careers: \"jobs\", \"salary\", \"internship\", \"course\"",
+        "Do-it-yourself: \"DIY\", \"ideas\", \"free\", \"template\"",
+        "Places you do not serve",
+        "Services you do not offer, such as \"tent rental\" if you only plan"
+      ]
+    },
+    {
+      "h2": "Write ads that answer a planner's first questions",
+      "paras": [
+        "Someone comparing event companies wants to know three things fast: do you do my kind of event, do you work where I am, and how do I get a quote. Put those answers in the headlines.",
+        "Use assets (extensions) to add more: call buttons for mobile searchers, sitelinks to your wedding, corporate and gallery pages, and callouts for real details such as in-house catering or a dedicated coordinator. Only claim what you actually offer."
+      ]
+    },
+    {
+      "h2": "Send clicks to a page made for enquiries",
+      "paras": [
+        "Do not send ad traffic to your homepage. Build one landing page per campaign that matches the search: a wedding ad goes to a wedding page.",
+        "Keep the enquiry form short: name, phone, event type, date, guest count and city. Add a WhatsApp button and a click-to-call number, because many planners would rather talk. Show real photos of your own events, a short list of what is included and a clear next step. When Humanverse built the Effortless Events website, the enquiry path was designed alongside the ads, not after them."
+      ]
+    },
+    {
+      "h2": "Track every enquiry, not just clicks",
+      "paras": [
+        "Clicks cost money; enquiries make it. Set up conversion tracking for form submissions, calls from ads, calls from the website and WhatsApp clicks. Without it, Google's bidding cannot learn which searches lead to real conversations.",
+        "Then check quality by hand. Note which enquiries became site visits, proposals and bookings, and which campaign they came from. For Effortless Events, Google Ads brought 200 conversations in the first 30 days, and tracking is what made it possible to see that and decide where to put budget next."
+      ]
+    },
+    {
+      "h2": "Set a budget around your season",
+      "paras": [
+        "Event demand moves with the calendar: wedding season, year-end parties, the financial year for corporate work. Start with a daily budget you are comfortable testing for a month, then move money towards the campaigns that bring good enquiries.",
+        "Raise budgets a few weeks before your busy season, when people are planning, not during it, when they have already booked. Reply to every enquiry quickly, ideally within the hour. The fastest reply often wins the booking.",
+        "If you want an honest look at your current account or a plan to start one, book a free audit with Humanverse."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Do Google Ads work for event planners?",
+      "a": "They can, because people searching for an event planner in their city already have a need. Results depend on tight keywords, negative keywords, a focused landing page and fast replies to enquiries."
+    },
+    {
+      "q": "How much should an event company spend on Google Ads?",
+      "a": "There is no fixed number. Start with a daily budget you can test for a month, track which campaigns bring real enquiries, and shift spend towards those before your busy season."
+    },
+    {
+      "q": "What keywords should an event management company target?",
+      "a": "Combine your service with a location or event type, such as \"wedding planner Jaipur\" or \"corporate event catering\", and block job, DIY and free-idea searches with negative keywords."
+    }
+  ],
+  "related": [
+    "meta-google-ads",
+    "website-design"
+  ]
+}

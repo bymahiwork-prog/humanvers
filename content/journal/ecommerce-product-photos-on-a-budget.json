@@ -1,0 +1,97 @@
+{
+  "slug": "ecommerce-product-photos-on-a-budget",
+  "title": "How to make e-commerce product photos on a budget",
+  "seoTitle": "E-commerce Product Photos on a Budget",
+  "description": "A practical way to shoot clean, consistent product photos at home with a phone, window light and a few cheap props, plus when a paid shoot is worth it.",
+  "category": "Product brands",
+  "date": "2027-01-02",
+  "readMins": 4,
+  "image": "/work/photoshoots/fnb-honey-spoon.jpg",
+  "imageAlt": "Close-up of a honey spoon on a styled table, lit by soft natural light",
+  "intro": "You do not need a studio to sell online. You need soft light, a steady phone, a plain background and a shot list you repeat for every product. This guide shows how to set that up at home and shoot a whole range in one afternoon.",
+  "body": [
+    {
+      "h2": "Know which photos each product page needs",
+      "paras": [
+        "Before you buy anything, decide what the finished page should show. Shoppers cannot touch the product, so the photos have to answer their questions: what it looks like, how big it is, what it is made of and how it fits into their life.",
+        "Write this list once and use it for every product. It stops you from reshooting later because one angle is missing."
+      ],
+      "list": [
+        "A clean front shot on a plain background, for listings and marketplaces",
+        "Back and side angles, plus the label or packaging",
+        "A close-up of texture, stitching, finish or ingredients",
+        "A scale shot: the product in a hand, on a shelf or next to something familiar",
+        "One or two lifestyle shots that show it being used",
+        "Any variant: each colour, size or flavour shot the same way"
+      ]
+    },
+    {
+      "h2": "Use a window as your main light",
+      "paras": [
+        "Daylight from a window is soft, free and flattering. Put your table side-on to a large window, out of direct sun. Shoot in the middle of the day on a bright but cloudy day if you can, or hang a white sheet or tracing paper over the glass to soften hard sunlight.",
+        "Turn off every lamp and ceiling light. Mixing warm bulbs with daylight gives you odd colour casts that are hard to fix later. Place a piece of white card or foam board on the side away from the window to bounce light back and lift the shadows."
+      ]
+    },
+    {
+      "h2": "Build a tabletop studio from things you already have",
+      "paras": [
+        "For most small products, a table near the window and a curved backdrop is enough. The curve, called a sweep, hides the line where the table meets the wall, so the product looks like it is floating on clean white."
+      ],
+      "list": [
+        "A large sheet of white card or paper, taped to the wall and curved down onto the table",
+        "Two pieces of white foam board or card to bounce light",
+        "A cheap phone tripod or a stack of books so every shot is framed the same",
+        "Clips, putty and tape to hold products upright",
+        "A lint roller and microfibre cloth: dust shows up badly in close-ups",
+        "For lifestyle shots: a wooden board, linen, a marble tile or props from your kitchen"
+      ]
+    },
+    {
+      "h2": "Set your phone up before you press the shutter",
+      "paras": [
+        "A modern phone is sharp enough for product listings if you control it. Wipe the lens first; a greasy lens is the most common cause of hazy photos.",
+        "Use the main camera, not the wide lens, and step back slightly rather than shooting very close, which can bend the shape of the product. Tap to focus on the product, then slide the exposure down a little so whites do not blow out. Turn off portrait mode for clean catalogue shots, because it can blur edges unevenly. Use the self-timer so your hand does not shake the tripod."
+      ]
+    },
+    {
+      "h2": "Shoot the whole range in one session",
+      "paras": [
+        "The budget secret is batching. Set up once, lock the tripod, and run every product through the same angles before you move anything. Your photos will match, and your store will look far more professional than a page of mismatched pictures taken on different days.",
+        "A simple order that works: all front shots, then all back and side shots, then all close-ups, then change the set and do lifestyle shots last. Check a few frames on a laptop as you go, not just on the phone screen, so you catch soft focus early."
+      ]
+    },
+    {
+      "h2": "Edit lightly and keep it consistent",
+      "paras": [
+        "Editing should correct, not reinvent. Free phone apps or a basic desktop editor can straighten, crop, brighten and fix white balance. Make one edit you like, save it as a preset, and apply it to the whole batch.",
+        "Keep the true colour of the product. If a shopper receives something that looks different from the photo, you pay for it in returns and reviews. Crop every catalogue shot to the same ratio and leave similar space around each product, so the grid on your collection page lines up. For marketplaces, check each platform's image rules before you export."
+      ]
+    },
+    {
+      "h2": "Know when a paid shoot is worth it",
+      "paras": [
+        "Home photos work well for catalogue shots and for testing new products. A professional shoot earns its cost when you need hero images for your homepage and ads, when the product is hard to light (glass, metal, anything glossy), or when you want lifestyle scenes with models and locations.",
+        "Many brands do both: they shoot catalogue images in-house and book a styled shoot a few times a year for campaigns. When Humanverse built REZORA's UK Shopify store, consistent product imagery was as important as the layout itself, because the photos are what people actually shop from.",
+        "If you want a second pair of eyes on your product pages and photos, you can book a free audit with Humanverse."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can I take product photos for my online store with a phone?",
+      "a": "Yes. A recent phone is sharp enough for most online stores if you use soft window light, a tripod and a plain background. Clean the lens, use the main camera and keep the same setup for every product."
+    },
+    {
+      "q": "What is the best background for product photos?",
+      "a": "A plain white or light grey background works best for catalogue and marketplace images because it keeps the focus on the product. Use textured surfaces like wood, linen or stone for lifestyle shots."
+    },
+    {
+      "q": "How do I make my product photos look consistent?",
+      "a": "Shoot everything in one session with the same light, angle and tripod position, then apply the same editing preset and crop ratio to every image."
+    }
+  ],
+  "related": [
+    "website-design",
+    "brand-growth-strategy"
+  ]
+}
